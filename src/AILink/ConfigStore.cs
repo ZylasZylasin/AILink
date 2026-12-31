@@ -1,1 +1,211 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLklPOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgRnVuY3Rpb25zCiAgICB7CiAgICAgICAgcHVibGljIHN0YXRpYyByZWFkb25seSBzdHJpbmdbXSBBbGwgPSBuZXcgc3RyaW5nW10geyAiZmV0Y2giLCAiZG93bmxvYWQiLCAiZ2l0IiwgImJyb3dzZXIiLCAiYXBpIiB9OwogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIExhYmVsKHN0cmluZyBmKQogICAgICAgIHsKICAgICAgICAgICAgc3dpdGNoIChmKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBjYXNlICJmZXRjaCI6IHJldHVybiAi572R6aG15oqT5Y+WIjsKICAgICAgICAgICAgICAgIGNhc2UgImRvd25sb2FkIjogcmV0dXJuICLmlofku7bkuIvovb0iOwogICAgICAgICAgICAgICAgY2FzZSAiZ2l0IjogcmV0dXJuICJHaXQg5pON5L2cIjsKICAgICAgICAgICAgICAgIGNhc2UgImJyb3dzZXIiOiByZXR1cm4gIua1j+iniOWZqOaTjeS9nCI7CiAgICAgICAgICAgICAgICBjYXNlICJhcGkiOiByZXR1cm4gIkFQSSDor7fmsYIiOwogICAgICAgICAgICAgICAgZGVmYXVsdDogcmV0dXJuIGY7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHVibGljIGNsYXNzIENvbmZpZ1N0b3JlCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgcmVhZG9ubHkgb2JqZWN0IEdhdGUgPSBuZXcgb2JqZWN0KCk7CiAgICAgICAgcHVibGljIHN0YXRpYyBBcHBDb25maWcgQ29uZmlnIHsgZ2V0OyBwcml2YXRlIHNldDsgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgZXZlbnQgQWN0aW9uIENoYW5nZWQ7CiAgICAgICAgcHVibGljIHN0YXRpYyBib29sIExvYWRlZCB7IGdldDsgcHJpdmF0ZSBzZXQ7IH0KCiAgICAgICAgcHVibGljIHN0YXRpYyB2b2lkIExvYWQoKQogICAgICAgIHsKICAgICAgICAgICAgbG9jayAoR2F0ZSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgQXBwUGF0aHMuRW5zdXJlRGF0YURpcigpOwogICAgICAgICAgICAgICAgYm9vbCBleGlzdGVkID0gRmlsZS5FeGlzdHMoQXBwUGF0aHMuQ29uZmlnRmlsZSk7CiAgICAgICAgICAgICAgICBpZiAoZXhpc3RlZCkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB0cnkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciB0ZXh0ID0gRmlsZS5SZWFkQWxsVGV4dChBcHBQYXRocy5Db25maWdGaWxlLCBFbmNvZGluZy5VVEY4KTsKICAgICAgICAgICAgICAgICAgICAgICAgQ29uZmlnID0gSnNvbi5Gcm9tPEFwcENvbmZpZz4odGV4dCkgPz8gbmV3IEFwcENvbmZpZygpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXRjaAogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGJhayA9IEFwcFBhdGhzLkNvbmZpZ0ZpbGUgKyAiLmNvcnJ1cHQuIiArIEpzb24uTm93TXMoKTsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsgRmlsZS5Db3B5KEFwcFBhdGhzLkNvbmZpZ0ZpbGUsIGJhaywgdHJ1ZSk7IH0gY2F0Y2ggeyB9CiAgICAgICAgICAgICAgICAgICAgICAgIENvbmZpZyA9IG5ldyBBcHBDb25maWcoKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIENvbmZpZyA9IG5ldyBBcHBDb25maWcoKTsKICAgICAgICAgICAgICAgIEVuc3VyZURlZmF1bHRzKCk7CiAgICAgICAgICAgICAgICBib29sIG1pZ3JhdGVkID0gTWlncmF0ZVNldHRpbmdzKCk7CiAgICAgICAgICAgICAgICBMb2FkZWQgPSB0cnVlOwogICAgICAgICAgICAgICAgaWYgKCFleGlzdGVkIHx8IG1pZ3JhdGVkKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHRyeSB7IEZpbGUuV3JpdGVBbGxUZXh0KEFwcFBhdGhzLkNvbmZpZ0ZpbGUsIEpzb24uVG8oQ29uZmlnKSwgbmV3IFVURjhFbmNvZGluZyhmYWxzZSkpOyB9IGNhdGNoIHsgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLy8gPHN1bW1hcnk+Vjg6IGFsaWduIGxhdGVuY3kgdGVzdCBkZWZhdWx0cyB3aXRoIENsYXNoIFZlcmdlIChjcC5jbG91ZGZsYXJlLmNvbSArIDEwcyksIG1pZ3JhdGluZyBvbGQgZGVmYXVsdHMgb25seS48L3N1bW1hcnk+CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgYm9vbCBNaWdyYXRlU2V0dGluZ3MoKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKENvbmZpZy5WZXJzaW9uID49IDIpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaWYgKENvbmZpZy5TZXR0aW5ncy5MYXRlbmN5VGVzdFVybCA9PSAiaHR0cHM6Ly93d3cuZ3N0YXRpYy5jb20vZ2VuZXJhdGVfMjA0IikKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgQ29uZmlnLlNldHRpbmdzLkxhdGVuY3lUZXN0VXJsID0gImh0dHA6Ly9jcC5jbG91ZGZsYXJlLmNvbS9nZW5lcmF0ZV8yMDQiOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChDb25maWcuU2V0dGluZ3MuTGF0ZW5jeVRpbWVvdXRNcyA9PSA1MDAwKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBDb25maWcuU2V0dGluZ3MuTGF0ZW5jeVRpbWVvdXRNcyA9IDEwMDAwOwogICAgICAgICAgICB9CiAgICAgICAgICAgIENvbmZpZy5WZXJzaW9uID0gMjsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHZvaWQgRW5zdXJlRGVmYXVsdHMoKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKENvbmZpZy5TZXR0aW5ncyA9PSBudWxsKSBDb25maWcuU2V0dGluZ3MgPSBuZXcgU2V0dGluZ3MoKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5TYWZlID09IG51bGwpIENvbmZpZy5TYWZlID0gbmV3IFNhZmVDb25maWcoKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5DbGllbnRzID09IG51bGwpIENvbmZpZy5DbGllbnRzID0gbmV3IExpc3Q8Q2xpZW50UHJvZmlsZT4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5Ob2RlcyA9PSBudWxsKSBDb25maWcuTm9kZXMgPSBuZXcgTGlzdDxOb2RlPigpOwogICAgICAgICAgICBpZiAoQ29uZmlnLlJ1bGVzID09IG51bGwpIENvbmZpZy5SdWxlcyA9IG5ldyBMaXN0PFJvdXRlUnVsZT4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5TaXRlcyA9PSBudWxsKSBDb25maWcuU2l0ZXMgPSBuZXcgTGlzdDxTaXRlUnVsZT4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5Qcm9qZWN0cyA9PSBudWxsKSBDb25maWcuUHJvamVjdHMgPSBuZXcgTGlzdDxQcm9qZWN0SW5mbz4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5GdW5jdGlvbnMgPT0gbnVsbCkgQ29uZmlnLkZ1bmN0aW9ucyA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgRnVuY3Rpb25TZXR0aW5nPigpOwogICAgICAgICAgICBpZiAoQ29uZmlnLlRhc2tzID09IG51bGwpIENvbmZpZy5UYXNrcyA9IG5ldyBMaXN0PFRhc2tSZWNvcmQ+KCk7CiAgICAgICAgICAgIGlmIChDb25maWcuTG9ncyA9PSBudWxsKSBDb25maWcuTG9ncyA9IG5ldyBMaXN0PExvZ0VudHJ5PigpOwogICAgICAgICAgICBpZiAoQ29uZmlnLlNjaGVtZXMgPT0gbnVsbCkgQ29uZmlnLlNjaGVtZXMgPSBuZXcgTGlzdDxTY2hlbWU+KCk7CiAgICAgICAgICAgIGlmIChDb25maWcuU3Vic2NyaXB0aW9ucyA9PSBudWxsKSBDb25maWcuU3Vic2NyaXB0aW9ucyA9IG5ldyBMaXN0PFN1YnNjcmlwdGlvbj4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5Qcm94aWVzID09IG51bGwpIENvbmZpZy5Qcm94aWVzID0gbmV3IExpc3Q8UHJveHlQcm9maWxlPigpOwogICAgICAgICAgICBpZiAoQ29uZmlnLlZwblByb2ZpbGVzID09IG51bGwpIENvbmZpZy5WcG5Qcm9maWxlcyA9IG5ldyBMaXN0PFZwblByb2ZpbGU+KCk7CiAgICAgICAgICAgIGlmIChDb25maWcuU2FmZS5GdW5jdGlvbk92ZXJyaWRlID09IG51bGwpIENvbmZpZy5TYWZlLkZ1bmN0aW9uT3ZlcnJpZGUgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIHN0cmluZz4oKTsKICAgICAgICAgICAgaWYgKENvbmZpZy5TYWZlLkJsb2NrZWROb2RlcyA9PSBudWxsKSBDb25maWcuU2FmZS5CbG9ja2VkTm9kZXMgPSBuZXcgTGlzdDxzdHJpbmc+KCk7CiAgICAgICAgICAgIGlmIChDb25maWcuU2FmZS5CbG9ja2VkVGFza3MgPT0gbnVsbCkgQ29uZmlnLlNhZmUuQmxvY2tlZFRhc2tzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICBpZiAoQ29uZmlnLlNhZmUuRXhwZWN0ZWRFeGl0SXBCeU5vZGUgPT0gbnVsbCkgQ29uZmlnLlNhZmUuRXhwZWN0ZWRFeGl0SXBCeU5vZGUgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIHN0cmluZz4oKTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIGYgaW4gRnVuY3Rpb25zLkFsbCkgaWYgKCFDb25maWcuRnVuY3Rpb25zLkNvbnRhaW5zS2V5KGYpKSBDb25maWcuRnVuY3Rpb25zW2ZdID0gbmV3IEZ1bmN0aW9uU2V0dGluZygpOwogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkoQ29uZmlnLlNldHRpbmdzLkFkbWluVG9rZW5FbmMpKQogICAgICAgICAgICAgICAgQ29uZmlnLlNldHRpbmdzLkFkbWluVG9rZW5FbmMgPSBTZWNyZXQuUHJvdGVjdChKc29uLlJhbmRvbUhleCgyNCkpOwogICAgICAgICAgICBpZiAoQ29uZmlnLkNsaWVudHMuQ291bnQgPT0gMCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgQ29uZmlnLkNsaWVudHMuQWRkKG5ldyBDbGllbnRQcm9maWxlCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgSWQgPSAiY18iICsgSnNvbi5SYW5kb21IZXgoNCksCiAgICAgICAgICAgICAgICAgICAgTmFtZSA9ICLpu5jorqQgQUkg5a6i5oi356uvIiwKICAgICAgICAgICAgICAgICAgICBUb2tlbkVuYyA9IFNlY3JldC5Qcm90ZWN0KEpzb24uUmFuZG9tSGV4KDI0KSksCiAgICAgICAgICAgICAgICAgICAgQ3JlYXRlZEF0ID0gSnNvbi5Ob3dNcygpCiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgQWRtaW5Ub2tlbiB7IGdldCB7IHJldHVybiBTZWNyZXQuVW5wcm90ZWN0KENvbmZpZy5TZXR0aW5ncy5BZG1pblRva2VuRW5jKTsgfSB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBTYXZlKCkKICAgICAgICB7CiAgICAgICAgICAgIGxvY2sgKEdhdGUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIEFwcFBhdGhzLkVuc3VyZURhdGFEaXIoKTsKICAgICAgICAgICAgICAgIHZhciB0bXAgPSBBcHBQYXRocy5Db25maWdGaWxlICsgIi50bXAiOwogICAgICAgICAgICAgICAgRmlsZS5Xcml0ZUFsbFRleHQodG1wLCBKc29uLlRvKENvbmZpZyksIG5ldyBVVEY4RW5jb2RpbmcoZmFsc2UpKTsKICAgICAgICAgICAgICAgIGlmIChGaWxlLkV4aXN0cyhBcHBQYXRocy5Db25maWdGaWxlKSkgRmlsZS5Db3B5KEFwcFBhdGhzLkNvbmZpZ0ZpbGUsIEFwcFBhdGhzLkNvbmZpZ0ZpbGUgKyAiLmJhayIsIHRydWUpOwogICAgICAgICAgICAgICAgRmlsZS5Db3B5KHRtcCwgQXBwUGF0aHMuQ29uZmlnRmlsZSwgdHJ1ZSk7CiAgICAgICAgICAgICAgICBGaWxlLkRlbGV0ZSh0bXApOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhciBoID0gQ2hhbmdlZDsgaWYgKGggIT0gbnVsbCkgaCgpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyB2b2lkIExvZyhzdHJpbmcgY2F0ZWdvcnksIHN0cmluZyBtZXNzYWdlLCBzdHJpbmcgbGV2ZWwgPSAiaW5mbyIpCiAgICAgICAgewogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgQ29uZmlnLkxvZ3MuQWRkKG5ldyBMb2dFbnRyeSB7IFRpbWUgPSBKc29uLk5vd01zKCksIExldmVsID0gbGV2ZWwsIENhdGVnb3J5ID0gY2F0ZWdvcnksIE1lc3NhZ2UgPSBtZXNzYWdlIH0pOwogICAgICAgICAgICAgICAgaWYgKENvbmZpZy5Mb2dzLkNvdW50ID4gODAwKSBDb25maWcuTG9ncy5SZW1vdmVSYW5nZSgwLCBDb25maWcuTG9ncy5Db3VudCAtIDgwMCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2F0Y2ggeyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIE5vZGUgRmluZE5vZGUoc3RyaW5nIGlkKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KGlkKSkgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIHJldHVybiBDb25maWcuTm9kZXMuRmlyc3RPckRlZmF1bHQobiA9PiBuLklkID09IGlkKTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgUHJveHlQcm9maWxlIEZpbmRQcm94eShzdHJpbmcgaWQpIHsgcmV0dXJuIENvbmZpZy5Qcm94aWVzLkZpcnN0T3JEZWZhdWx0KHAgPT4gcC5JZCA9PSBpZCk7IH0KICAgICAgICBwdWJsaWMgc3RhdGljIFZwblByb2ZpbGUgRmluZFZwbihzdHJpbmcgaWQpIHsgcmV0dXJuIENvbmZpZy5WcG5Qcm9maWxlcy5GaXJzdE9yRGVmYXVsdChwID0+IHAuSWQgPT0gaWQpOyB9CiAgICAgICAgcHVibGljIHN0YXRpYyBDbGllbnRQcm9maWxlIEZpbmRDbGllbnQoc3RyaW5nIGlkKSB7IHJldHVybiBDb25maWcuQ2xpZW50cy5GaXJzdE9yRGVmYXVsdChjID0+IGMuSWQgPT0gaWQpOyB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgQ2xpZW50UHJvZmlsZSBGaW5kQ2xpZW50QnlUb2tlbihzdHJpbmcgdG9rZW4pCiAgICAgICAgewogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkodG9rZW4pKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIGMgaW4gQ29uZmlnLkNsaWVudHMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChTZWNyZXQuVW5wcm90ZWN0KGMuVG9rZW5FbmMpID09IHRva2VuKSByZXR1cm4gYzsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CgogICAgICAgIC8vIC0tLS0gc2NoZW1lcyAtLS0tCiAgICAgICAgcHVibGljIHN0YXRpYyBTY2hlbWVEYXRhIFNuYXBzaG90KCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBuZXcgU2NoZW1lRGF0YQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBDbGllbnRzID0gQ29uZmlnLkNsaWVudHMsCiAgICAgICAgICAgICAgICBSdWxlcyA9IENvbmZpZy5SdWxlcywKICAgICAgICAgICAgICAgIFNpdGVzID0gQ29uZmlnLlNpdGVzLAogICAgICAgICAgICAgICAgU2FmZSA9IENvbmZpZy5TYWZlLAogICAgICAgICAgICAgICAgRnVuY3Rpb25zID0gQ29uZmlnLkZ1bmN0aW9ucywKICAgICAgICAgICAgICAgIERlZmF1bHRSb3V0ZU1vZGUgPSBDb25maWcuRGVmYXVsdFJvdXRlTW9kZSwKICAgICAgICAgICAgICAgIERlZmF1bHRSb3V0ZU5vZGVJZCA9IENvbmZpZy5EZWZhdWx0Um91dGVOb2RlSWQsCiAgICAgICAgICAgICAgICBEZWZhdWx0Um91dGVNZW1vcnkgPSBDb25maWcuRGVmYXVsdFJvdXRlTWVtb3J5LAogICAgICAgICAgICAgICAgUHJvamVjdHMgPSBDb25maWcuUHJvamVjdHMKICAgICAgICAgICAgfTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBTYXZlU2NoZW1lKHN0cmluZyBuYW1lKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGRhdGEgPSBTbmFwc2hvdCgpOwogICAgICAgICAgICB2YXIganNvbiA9IEpzb24uVG8oZGF0YSk7CiAgICAgICAgICAgIHZhciBleGlzdGluZyA9IENvbmZpZy5TY2hlbWVzLkZpcnN0T3JEZWZhdWx0KHMgPT4gcy5OYW1lID09IG5hbWUpOwogICAgICAgICAgICBpZiAoZXhpc3RpbmcgPT0gbnVsbCkgQ29uZmlnLlNjaGVtZXMuQWRkKG5ldyBTY2hlbWUgeyBOYW1lID0gbmFtZSwgQ3JlYXRlZEF0ID0gSnNvbi5Ob3dNcygpLCBEYXRhSnNvbiA9IGpzb24gfSk7CiAgICAgICAgICAgIGVsc2UgeyBleGlzdGluZy5EYXRhSnNvbiA9IGpzb247IGV4aXN0aW5nLkNyZWF0ZWRBdCA9IEpzb24uTm93TXMoKTsgfQogICAgICAgICAgICBDb25maWcuQWN0aXZlU2NoZW1lID0gbmFtZTsKICAgICAgICAgICAgU2F2ZSgpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBib29sIEFwcGx5U2NoZW1lKHN0cmluZyBuYW1lKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHMgPSBDb25maWcuU2NoZW1lcy5GaXJzdE9yRGVmYXVsdCh4ID0+IHguTmFtZSA9PSBuYW1lKTsKICAgICAgICAgICAgaWYgKHMgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICBTY2hlbWVEYXRhIGQ7CiAgICAgICAgICAgIHRyeSB7IGQgPSBKc29uLkZyb208U2NoZW1lRGF0YT4ocy5EYXRhSnNvbik7IH0gY2F0Y2ggeyByZXR1cm4gZmFsc2U7IH0KICAgICAgICAgICAgaWYgKGQgPT0gbnVsbCkgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICBpZiAoZC5DbGllbnRzICE9IG51bGwpIENvbmZpZy5DbGllbnRzID0gZC5DbGllbnRzOwogICAgICAgICAgICBpZiAoZC5SdWxlcyAhPSBudWxsKSBDb25maWcuUnVsZXMgPSBkLlJ1bGVzOwogICAgICAgICAgICBpZiAoZC5TaXRlcyAhPSBudWxsKSBDb25maWcuU2l0ZXMgPSBkLlNpdGVzOwogICAgICAgICAgICBpZiAoZC5TYWZlICE9IG51bGwpIENvbmZpZy5TYWZlID0gZC5TYWZlOwogICAgICAgICAgICBpZiAoZC5GdW5jdGlvbnMgIT0gbnVsbCkgQ29uZmlnLkZ1bmN0aW9ucyA9IGQuRnVuY3Rpb25zOwogICAgICAgICAgICBpZiAoZC5Qcm9qZWN0cyAhPSBudWxsKSBDb25maWcuUHJvamVjdHMgPSBkLlByb2plY3RzOwogICAgICAgICAgICBDb25maWcuRGVmYXVsdFJvdXRlTW9kZSA9IGQuRGVmYXVsdFJvdXRlTW9kZSA/PyBDb25maWcuRGVmYXVsdFJvdXRlTW9kZTsKICAgICAgICAgICAgQ29uZmlnLkRlZmF1bHRSb3V0ZU5vZGVJZCA9IGQuRGVmYXVsdFJvdXRlTm9kZUlkID8/ICIiOwogICAgICAgICAgICBDb25maWcuRGVmYXVsdFJvdXRlTWVtb3J5ID0gZC5EZWZhdWx0Um91dGVNZW1vcnkgPz8gInRhc2siOwogICAgICAgICAgICBDb25maWcuQWN0aXZlU2NoZW1lID0gbmFtZTsKICAgICAgICAgICAgRW5zdXJlRGVmYXVsdHMoKTsKICAgICAgICAgICAgU2F2ZSgpOwogICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+
+namespace AILink
+{
+    public static class Functions
+    {
+        public static readonly string[] All = new string[] { "fetch", "download", "git", "browser", "api" };
+        public static string Label(string f)
+        {
+            switch (f)
+            {
+                case "fetch": return "网页抓取";
+                case "download": return "文件下载";
+                case "git": return "Git 操作";
+                case "browser": return "浏览器操作";
+                case "api": return "API 请求";
+                default: return f;
+            }
+        }
+    }
+
+    public class ConfigStore
+    {
+        private static readonly object Gate = new object();
+        public static AppConfig Config { get; private set; }
+        public static event Action Changed;
+        public static bool Loaded { get; private set; }
+
+        public static void Load()
+        {
+            lock (Gate)
+            {
+                AppPaths.EnsureDataDir();
+                bool existed = File.Exists(AppPaths.ConfigFile);
+                if (existed)
+                {
+                    try
+                    {
+                        var text = File.ReadAllText(AppPaths.ConfigFile, Encoding.UTF8);
+                        Config = Json.From<AppConfig>(text) ?? new AppConfig();
+                    }
+                    catch
+                    {
+                        var bak = AppPaths.ConfigFile + ".corrupt." + Json.NowMs();
+                        try { File.Copy(AppPaths.ConfigFile, bak, true); } catch { }
+                        Config = new AppConfig();
+                    }
+                }
+                else Config = new AppConfig();
+                EnsureDefaults();
+                bool migrated = MigrateSettings();
+                Loaded = true;
+                if (!existed || migrated)
+                {
+                    try { File.WriteAllText(AppPaths.ConfigFile, Json.To(Config), new UTF8Encoding(false)); } catch { }
+                }
+            }
+        }
+
+        /// <summary>V8: align latency test defaults with Clash Verge (cp.cloudflare.com + 10s), migrating old defaults only.</summary>
+        private static bool MigrateSettings()
+        {
+            if (Config.Version >= 2) return false;
+            if (Config.Settings.LatencyTestUrl == "https://www.gstatic.com/generate_204")
+            {
+                Config.Settings.LatencyTestUrl = "http://cp.cloudflare.com/generate_204";
+            }
+            if (Config.Settings.LatencyTimeoutMs == 5000)
+            {
+                Config.Settings.LatencyTimeoutMs = 10000;
+            }
+            Config.Version = 2;
+            return true;
+        }
+
+        public static void EnsureDefaults()
+        {
+            if (Config.Settings == null) Config.Settings = new Settings();
+            if (Config.Safe == null) Config.Safe = new SafeConfig();
+            if (Config.Clients == null) Config.Clients = new List<ClientProfile>();
+            if (Config.Nodes == null) Config.Nodes = new List<Node>();
+            if (Config.Rules == null) Config.Rules = new List<RouteRule>();
+            if (Config.Sites == null) Config.Sites = new List<SiteRule>();
+            if (Config.Projects == null) Config.Projects = new List<ProjectInfo>();
+            if (Config.Functions == null) Config.Functions = new Dictionary<string, FunctionSetting>();
+            if (Config.Tasks == null) Config.Tasks = new List<TaskRecord>();
+            if (Config.Logs == null) Config.Logs = new List<LogEntry>();
+            if (Config.Schemes == null) Config.Schemes = new List<Scheme>();
+            if (Config.Subscriptions == null) Config.Subscriptions = new List<Subscription>();
+            if (Config.Proxies == null) Config.Proxies = new List<ProxyProfile>();
+            if (Config.VpnProfiles == null) Config.VpnProfiles = new List<VpnProfile>();
+            if (Config.Safe.FunctionOverride == null) Config.Safe.FunctionOverride = new Dictionary<string, string>();
+            if (Config.Safe.BlockedNodes == null) Config.Safe.BlockedNodes = new List<string>();
+            if (Config.Safe.BlockedTasks == null) Config.Safe.BlockedTasks = new List<string>();
+            if (Config.Safe.ExpectedExitIpByNode == null) Config.Safe.ExpectedExitIpByNode = new Dictionary<string, string>();
+            foreach (var f in Functions.All) if (!Config.Functions.ContainsKey(f)) Config.Functions[f] = new FunctionSetting();
+            if (string.IsNullOrEmpty(Config.Settings.AdminTokenEnc))
+                Config.Settings.AdminTokenEnc = Secret.Protect(Json.RandomHex(24));
+            if (Config.Clients.Count == 0)
+            {
+                Config.Clients.Add(new ClientProfile
+                {
+                    Id = "c_" + Json.RandomHex(4),
+                    Name = "默认 AI 客户端",
+                    TokenEnc = Secret.Protect(Json.RandomHex(24)),
+                    CreatedAt = Json.NowMs()
+                });
+            }
+        }
+
+        public static string AdminToken { get { return Secret.Unprotect(Config.Settings.AdminTokenEnc); } }
+
+        public static void Save()
+        {
+            lock (Gate)
+            {
+                AppPaths.EnsureDataDir();
+                var tmp = AppPaths.ConfigFile + ".tmp";
+                File.WriteAllText(tmp, Json.To(Config), new UTF8Encoding(false));
+                if (File.Exists(AppPaths.ConfigFile)) File.Copy(AppPaths.ConfigFile, AppPaths.ConfigFile + ".bak", true);
+                File.Copy(tmp, AppPaths.ConfigFile, true);
+                File.Delete(tmp);
+            }
+            var h = Changed; if (h != null) h();
+        }
+
+        public static void Log(string category, string message, string level = "info")
+        {
+            try
+            {
+                Config.Logs.Add(new LogEntry { Time = Json.NowMs(), Level = level, Category = category, Message = message });
+                if (Config.Logs.Count > 800) Config.Logs.RemoveRange(0, Config.Logs.Count - 800);
+            }
+            catch { }
+        }
+
+        public static Node FindNode(string id)
+        {
+            if (string.IsNullOrEmpty(id)) return null;
+            return Config.Nodes.FirstOrDefault(n => n.Id == id);
+        }
+
+        public static ProxyProfile FindProxy(string id) { return Config.Proxies.FirstOrDefault(p => p.Id == id); }
+        public static VpnProfile FindVpn(string id) { return Config.VpnProfiles.FirstOrDefault(p => p.Id == id); }
+        public static ClientProfile FindClient(string id) { return Config.Clients.FirstOrDefault(c => c.Id == id); }
+
+        public static ClientProfile FindClientByToken(string token)
+        {
+            if (string.IsNullOrEmpty(token)) return null;
+            foreach (var c in Config.Clients)
+            {
+                if (Secret.Unprotect(c.TokenEnc) == token) return c;
+            }
+            return null;
+        }
+
+        // ---- schemes ----
+        public static SchemeData Snapshot()
+        {
+            return new SchemeData
+            {
+                Clients = Config.Clients,
+                Rules = Config.Rules,
+                Sites = Config.Sites,
+                Safe = Config.Safe,
+                Functions = Config.Functions,
+                DefaultRouteMode = Config.DefaultRouteMode,
+                DefaultRouteNodeId = Config.DefaultRouteNodeId,
+                DefaultRouteMemory = Config.DefaultRouteMemory,
+                Projects = Config.Projects
+            };
+        }
+
+        public static void SaveScheme(string name)
+        {
+            var data = Snapshot();
+            var json = Json.To(data);
+            var existing = Config.Schemes.FirstOrDefault(s => s.Name == name);
+            if (existing == null) Config.Schemes.Add(new Scheme { Name = name, CreatedAt = Json.NowMs(), DataJson = json });
+            else { existing.DataJson = json; existing.CreatedAt = Json.NowMs(); }
+            Config.ActiveScheme = name;
+            Save();
+        }
+
+        public static bool ApplyScheme(string name)
+        {
+            var s = Config.Schemes.FirstOrDefault(x => x.Name == name);
+            if (s == null) return false;
+            SchemeData d;
+            try { d = Json.From<SchemeData>(s.DataJson); } catch { return false; }
+            if (d == null) return false;
+            if (d.Clients != null) Config.Clients = d.Clients;
+            if (d.Rules != null) Config.Rules = d.Rules;
+            if (d.Sites != null) Config.Sites = d.Sites;
+            if (d.Safe != null) Config.Safe = d.Safe;
+            if (d.Functions != null) Config.Functions = d.Functions;
+            if (d.Projects != null) Config.Projects = d.Projects;
+            Config.DefaultRouteMode = d.DefaultRouteMode ?? Config.DefaultRouteMode;
+            Config.DefaultRouteNodeId = d.DefaultRouteNodeId ?? "";
+            Config.DefaultRouteMemory = d.DefaultRouteMemory ?? "task";
+            Config.ActiveScheme = name;
+            EnsureDefaults();
+            Save();
+            return true;
+        }
+    }
+}

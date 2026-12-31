@@ -1,1 +1,110 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkxpbnE7CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIC8vLyA8c3VtbWFyeT5TYWZlIG1vZGU6IHByb3RlY3Rpb24sIGxvY2sgc3RhdGUgbWFjaGluZS4gSGFyZCBjb25zdHJhaW50cyBsaXZlIGhlcmUuPC9zdW1tYXJ5PgogICAgcHVibGljIHN0YXRpYyBjbGFzcyBTYWZlTW9kZQogICAgewogICAgICAgIHB1YmxpYyBzdGF0aWMgZXZlbnQgQWN0aW9uIENoYW5nZWQ7CgogICAgICAgIHB1YmxpYyBzdGF0aWMgYm9vbCBJc1Byb3RlY3RlZChzdHJpbmcgZnVuY3Rpb24pCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOwogICAgICAgICAgICBzdHJpbmcgb3Y7CiAgICAgICAgICAgIGlmIChzLkZ1bmN0aW9uT3ZlcnJpZGUgIT0gbnVsbCAmJiBzLkZ1bmN0aW9uT3ZlcnJpZGUuVHJ5R2V0VmFsdWUoZnVuY3Rpb24gPz8gIiIsIG91dCBvdikpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChvdiA9PSAib24iKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgICAgIGlmIChvdiA9PSAib2ZmIikgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzLkdsb2JhbEVuYWJsZWQ7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIGJvb2wgSXNCbG9ja2VkKHN0cmluZyB0YXNrSWQsIHN0cmluZyBub2RlSWQpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOwogICAgICAgICAgICBpZiAocy5FbWVyZ2VuY3lCbG9ja2VkKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgaWYgKHMuQmxvY2tBbGwpIHJldHVybiB0cnVlOwogICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KHRhc2tJZCkgJiYgcy5CbG9ja2VkVGFza3MuQ29udGFpbnModGFza0lkKSkgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkobm9kZUlkKSAmJiBzLkJsb2NrZWROb2Rlcy5Db250YWlucyhub2RlSWQpKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBib29sIElzR2xvYmFsbHlCbG9ja2VkCiAgICAgICAgewogICAgICAgICAgICBnZXQgeyB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOyByZXR1cm4gcy5FbWVyZ2VuY3lCbG9ja2VkIHx8IHMuQmxvY2tBbGw7IH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBUcmlnZ2VyKHN0cmluZyByZWFzb24sIHN0cmluZyB0YXNrSWQsIHN0cmluZyBub2RlSWQpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOwogICAgICAgICAgICBib29sIGNoYW5nZWQgPSBmYWxzZTsKICAgICAgICAgICAgaWYgKCFzLkxvY2tlZCkgeyBzLkxvY2tlZCA9IHRydWU7IHMuTG9ja2VkQXQgPSBKc29uLk5vd01zKCk7IHMuTG9ja1JlYXNvbiA9IHJlYXNvbjsgY2hhbmdlZCA9IHRydWU7IH0KICAgICAgICAgICAgc3dpdGNoIChzLkJsb2NrU2NvcGUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNhc2UgInRhc2siOgogICAgICAgICAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkodGFza0lkKSAmJiAhcy5CbG9ja2VkVGFza3MuQ29udGFpbnModGFza0lkKSkgeyBzLkJsb2NrZWRUYXNrcy5BZGQodGFza0lkKTsgY2hhbmdlZCA9IHRydWU7IH0KICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIGNhc2UgImxpbmUiOgogICAgICAgICAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkobm9kZUlkKSAmJiAhcy5CbG9ja2VkTm9kZXMuQ29udGFpbnMobm9kZUlkKSkgeyBzLkJsb2NrZWROb2Rlcy5BZGQobm9kZUlkKTsgY2hhbmdlZCA9IHRydWU7IH0KICAgICAgICAgICAgICAgICAgICBlbHNlIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkodGFza0lkKSAmJiAhcy5CbG9ja2VkVGFza3MuQ29udGFpbnModGFza0lkKSkgeyBzLkJsb2NrZWRUYXNrcy5BZGQodGFza0lkKTsgY2hhbmdlZCA9IHRydWU7IH0KICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICAgICAgaWYgKCFzLkJsb2NrQWxsKSB7IHMuQmxvY2tBbGwgPSB0cnVlOyBjaGFuZ2VkID0gdHJ1ZTsgfQogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChjaGFuZ2VkKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coInNhZmUiLCAi6L+b5YWl5a6J5YWo5bCB6ZSBOiAiICsgcmVhc29uLCAid2FybiIpOwogICAgICAgICAgICAgICAgQ29uZmlnU3RvcmUuU2F2ZSgpOwogICAgICAgICAgICAgICAgdmFyIGggPSBDaGFuZ2VkOyBpZiAoaCAhPSBudWxsKSBoKCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBFbWVyZ2VuY3lCbG9jaygpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOwogICAgICAgICAgICBzLkVtZXJnZW5jeUJsb2NrZWQgPSB0cnVlOwogICAgICAgICAgICBzLkxvY2tlZCA9IHRydWU7CiAgICAgICAgICAgIHMuTG9ja2VkQXQgPSBKc29uLk5vd01zKCk7CiAgICAgICAgICAgIHMuTG9ja1JlYXNvbiA9ICLnlKjmiLfngrnlh7vntKfmgKXlsIHplIHnvZHnu5wiOwogICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coInNhZmUiLCAi57Sn5oCl5bCB6ZSB572R57uc77ya5YWo6YOo5LiT57q/5Lu75Yqh56aB5q2i5a+55aSW6YCa5L+hIiwgIndhcm4iKTsKICAgICAgICAgICAgQ29uZmlnU3RvcmUuU2F2ZSgpOwogICAgICAgICAgICB2YXIgaCA9IENoYW5nZWQ7IGlmIChoICE9IG51bGwpIGgoKTsKICAgICAgICB9CgogICAgICAgIC8vLyA8c3VtbWFyeT5Pbmx5IGNhbGxlZCBmcm9tIHRoZSBHVUkgYWZ0ZXIgZXhwbGljaXQgdXNlciBjb25maXJtYXRpb24uPC9zdW1tYXJ5PgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBVbmxvY2soKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHMgPSBDb25maWdTdG9yZS5Db25maWcuU2FmZTsKICAgICAgICAgICAgcy5Mb2NrZWQgPSBmYWxzZTsKICAgICAgICAgICAgcy5CbG9ja0FsbCA9IGZhbHNlOwogICAgICAgICAgICBzLkVtZXJnZW5jeUJsb2NrZWQgPSBmYWxzZTsKICAgICAgICAgICAgcy5CbG9ja2VkTm9kZXMuQ2xlYXIoKTsKICAgICAgICAgICAgcy5CbG9ja2VkVGFza3MuQ2xlYXIoKTsKICAgICAgICAgICAgcy5Mb2NrUmVhc29uID0gIiI7CiAgICAgICAgICAgIHMuTG9ja2VkQXQgPSAwOwogICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coInNhZmUiLCAi55So5oi35omL5Yqo6Kej6Zmk5bCB6ZSB77yb5Lu75Yqh5LiN5Lya6Ieq5Yqo57ut6LeRIiwgImluZm8iKTsKICAgICAgICAgICAgQ29uZmlnU3RvcmUuU2F2ZSgpOwogICAgICAgICAgICB2YXIgaCA9IENoYW5nZWQ7IGlmIChoICE9IG51bGwpIGgoKTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBTZXRHbG9iYWwoYm9vbCBvbikKICAgICAgICB7CiAgICAgICAgICAgIENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlLkdsb2JhbEVuYWJsZWQgPSBvbjsKICAgICAgICAgICAgQ29uZmlnU3RvcmUuTG9nKCJzYWZlIiwgb24gPyAi5a6J5YWo5qih5byP5oC75byA5YWz77ya5byA5ZCvIiA6ICLlronlhajmqKHlvI/mgLvlvIDlhbPvvJrlhbPpl60iLCAiaW5mbyIpOwogICAgICAgICAgICBDb25maWdTdG9yZS5TYXZlKCk7CiAgICAgICAgICAgIHZhciBoID0gQ2hhbmdlZDsgaWYgKGggIT0gbnVsbCkgaCgpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgU3VtbWFyeSgpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5TYWZlOwogICAgICAgICAgICBpZiAocy5FbWVyZ2VuY3lCbG9ja2VkKSByZXR1cm4gIue0p+aApeWwgemUgeS4rSI7CiAgICAgICAgICAgIGlmIChzLkJsb2NrQWxsKSByZXR1cm4gIuWFqOWxgOWwgemUgeS4rSI7CiAgICAgICAgICAgIGlmIChzLkxvY2tlZCkgcmV0dXJuICLnur/ot6/lsIHplIHkuK0iOwogICAgICAgICAgICByZXR1cm4gcy5HbG9iYWxFbmFibGVkID8gIuWuieWFqOaooeW8j+W3suW8gOWQryIgOiAi5a6J5YWo5qih5byP5bey5YWz6ZetIjsKICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace AILink
+{
+    /// <summary>Safe mode: protection, lock state machine. Hard constraints live here.</summary>
+    public static class SafeMode
+    {
+        public static event Action Changed;
+
+        public static bool IsProtected(string function)
+        {
+            var s = ConfigStore.Config.Safe;
+            string ov;
+            if (s.FunctionOverride != null && s.FunctionOverride.TryGetValue(function ?? "", out ov))
+            {
+                if (ov == "on") return true;
+                if (ov == "off") return false;
+            }
+            return s.GlobalEnabled;
+        }
+
+        public static bool IsBlocked(string taskId, string nodeId)
+        {
+            var s = ConfigStore.Config.Safe;
+            if (s.EmergencyBlocked) return true;
+            if (s.BlockAll) return true;
+            if (!string.IsNullOrEmpty(taskId) && s.BlockedTasks.Contains(taskId)) return true;
+            if (!string.IsNullOrEmpty(nodeId) && s.BlockedNodes.Contains(nodeId)) return true;
+            return false;
+        }
+
+        public static bool IsGloballyBlocked
+        {
+            get { var s = ConfigStore.Config.Safe; return s.EmergencyBlocked || s.BlockAll; }
+        }
+
+        public static void Trigger(string reason, string taskId, string nodeId)
+        {
+            var s = ConfigStore.Config.Safe;
+            bool changed = false;
+            if (!s.Locked) { s.Locked = true; s.LockedAt = Json.NowMs(); s.LockReason = reason; changed = true; }
+            switch (s.BlockScope)
+            {
+                case "task":
+                    if (!string.IsNullOrEmpty(taskId) && !s.BlockedTasks.Contains(taskId)) { s.BlockedTasks.Add(taskId); changed = true; }
+                    break;
+                case "line":
+                    if (!string.IsNullOrEmpty(nodeId) && !s.BlockedNodes.Contains(nodeId)) { s.BlockedNodes.Add(nodeId); changed = true; }
+                    else if (!string.IsNullOrEmpty(taskId) && !s.BlockedTasks.Contains(taskId)) { s.BlockedTasks.Add(taskId); changed = true; }
+                    break;
+                default:
+                    if (!s.BlockAll) { s.BlockAll = true; changed = true; }
+                    break;
+            }
+            if (changed)
+            {
+                ConfigStore.Log("safe", "进入安全封锁: " + reason, "warn");
+                ConfigStore.Save();
+                var h = Changed; if (h != null) h();
+            }
+        }
+
+        public static void EmergencyBlock()
+        {
+            var s = ConfigStore.Config.Safe;
+            s.EmergencyBlocked = true;
+            s.Locked = true;
+            s.LockedAt = Json.NowMs();
+            s.LockReason = "用户点击紧急封锁网络";
+            ConfigStore.Log("safe", "紧急封锁网络：全部专线任务禁止对外通信", "warn");
+            ConfigStore.Save();
+            var h = Changed; if (h != null) h();
+        }
+
+        /// <summary>Only called from the GUI after explicit user confirmation.</summary>
+        public static void Unlock()
+        {
+            var s = ConfigStore.Config.Safe;
+            s.Locked = false;
+            s.BlockAll = false;
+            s.EmergencyBlocked = false;
+            s.BlockedNodes.Clear();
+            s.BlockedTasks.Clear();
+            s.LockReason = "";
+            s.LockedAt = 0;
+            ConfigStore.Log("safe", "用户手动解除封锁；任务不会自动续跑", "info");
+            ConfigStore.Save();
+            var h = Changed; if (h != null) h();
+        }
+
+        public static void SetGlobal(bool on)
+        {
+            ConfigStore.Config.Safe.GlobalEnabled = on;
+            ConfigStore.Log("safe", on ? "安全模式总开关：开启" : "安全模式总开关：关闭", "info");
+            ConfigStore.Save();
+            var h = Changed; if (h != null) h();
+        }
+
+        public static string Summary()
+        {
+            var s = ConfigStore.Config.Safe;
+            if (s.EmergencyBlocked) return "紧急封锁中";
+            if (s.BlockAll) return "全局封锁中";
+            if (s.Locked) return "线路封锁中";
+            return s.GlobalEnabled ? "安全模式已开启" : "安全模式已关闭";
+        }
+    }
+}

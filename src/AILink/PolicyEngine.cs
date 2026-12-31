@@ -1,1 +1,276 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkxpbnE7CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIHB1YmxpYyBjbGFzcyBSZXNvdXJjZUluZm8KICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBOYW1lID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBSZWdpb24gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEdyb3VwID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBLaW5kID0gIiI7IC8vIG5vZGUgfCBwcm94eSB8IHZwbgogICAgICAgIHB1YmxpYyBib29sIEV4cG9zZWQ7CiAgICAgICAgcHVibGljIGJvb2wgQXZhaWxhYmxlID0gdHJ1ZTsKICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgUm91dGVEZWNpc2lvbgogICAgewogICAgICAgIHB1YmxpYyBzdHJpbmcgUnVsZUlkID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBSdWxlTmFtZSA9ICLlhajlsYDpu5jorqQiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgU291cmNlID0gImdsb2JhbCI7IC8vIHJ1bGUgfCBzaXRlIHwgZ2xvYmFsCiAgICAgICAgcHVibGljIHN0cmluZyBNb2RlID0gImFpLWF1dG8iOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTm9kZUlkID0gIiI7CiAgICAgICAgcHVibGljIExpc3Q8c3RyaW5nPiBDYW5kaWRhdGVzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgIHB1YmxpYyBib29sIFByb3RlY3RlZDsKICAgICAgICBwdWJsaWMgc3RyaW5nIE1lbW9yeVNjb3BlID0gInRhc2siOwogICAgICAgIHB1YmxpYyBpbnQgTWVtb3J5TWludXRlczsKICAgICAgICBwdWJsaWMgYm9vbCBGaXhlZEVncmVzczsKICAgICAgICBwdWJsaWMgc3RyaW5nIEV4cGVjdGVkSXAgPSAiIjsKICAgICAgICBwdWJsaWMgYm9vbCBOZWVkc0NvbmZpcm07CiAgICAgICAgcHVibGljIHN0cmluZyBFcnJvciA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIE9rIHsgZ2V0IHsgcmV0dXJuIHN0cmluZy5Jc051bGxPckVtcHR5KEVycm9yKTsgfSB9CiAgICAgICAgcHVibGljIGJvb2wgTG9ja2VkIHsgZ2V0IHsgcmV0dXJuIE1vZGUgPT0gImxvY2siIHx8IFByb3RlY3RlZDsgfSB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBjbGFzcyBQb2xpY3lFbmdpbmUKICAgIHsKICAgICAgICBwcml2YXRlIHN0YXRpYyByZWFkb25seSBEaWN0aW9uYXJ5PHN0cmluZywgc3RyaW5nPiBTZXNzaW9uTWVtb3J5ID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBzdHJpbmc+KCk7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgcmVhZG9ubHkgb2JqZWN0IEdhdGUgPSBuZXcgb2JqZWN0KCk7CgogICAgICAgIHB1YmxpYyBzdGF0aWMgTGlzdDxSZXNvdXJjZUluZm8+IEFsbFJlc291cmNlcygpCiAgICAgICAgewogICAgICAgICAgICB2YXIgbGlzdCA9IG5ldyBMaXN0PFJlc291cmNlSW5mbz4oKTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIG4gaW4gQ29uZmlnU3RvcmUuQ29uZmlnLk5vZGVzKQogICAgICAgICAgICAgICAgbGlzdC5BZGQobmV3IFJlc291cmNlSW5mbyB7IElkID0gbi5JZCwgTmFtZSA9IG4uRGlzcGxheU5hbWUsIFJlZ2lvbiA9IG4uUmVnaW9uLCBHcm91cCA9IG4uR3JvdXAsIEtpbmQgPSAibm9kZSIsIEV4cG9zZWQgPSBuLkV4cG9zZWQsIEF2YWlsYWJsZSA9IG4uQXZhaWxhYmxlICYmIG4uU3RhdHVzICE9ICJyZW1vdmVkIiB9KTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIHAgaW4gQ29uZmlnU3RvcmUuQ29uZmlnLlByb3hpZXMpCiAgICAgICAgICAgICAgICBsaXN0LkFkZChuZXcgUmVzb3VyY2VJbmZvIHsgSWQgPSBwLklkLCBOYW1lID0gcC5OYW1lLCBSZWdpb24gPSBwLlJlZ2lvbiwgR3JvdXAgPSBwLkdyb3VwLCBLaW5kID0gInByb3h5IiwgRXhwb3NlZCA9IHAuRXhwb3NlZCwgQXZhaWxhYmxlID0gdHJ1ZSB9KTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIHYgaW4gQ29uZmlnU3RvcmUuQ29uZmlnLlZwblByb2ZpbGVzKQogICAgICAgICAgICAgICAgbGlzdC5BZGQobmV3IFJlc291cmNlSW5mbyB7IElkID0gdi5JZCwgTmFtZSA9IHYuTmFtZSwgUmVnaW9uID0gdi5SZWdpb24sIEdyb3VwID0gdi5Hcm91cCwgS2luZCA9ICJ2cG4iLCBFeHBvc2VkID0gdi5FeHBvc2VkLCBBdmFpbGFibGUgPSB2LktpbmQgPT0gIndpcmVndWFyZCIgfSk7CiAgICAgICAgICAgIHJldHVybiBsaXN0OwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBSZXNvdXJjZUluZm8gRmluZFJlc291cmNlKHN0cmluZyBpZCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBBbGxSZXNvdXJjZXMoKS5GaXJzdE9yRGVmYXVsdChyID0+IHIuSWQgPT0gaWQpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBib29sIENsaWVudENhblNlZShDbGllbnRQcm9maWxlIGMsIFJlc291cmNlSW5mbyByKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKCFyLkV4cG9zZWQpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaWYgKGMgPT0gbnVsbCkgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIGlmIChjLlNlZUFsbE5vZGVzKSByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgcmV0dXJuIGMuVmlzaWJsZU5vZGVJZHMgIT0gbnVsbCAmJiBjLlZpc2libGVOb2RlSWRzLkNvbnRhaW5zKHIuSWQpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBSb3V0ZVRhcmdldCBUYXJnZXRGb3Ioc3RyaW5nIGlkKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KGlkKSkgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIGlmIChpZCA9PSAiZGlyZWN0IikgcmV0dXJuIG5ldyBSb3V0ZVRhcmdldCB7IEtpbmQgPSAiZGlyZWN0IiwgTGFiZWwgPSAi55u06L+eIiB9OwogICAgICAgICAgICB2YXIgbiA9IENvbmZpZ1N0b3JlLkZpbmROb2RlKGlkKTsKICAgICAgICAgICAgaWYgKG4gIT0gbnVsbCkgcmV0dXJuIG5ldyBSb3V0ZVRhcmdldCB7IEtpbmQgPSAibm9kZSIsIE5vZGVJZCA9IGlkLCBMYWJlbCA9IG4uRGlzcGxheU5hbWUgfTsKICAgICAgICAgICAgdmFyIHAgPSBDb25maWdTdG9yZS5GaW5kUHJveHkoaWQpOwogICAgICAgICAgICBpZiAocCAhPSBudWxsKSByZXR1cm4gbmV3IFJvdXRlVGFyZ2V0IHsgS2luZCA9ICJwcm94eSIsIFByb3h5SWQgPSBpZCwgTGFiZWwgPSBwLk5hbWUgfTsKICAgICAgICAgICAgdmFyIHYgPSBDb25maWdTdG9yZS5GaW5kVnBuKGlkKTsKICAgICAgICAgICAgaWYgKHYgIT0gbnVsbCkgcmV0dXJuIG5ldyBSb3V0ZVRhcmdldCB7IEtpbmQgPSAibm9kZSIsIE5vZGVJZCA9IGlkLCBMYWJlbCA9IHYuTmFtZSB9OwogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgYm9vbCBEb21haW5NYXRjaChzdHJpbmcgaG9zdCwgc3RyaW5nIGRvbWFpbiwgYm9vbCBzdWJkb21haW5zKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KGhvc3QpIHx8IHN0cmluZy5Jc051bGxPckVtcHR5KGRvbWFpbikpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaG9zdCA9IGhvc3QuVG9Mb3dlckludmFyaWFudCgpLlRyaW1FbmQoJy4nKTsgZG9tYWluID0gZG9tYWluLlRvTG93ZXJJbnZhcmlhbnQoKS5UcmltKCk7CiAgICAgICAgICAgIGlmIChob3N0ID09IGRvbWFpbikgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIGlmIChzdWJkb21haW5zKSByZXR1cm4gaG9zdC5FbmRzV2l0aCgiLiIgKyBkb21haW4pOwogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIFJvdXRlRGVjaXNpb24gRXZhbHVhdGUoc3RyaW5nIGZ1bmN0aW9uLCBzdHJpbmcgaG9zdCwgc3RyaW5nIGNsaWVudElkLCBzdHJpbmcgcHJvamVjdElkLCBzdHJpbmcgcHJlZmVycmVkTm9kZUlkID0gbnVsbCkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBjZmcgPSBDb25maWdTdG9yZS5Db25maWc7CiAgICAgICAgICAgIHZhciBjbGllbnQgPSBDb25maWdTdG9yZS5GaW5kQ2xpZW50KGNsaWVudElkKTsKICAgICAgICAgICAgdmFyIGFsbCA9IEFsbFJlc291cmNlcygpOwogICAgICAgICAgICB2YXIgdmlzaWJsZSA9IGFsbC5XaGVyZShyID0+IENsaWVudENhblNlZShjbGllbnQsIHIpKS5Ub0xpc3QoKTsKCiAgICAgICAgICAgIHZhciBkID0gbmV3IFJvdXRlRGVjaXNpb24oKTsKICAgICAgICAgICAgZC5Qcm90ZWN0ZWQgPSBTYWZlTW9kZS5Jc1Byb3RlY3RlZChmdW5jdGlvbik7CiAgICAgICAgICAgIHZhciBmcyA9IGNmZy5GdW5jdGlvbnMuQ29udGFpbnNLZXkoZnVuY3Rpb24gPz8gIiIpID8gY2ZnLkZ1bmN0aW9uc1tmdW5jdGlvbiA/PyAiIl0gOiBuZXcgRnVuY3Rpb25TZXR0aW5nKCk7CiAgICAgICAgICAgIGQuTWVtb3J5U2NvcGUgPSBmcy5NZW1vcnlTY29wZSA/PyAidGFzayI7CiAgICAgICAgICAgIGQuTWVtb3J5TWludXRlcyA9IGZzLk1lbW9yeU1pbnV0ZXM7CgogICAgICAgICAgICAvLyAxKSBzZW5zaXRpdmUgc2l0ZSBsb2NrIC8gZml4ZWQgZWdyZXNzCiAgICAgICAgICAgIFNpdGVSdWxlIHNpdGUgPSBudWxsOwogICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KGhvc3QpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBzaXRlID0gY2ZnLlNpdGVzLkZpcnN0T3JEZWZhdWx0KHMgPT4gcy5FbmFibGVkICYmIERvbWFpbk1hdGNoKGhvc3QsIHMuRG9tYWluLCBzLk1hdGNoU3ViZG9tYWlucykpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzaXRlICE9IG51bGwpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChzaXRlLlJlcXVpcmVGaXhlZEVncmVzcykgZC5GaXhlZEVncmVzcyA9IHRydWU7CiAgICAgICAgICAgICAgICBpZiAoY2ZnLlNhZmUuRml4ZWRFZ3Jlc3NSZXF1aXJlZCkgZC5GaXhlZEVncmVzcyA9IHRydWU7CiAgICAgICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KHNpdGUuTG9ja2VkTm9kZUlkKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBkLlNvdXJjZSA9ICJzaXRlIjsKICAgICAgICAgICAgICAgICAgICBkLlJ1bGVOYW1lID0gIuaVj+aEn+e9keermemUgeWumjogIiArIHNpdGUuRG9tYWluOwogICAgICAgICAgICAgICAgICAgIGQuTW9kZSA9ICJsb2NrIjsKICAgICAgICAgICAgICAgICAgICBkLk5vZGVJZCA9IHNpdGUuTG9ja2VkTm9kZUlkOwogICAgICAgICAgICAgICAgICAgIGQuQ2FuZGlkYXRlcyA9IG5ldyBMaXN0PHN0cmluZz4geyBzaXRlLkxvY2tlZE5vZGVJZCB9OwogICAgICAgICAgICAgICAgICAgIGQuUHJvdGVjdGVkID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICBGaW5pc2hEZWNpc2lvbihkLCB2aXNpYmxlLCBmdW5jdGlvbiwgbnVsbCwgcHJlZmVycmVkTm9kZUlkKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoY2ZnLlNhZmUuRml4ZWRFZ3Jlc3NSZXF1aXJlZCkgZC5GaXhlZEVncmVzcyA9IHRydWU7CgogICAgICAgICAgICAvLyAyKSBydWxlczogbW9zdCBzcGVjaWZpYyBtYXRjaCBmaXJzdCwgdGhlbiBoaWdoZXIgcHJpb3JpdHksIHRoZW4gb2xkZXIKICAgICAgICAgICAgUm91dGVSdWxlIG1hdGNoZWQgPSBudWxsOwogICAgICAgICAgICB2YXIgcnVsZXMgPSBjZmcuUnVsZXMuV2hlcmUociA9PiByLkVuYWJsZWQpLlRvTGlzdCgpOwogICAgICAgICAgICB2YXIgb3JkZXJlZCA9IHJ1bGVzCiAgICAgICAgICAgICAgICAuU2VsZWN0KHIgPT4gbmV3IHsgciwgc3BlYyA9IChzdHJpbmcuSXNOdWxsT3JFbXB0eShyLk1hdGNoRnVuY3Rpb24pID8gMCA6IDEpICsgKHN0cmluZy5Jc051bGxPckVtcHR5KHIuTWF0Y2hTaXRlKSA/IDAgOiAxKSArIChzdHJpbmcuSXNOdWxsT3JFbXB0eShyLk1hdGNoQ2xpZW50KSA/IDAgOiAxKSArIChzdHJpbmcuSXNOdWxsT3JFbXB0eShyLk1hdGNoUHJvamVjdCkgPyAwIDogMSkgfSkKICAgICAgICAgICAgICAgIC5XaGVyZSh4ID0+IE1hdGNoUnVsZSh4LnIsIGZ1bmN0aW9uLCBob3N0LCBjbGllbnRJZCwgcHJvamVjdElkKSkKICAgICAgICAgICAgICAgIC5PcmRlckJ5RGVzY2VuZGluZyh4ID0+IHguc3BlYykuVGhlbkJ5RGVzY2VuZGluZyh4ID0+IHguci5Qcmlvcml0eSkuVGhlbkJ5KHggPT4geC5yLkNyZWF0ZWRBdCkKICAgICAgICAgICAgICAgIC5TZWxlY3QoeCA9PiB4LnIpLlRvTGlzdCgpOwogICAgICAgICAgICBmb3JlYWNoICh2YXIgciBpbiBvcmRlcmVkKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpZiAoci5Nb2RlID09ICJpbmhlcml0IikgY29udGludWU7CiAgICAgICAgICAgICAgICBtYXRjaGVkID0gcjsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAobWF0Y2hlZCAhPSBudWxsKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBkLlJ1bGVJZCA9IG1hdGNoZWQuSWQ7CiAgICAgICAgICAgICAgICBkLlJ1bGVOYW1lID0gbWF0Y2hlZC5OYW1lOwogICAgICAgICAgICAgICAgZC5Tb3VyY2UgPSAicnVsZSI7CiAgICAgICAgICAgICAgICBkLk1vZGUgPSBtYXRjaGVkLk1vZGU7CiAgICAgICAgICAgICAgICBkLk5vZGVJZCA9IG1hdGNoZWQuVGFyZ2V0SWQgPz8gIiI7CiAgICAgICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KG1hdGNoZWQuTWVtb3J5U2NvcGUpICYmIG1hdGNoZWQuTWVtb3J5U2NvcGUgIT0gImluaGVyaXQiKSBkLk1lbW9yeVNjb3BlID0gbWF0Y2hlZC5NZW1vcnlTY29wZTsKICAgICAgICAgICAgICAgIGlmIChtYXRjaGVkLk1lbW9yeU1pbnV0ZXMgPiAwKSBkLk1lbW9yeU1pbnV0ZXMgPSBtYXRjaGVkLk1lbW9yeU1pbnV0ZXM7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBkLk1vZGUgPSBjZmcuRGVmYXVsdFJvdXRlTW9kZTsKICAgICAgICAgICAgICAgIGQuTm9kZUlkID0gY2ZnLkRlZmF1bHRSb3V0ZU5vZGVJZCA/PyAiIjsKICAgICAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShkLk1lbW9yeVNjb3BlKSB8fCBkLk1lbW9yeVNjb3BlID09ICJpbmhlcml0IikgZC5NZW1vcnlTY29wZSA9IGNmZy5EZWZhdWx0Um91dGVNZW1vcnk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEZpbmlzaERlY2lzaW9uKGQsIHZpc2libGUsIGZ1bmN0aW9uLCBtYXRjaGVkLCBwcmVmZXJyZWROb2RlSWQpOwogICAgICAgICAgICByZXR1cm4gZDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGJvb2wgTWF0Y2hSdWxlKFJvdXRlUnVsZSByLCBzdHJpbmcgZnVuY3Rpb24sIHN0cmluZyBob3N0LCBzdHJpbmcgY2xpZW50SWQsIHN0cmluZyBwcm9qZWN0SWQpCiAgICAgICAgewogICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KHIuTWF0Y2hGdW5jdGlvbikgJiYgci5NYXRjaEZ1bmN0aW9uICE9IGZ1bmN0aW9uKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkoci5NYXRjaFNpdGUpICYmICFEb21haW5NYXRjaChob3N0LCByLk1hdGNoU2l0ZSwgdHJ1ZSkpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaWYgKCFzdHJpbmcuSXNOdWxsT3JFbXB0eShyLk1hdGNoQ2xpZW50KSAmJiByLk1hdGNoQ2xpZW50ICE9IGNsaWVudElkKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkoci5NYXRjaFByb2plY3QpICYmIHIuTWF0Y2hQcm9qZWN0ICE9IHByb2plY3RJZCkgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHN0cmluZyBSZWFkTWVtb3J5KHN0cmluZyBmdW5jdGlvbiwgc3RyaW5nIHNjb3BlKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHNjb3BlID09ICJwZXJtYW5lbnQiIHx8IHNjb3BlID09ICJ0aW1lZCIpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBmcyA9IENvbmZpZ1N0b3JlLkNvbmZpZy5GdW5jdGlvbnMuQ29udGFpbnNLZXkoZnVuY3Rpb24gPz8gIiIpID8gQ29uZmlnU3RvcmUuQ29uZmlnLkZ1bmN0aW9uc1tmdW5jdGlvbiA/PyAiIl0gOiBudWxsOwogICAgICAgICAgICAgICAgaWYgKGZzID09IG51bGwgfHwgc3RyaW5nLklzTnVsbE9yRW1wdHkoZnMuTGFzdE5vZGVJZCkpIHJldHVybiAiIjsKICAgICAgICAgICAgICAgIGlmIChzY29wZSA9PSAidGltZWQiICYmIGZzLk1lbW9yeU1pbnV0ZXMgPiAwICYmIEpzb24uTm93TXMoKSA+IGZzLkxhc3RVcGRhdGVkQXQgKyAobG9uZylmcy5NZW1vcnlNaW51dGVzICogNjAwMDApIHJldHVybiAiIjsKICAgICAgICAgICAgICAgIHJldHVybiBmcy5MYXN0Tm9kZUlkOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzY29wZSA9PSAic2Vzc2lvbiIgfHwgc2NvcGUgPT0gInJ1biIpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGxvY2sgKEdhdGUpIHsgc3RyaW5nIHY7IHJldHVybiBTZXNzaW9uTWVtb3J5LlRyeUdldFZhbHVlKGZ1bmN0aW9uID8/ICIiLCBvdXQgdikgPyB2IDogIiI7IH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gIiI7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyB2b2lkIEZpbmlzaERlY2lzaW9uKFJvdXRlRGVjaXNpb24gZCwgTGlzdDxSZXNvdXJjZUluZm8+IHZpc2libGUsIHN0cmluZyBmdW5jdGlvbiwgUm91dGVSdWxlIHJ1bGUgPSBudWxsLCBzdHJpbmcgcHJlZmVycmVkTm9kZUlkID0gbnVsbCkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBjZmcgPSBDb25maWdTdG9yZS5Db25maWc7CiAgICAgICAgICAgIHZhciBjYW5kaWRhdGVzID0gdmlzaWJsZS5XaGVyZShyID0+IHIuQXZhaWxhYmxlKS5Ub0xpc3QoKTsKICAgICAgICAgICAgaWYgKHJ1bGUgIT0gbnVsbCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaWYgKGQuTW9kZSA9PSAicmVnaW9uIiB8fCAhc3RyaW5nLklzTnVsbE9yRW1wdHkocnVsZS5SZWdpb24pICYmIGQuTW9kZSA9PSAicmVnaW9uIikKICAgICAgICAgICAgICAgICAgICBjYW5kaWRhdGVzID0gY2FuZGlkYXRlcy5XaGVyZShyID0+IHN0cmluZy5FcXVhbHMoci5SZWdpb24sIHJ1bGUuUmVnaW9uLCBTdHJpbmdDb21wYXJpc29uLk9yZGluYWxJZ25vcmVDYXNlKSkuVG9MaXN0KCk7CiAgICAgICAgICAgICAgICBpZiAoZC5Nb2RlID09ICJncm91cCIpCiAgICAgICAgICAgICAgICAgICAgY2FuZGlkYXRlcyA9IGNhbmRpZGF0ZXMuV2hlcmUociA9PiBzdHJpbmcuRXF1YWxzKHIuR3JvdXAsIHJ1bGUuR3JvdXAsIFN0cmluZ0NvbXBhcmlzb24uT3JkaW5hbElnbm9yZUNhc2UpKS5Ub0xpc3QoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBkLkNhbmRpZGF0ZXMgPSBjYW5kaWRhdGVzLlNlbGVjdChyID0+IHIuSWQpLlRvTGlzdCgpOwoKICAgICAgICAgICAgLy8gZml4ZWQgZWdyZXNzIGV4cGVjdGVkIElQCiAgICAgICAgICAgIGlmIChkLkZpeGVkRWdyZXNzICYmICFzdHJpbmcuSXNOdWxsT3JFbXB0eShkLk5vZGVJZCkpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHN0cmluZyBpcDsgaWYgKGNmZy5TYWZlLkV4cGVjdGVkRXhpdElwQnlOb2RlLlRyeUdldFZhbHVlKGQuTm9kZUlkLCBvdXQgaXApKSBkLkV4cGVjdGVkSXAgPSBpcDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc3dpdGNoIChkLk1vZGUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNhc2UgImxvY2siOgogICAgICAgICAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShkLk5vZGVJZCkpIHsgZC5FcnJvciA9ICLplIHlrprop4TliJnmnKrmjIflrproioLngrkiOyByZXR1cm47IH0KICAgICAgICAgICAgICAgICAgICB2YXIgcmVzID0gdmlzaWJsZS5GaXJzdE9yRGVmYXVsdChyID0+IHIuSWQgPT0gZC5Ob2RlSWQpID8/IEZpbmRSZXNvdXJjZShkLk5vZGVJZCk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlcyA9PSBudWxsKSB7IGQuRXJyb3IgPSAi6ZSB5a6a55qE6IqC54K55LiN5a2Y5ZyoIjsgcmV0dXJuOyB9CiAgICAgICAgICAgICAgICAgICAgaWYgKCFyZXMuQXZhaWxhYmxlKSB7IGQuRXJyb3IgPSAiTk9ERV9VTkFWQUlMQUJMRTog6ZSB5a6a55qE6IqC54K55b2T5YmN5LiN5Y+v55So77yM5a6J5YWo562W55Wl56aB5q2i6Ieq5Yqo5YiH5o2iIjsgcmV0dXJuOyB9CiAgICAgICAgICAgICAgICAgICAgZC5DYW5kaWRhdGVzID0gbmV3IExpc3Q8c3RyaW5nPiB7IGQuTm9kZUlkIH07CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICAgICAgY2FzZSAiZmFpbG92ZXIiOgogICAgICAgICAgICAgICAgICAgIHZhciBjaGFpbiA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KGQuTm9kZUlkKSkgY2hhaW4uQWRkKGQuTm9kZUlkKTsKICAgICAgICAgICAgICAgICAgICBpZiAocnVsZSAhPSBudWxsICYmIHJ1bGUuRmFsbGJhY2tJZHMgIT0gbnVsbCkgY2hhaW4uQWRkUmFuZ2UocnVsZS5GYWxsYmFja0lkcyk7CiAgICAgICAgICAgICAgICAgICAgY2hhaW4gPSBjaGFpbi5XaGVyZShpZCA9PiBjYW5kaWRhdGVzLkFueShjID0+IGMuSWQgPT0gaWQpKS5EaXN0aW5jdCgpLlRvTGlzdCgpOwogICAgICAgICAgICAgICAgICAgIGlmIChjaGFpbi5Db3VudCA9PSAwKSB7IGQuRXJyb3IgPSAi5pWF6Zqc6L2s56e76ZO+5rKh5pyJ5Y+v55So6IqC54K5IjsgcmV0dXJuOyB9CiAgICAgICAgICAgICAgICAgICAgZC5Ob2RlSWQgPSBjaGFpblswXTsKICAgICAgICAgICAgICAgICAgICBkLkNhbmRpZGF0ZXMgPSBjaGFpbjsKICAgICAgICAgICAgICAgICAgICBpZiAoZC5Qcm90ZWN0ZWQpIHsgZC5FcnJvciA9ICJTQUZFX01PREVfTk9fRkFJTE9WRVI6IOWuieWFqOaooeW8j+emgeatouaVhemanOi9rOenu++8jOivt+WFs+mXreWuieWFqOaooeW8j+aIluaUueeUqOWbuuWumuiKgueCuSI7IHJldHVybjsgfQogICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgIGNhc2UgImFzayI6CiAgICAgICAgICAgICAgICAgICAgZC5OZWVkc0NvbmZpcm0gPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBwcmVmZXJyZWQgKHRhc2stbGV2ZWwpIHRoZW4gbWVtb3J5CiAgICAgICAgICAgIHN0cmluZyBwaWNrID0gIXN0cmluZy5Jc051bGxPckVtcHR5KHByZWZlcnJlZE5vZGVJZCkgJiYgZC5DYW5kaWRhdGVzLkNvbnRhaW5zKHByZWZlcnJlZE5vZGVJZCkgPyBwcmVmZXJyZWROb2RlSWQgOiBudWxsOwogICAgICAgICAgICBpZiAocGljayA9PSBudWxsKSB7IHZhciBtID0gUmVhZE1lbW9yeShmdW5jdGlvbiwgZC5NZW1vcnlTY29wZSk7IGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkobSkgJiYgZC5DYW5kaWRhdGVzLkNvbnRhaW5zKG0pKSBwaWNrID0gbTsgfQogICAgICAgICAgICBpZiAocGljayA9PSBudWxsICYmICFzdHJpbmcuSXNOdWxsT3JFbXB0eShkLk5vZGVJZCkgJiYgZC5DYW5kaWRhdGVzLkNvbnRhaW5zKGQuTm9kZUlkKSkgcGljayA9IGQuTm9kZUlkOwoKICAgICAgICAgICAgaWYgKGQuTW9kZSA9PSAiYXV0by1sYXRlbmN5IikKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGJlc3QgPSBjYW5kaWRhdGVzLldoZXJlKGMgPT4gZC5DYW5kaWRhdGVzLkNvbnRhaW5zKGMuSWQpKS5PcmRlckJ5KGMgPT4geyB2YXIgbiA9IENvbmZpZ1N0b3JlLkZpbmROb2RlKGMuSWQpOyByZXR1cm4gbiAhPSBudWxsICYmIG4uTGF0ZW5jeU1zID49IDAgPyBuLkxhdGVuY3lNcyA6IGludC5NYXhWYWx1ZTsgfSkuRmlyc3RPckRlZmF1bHQoKTsKICAgICAgICAgICAgICAgIGlmIChiZXN0ICE9IG51bGwpIHBpY2sgPSBiZXN0LklkOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChwaWNrID09IG51bGwgJiYgY2FuZGlkYXRlcy5Db3VudCA+IDApIHBpY2sgPSBjYW5kaWRhdGVzWzBdLklkOwogICAgICAgICAgICBkLk5vZGVJZCA9IHBpY2sgPz8gIiI7CgogICAgICAgICAgICBpZiAoZC5Nb2RlID09ICJwaW4iICYmICFzdHJpbmcuSXNOdWxsT3JFbXB0eShydWxlICE9IG51bGwgPyBydWxlLlRhcmdldElkIDogbnVsbCkgJiYgZC5Ob2RlSWQgIT0gcnVsZS5UYXJnZXRJZCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgLy8gdGFyZ2V0IHVuYXZhaWxhYmxlOiBub3JtYWwgbW9kZSBtYXkgZmFsbCBiYWNrIHdpdGhpbiBhbGxvd2VkIG5vZGVzCiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coInBvbGljeSIsICLpu5jorqTmjIflrproioLngrnkuI3lj6/nlKjvvIzlt7LmjInmjojmnYPojIPlm7TmlLnpgIk6ICIgKyBydWxlLlRhcmdldElkLCAid2FybiIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShkLk5vZGVJZCkpIGQuRXJyb3IgPSAiTk9fQVZBSUxBQkxFX1JPVVRFOiDmsqHmnInlj6/nlKjnur/ot6/vvIjmiJYgQUkg5pyq6KKr5o6I5p2D5p+l55yL5Lu75L2V6IqC54K577yJIjsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBSZWNvcmRDaG9pY2Uoc3RyaW5nIGZ1bmN0aW9uLCBzdHJpbmcgbm9kZUlkLCBzdHJpbmcgc2NvcGUpCiAgICAgICAgewogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkoZnVuY3Rpb24pKSByZXR1cm47CiAgICAgICAgICAgIGxvY2sgKEdhdGUpIHsgU2Vzc2lvbk1lbW9yeVtmdW5jdGlvbl0gPSBub2RlSWQ7IH0KICAgICAgICAgICAgdmFyIGNmZyA9IENvbmZpZ1N0b3JlLkNvbmZpZzsKICAgICAgICAgICAgaWYgKCFjZmcuRnVuY3Rpb25zLkNvbnRhaW5zS2V5KGZ1bmN0aW9uKSkgY2ZnLkZ1bmN0aW9uc1tmdW5jdGlvbl0gPSBuZXcgRnVuY3Rpb25TZXR0aW5nKCk7CiAgICAgICAgICAgIGlmIChzY29wZSA9PSAicGVybWFuZW50IiB8fCBzY29wZSA9PSAidGltZWQiKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBjZmcuRnVuY3Rpb25zW2Z1bmN0aW9uXS5MYXN0Tm9kZUlkID0gbm9kZUlkOwogICAgICAgICAgICAgICAgY2ZnLkZ1bmN0aW9uc1tmdW5jdGlvbl0uTGFzdFVwZGF0ZWRBdCA9IEpzb24uTm93TXMoKTsKICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLlNhdmUoKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyB2b2lkIENsZWFyTWVtb3J5KHN0cmluZyBmdW5jdGlvbikKICAgICAgICB7CiAgICAgICAgICAgIGxvY2sgKEdhdGUpIHsgU2Vzc2lvbk1lbW9yeS5SZW1vdmUoZnVuY3Rpb24gPz8gIiIpOyB9CiAgICAgICAgICAgIGlmIChDb25maWdTdG9yZS5Db25maWcuRnVuY3Rpb25zLkNvbnRhaW5zS2V5KGZ1bmN0aW9uID8/ICIiKSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgQ29uZmlnU3RvcmUuQ29uZmlnLkZ1bmN0aW9uc1tmdW5jdGlvbl0uTGFzdE5vZGVJZCA9ICIiOwogICAgICAgICAgICAgICAgQ29uZmlnU3RvcmUuQ29uZmlnLkZ1bmN0aW9uc1tmdW5jdGlvbl0uTGFzdFVwZGF0ZWRBdCA9IDA7CiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5TYXZlKCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace AILink
+{
+    public class ResourceInfo
+    {
+        public string Id = "";
+        public string Name = "";
+        public string Region = "";
+        public string Group = "";
+        public string Kind = ""; // node | proxy | vpn
+        public bool Exposed;
+        public bool Available = true;
+    }
+
+    public class RouteDecision
+    {
+        public string RuleId = "";
+        public string RuleName = "全局默认";
+        public string Source = "global"; // rule | site | global
+        public string Mode = "ai-auto";
+        public string NodeId = "";
+        public List<string> Candidates = new List<string>();
+        public bool Protected;
+        public string MemoryScope = "task";
+        public int MemoryMinutes;
+        public bool FixedEgress;
+        public string ExpectedIp = "";
+        public bool NeedsConfirm;
+        public string Error = "";
+        public bool Ok { get { return string.IsNullOrEmpty(Error); } }
+        public bool Locked { get { return Mode == "lock" || Protected; } }
+    }
+
+    public static class PolicyEngine
+    {
+        private static readonly Dictionary<string, string> SessionMemory = new Dictionary<string, string>();
+        private static readonly object Gate = new object();
+
+        public static List<ResourceInfo> AllResources()
+        {
+            var list = new List<ResourceInfo>();
+            foreach (var n in ConfigStore.Config.Nodes)
+                list.Add(new ResourceInfo { Id = n.Id, Name = n.DisplayName, Region = n.Region, Group = n.Group, Kind = "node", Exposed = n.Exposed, Available = n.Available && n.Status != "removed" });
+            foreach (var p in ConfigStore.Config.Proxies)
+                list.Add(new ResourceInfo { Id = p.Id, Name = p.Name, Region = p.Region, Group = p.Group, Kind = "proxy", Exposed = p.Exposed, Available = true });
+            foreach (var v in ConfigStore.Config.VpnProfiles)
+                list.Add(new ResourceInfo { Id = v.Id, Name = v.Name, Region = v.Region, Group = v.Group, Kind = "vpn", Exposed = v.Exposed, Available = v.Kind == "wireguard" });
+            return list;
+        }
+
+        public static ResourceInfo FindResource(string id)
+        {
+            return AllResources().FirstOrDefault(r => r.Id == id);
+        }
+
+        public static bool ClientCanSee(ClientProfile c, ResourceInfo r)
+        {
+            if (!r.Exposed) return false;
+            if (c == null) return true;
+            if (c.SeeAllNodes) return true;
+            return c.VisibleNodeIds != null && c.VisibleNodeIds.Contains(r.Id);
+        }
+
+        public static RouteTarget TargetFor(string id)
+        {
+            if (string.IsNullOrEmpty(id)) return null;
+            if (id == "direct") return new RouteTarget { Kind = "direct", Label = "直连" };
+            var n = ConfigStore.FindNode(id);
+            if (n != null) return new RouteTarget { Kind = "node", NodeId = id, Label = n.DisplayName };
+            var p = ConfigStore.FindProxy(id);
+            if (p != null) return new RouteTarget { Kind = "proxy", ProxyId = id, Label = p.Name };
+            var v = ConfigStore.FindVpn(id);
+            if (v != null) return new RouteTarget { Kind = "node", NodeId = id, Label = v.Name };
+            return null;
+        }
+
+        public static bool DomainMatch(string host, string domain, bool subdomains)
+        {
+            if (string.IsNullOrEmpty(host) || string.IsNullOrEmpty(domain)) return false;
+            host = host.ToLowerInvariant().TrimEnd('.'); domain = domain.ToLowerInvariant().Trim();
+            if (host == domain) return true;
+            if (subdomains) return host.EndsWith("." + domain);
+            return false;
+        }
+
+        public static RouteDecision Evaluate(string function, string host, string clientId, string projectId, string preferredNodeId = null)
+        {
+            var cfg = ConfigStore.Config;
+            var client = ConfigStore.FindClient(clientId);
+            var all = AllResources();
+            var visible = all.Where(r => ClientCanSee(client, r)).ToList();
+
+            var d = new RouteDecision();
+            d.Protected = SafeMode.IsProtected(function);
+            var fs = cfg.Functions.ContainsKey(function ?? "") ? cfg.Functions[function ?? ""] : new FunctionSetting();
+            d.MemoryScope = fs.MemoryScope ?? "task";
+            d.MemoryMinutes = fs.MemoryMinutes;
+
+            // 1) sensitive site lock / fixed egress
+            SiteRule site = null;
+            if (!string.IsNullOrEmpty(host))
+            {
+                site = cfg.Sites.FirstOrDefault(s => s.Enabled && DomainMatch(host, s.Domain, s.MatchSubdomains));
+            }
+            if (site != null)
+            {
+                if (site.RequireFixedEgress) d.FixedEgress = true;
+                if (cfg.Safe.FixedEgressRequired) d.FixedEgress = true;
+                if (!string.IsNullOrEmpty(site.LockedNodeId))
+                {
+                    d.Source = "site";
+                    d.RuleName = "敏感网站锁定: " + site.Domain;
+                    d.Mode = "lock";
+                    d.NodeId = site.LockedNodeId;
+                    d.Candidates = new List<string> { site.LockedNodeId };
+                    d.Protected = true;
+                    FinishDecision(d, visible, function, null, preferredNodeId);
+                    return d;
+                }
+            }
+            if (cfg.Safe.FixedEgressRequired) d.FixedEgress = true;
+
+            // 2) rules: most specific match first, then higher priority, then older
+            RouteRule matched = null;
+            var rules = cfg.Rules.Where(r => r.Enabled).ToList();
+            var ordered = rules
+                .Select(r => new { r, spec = (string.IsNullOrEmpty(r.MatchFunction) ? 0 : 1) + (string.IsNullOrEmpty(r.MatchSite) ? 0 : 1) + (string.IsNullOrEmpty(r.MatchClient) ? 0 : 1) + (string.IsNullOrEmpty(r.MatchProject) ? 0 : 1) })
+                .Where(x => MatchRule(x.r, function, host, clientId, projectId))
+                .OrderByDescending(x => x.spec).ThenByDescending(x => x.r.Priority).ThenBy(x => x.r.CreatedAt)
+                .Select(x => x.r).ToList();
+            foreach (var r in ordered)
+            {
+                if (r.Mode == "inherit") continue;
+                matched = r;
+                break;
+            }
+
+            if (matched != null)
+            {
+                d.RuleId = matched.Id;
+                d.RuleName = matched.Name;
+                d.Source = "rule";
+                d.Mode = matched.Mode;
+                d.NodeId = matched.TargetId ?? "";
+                if (!string.IsNullOrEmpty(matched.MemoryScope) && matched.MemoryScope != "inherit") d.MemoryScope = matched.MemoryScope;
+                if (matched.MemoryMinutes > 0) d.MemoryMinutes = matched.MemoryMinutes;
+            }
+            else
+            {
+                d.Mode = cfg.DefaultRouteMode;
+                d.NodeId = cfg.DefaultRouteNodeId ?? "";
+                if (string.IsNullOrEmpty(d.MemoryScope) || d.MemoryScope == "inherit") d.MemoryScope = cfg.DefaultRouteMemory;
+            }
+
+            FinishDecision(d, visible, function, matched, preferredNodeId);
+            return d;
+        }
+
+        private static bool MatchRule(RouteRule r, string function, string host, string clientId, string projectId)
+        {
+            if (!string.IsNullOrEmpty(r.MatchFunction) && r.MatchFunction != function) return false;
+            if (!string.IsNullOrEmpty(r.MatchSite) && !DomainMatch(host, r.MatchSite, true)) return false;
+            if (!string.IsNullOrEmpty(r.MatchClient) && r.MatchClient != clientId) return false;
+            if (!string.IsNullOrEmpty(r.MatchProject) && r.MatchProject != projectId) return false;
+            return true;
+        }
+
+        private static string ReadMemory(string function, string scope)
+        {
+            if (scope == "permanent" || scope == "timed")
+            {
+                var fs = ConfigStore.Config.Functions.ContainsKey(function ?? "") ? ConfigStore.Config.Functions[function ?? ""] : null;
+                if (fs == null || string.IsNullOrEmpty(fs.LastNodeId)) return "";
+                if (scope == "timed" && fs.MemoryMinutes > 0 && Json.NowMs() > fs.LastUpdatedAt + (long)fs.MemoryMinutes * 60000) return "";
+                return fs.LastNodeId;
+            }
+            if (scope == "session" || scope == "run")
+            {
+                lock (Gate) { string v; return SessionMemory.TryGetValue(function ?? "", out v) ? v : ""; }
+            }
+            return "";
+        }
+
+        private static void FinishDecision(RouteDecision d, List<ResourceInfo> visible, string function, RouteRule rule = null, string preferredNodeId = null)
+        {
+            var cfg = ConfigStore.Config;
+            var candidates = visible.Where(r => r.Available).ToList();
+            if (rule != null)
+            {
+                if (d.Mode == "region" || !string.IsNullOrEmpty(rule.Region) && d.Mode == "region")
+                    candidates = candidates.Where(r => string.Equals(r.Region, rule.Region, StringComparison.OrdinalIgnoreCase)).ToList();
+                if (d.Mode == "group")
+                    candidates = candidates.Where(r => string.Equals(r.Group, rule.Group, StringComparison.OrdinalIgnoreCase)).ToList();
+            }
+            d.Candidates = candidates.Select(r => r.Id).ToList();
+
+            // fixed egress expected IP
+            if (d.FixedEgress && !string.IsNullOrEmpty(d.NodeId))
+            {
+                string ip; if (cfg.Safe.ExpectedExitIpByNode.TryGetValue(d.NodeId, out ip)) d.ExpectedIp = ip;
+            }
+
+            switch (d.Mode)
+            {
+                case "lock":
+                    if (string.IsNullOrEmpty(d.NodeId)) { d.Error = "锁定规则未指定节点"; return; }
+                    var res = visible.FirstOrDefault(r => r.Id == d.NodeId) ?? FindResource(d.NodeId);
+                    if (res == null) { d.Error = "锁定的节点不存在"; return; }
+                    if (!res.Available) { d.Error = "NODE_UNAVAILABLE: 锁定的节点当前不可用，安全策略禁止自动切换"; return; }
+                    d.Candidates = new List<string> { d.NodeId };
+                    return;
+                case "failover":
+                    var chain = new List<string>();
+                    if (!string.IsNullOrEmpty(d.NodeId)) chain.Add(d.NodeId);
+                    if (rule != null && rule.FallbackIds != null) chain.AddRange(rule.FallbackIds);
+                    chain = chain.Where(id => candidates.Any(c => c.Id == id)).Distinct().ToList();
+                    if (chain.Count == 0) { d.Error = "故障转移链没有可用节点"; return; }
+                    d.NodeId = chain[0];
+                    d.Candidates = chain;
+                    if (d.Protected) { d.Error = "SAFE_MODE_NO_FAILOVER: 安全模式禁止故障转移，请关闭安全模式或改用固定节点"; return; }
+                    return;
+                case "ask":
+                    d.NeedsConfirm = true;
+                    break;
+            }
+
+            // preferred (task-level) then memory
+            string pick = !string.IsNullOrEmpty(preferredNodeId) && d.Candidates.Contains(preferredNodeId) ? preferredNodeId : null;
+            if (pick == null) { var m = ReadMemory(function, d.MemoryScope); if (!string.IsNullOrEmpty(m) && d.Candidates.Contains(m)) pick = m; }
+            if (pick == null && !string.IsNullOrEmpty(d.NodeId) && d.Candidates.Contains(d.NodeId)) pick = d.NodeId;
+
+            if (d.Mode == "auto-latency")
+            {
+                var best = candidates.Where(c => d.Candidates.Contains(c.Id)).OrderBy(c => { var n = ConfigStore.FindNode(c.Id); return n != null && n.LatencyMs >= 0 ? n.LatencyMs : int.MaxValue; }).FirstOrDefault();
+                if (best != null) pick = best.Id;
+            }
+            if (pick == null && candidates.Count > 0) pick = candidates[0].Id;
+            d.NodeId = pick ?? "";
+
+            if (d.Mode == "pin" && !string.IsNullOrEmpty(rule != null ? rule.TargetId : null) && d.NodeId != rule.TargetId)
+            {
+                // target unavailable: normal mode may fall back within allowed nodes
+                ConfigStore.Log("policy", "默认指定节点不可用，已按授权范围改选: " + rule.TargetId, "warn");
+            }
+            if (string.IsNullOrEmpty(d.NodeId)) d.Error = "NO_AVAILABLE_ROUTE: 没有可用线路（或 AI 未被授权查看任何节点）";
+        }
+
+        public static void RecordChoice(string function, string nodeId, string scope)
+        {
+            if (string.IsNullOrEmpty(function)) return;
+            lock (Gate) { SessionMemory[function] = nodeId; }
+            var cfg = ConfigStore.Config;
+            if (!cfg.Functions.ContainsKey(function)) cfg.Functions[function] = new FunctionSetting();
+            if (scope == "permanent" || scope == "timed")
+            {
+                cfg.Functions[function].LastNodeId = nodeId;
+                cfg.Functions[function].LastUpdatedAt = Json.NowMs();
+                ConfigStore.Save();
+            }
+        }
+
+        public static void ClearMemory(string function)
+        {
+            lock (Gate) { SessionMemory.Remove(function ?? ""); }
+            if (ConfigStore.Config.Functions.ContainsKey(function ?? ""))
+            {
+                ConfigStore.Config.Functions[function].LastNodeId = "";
+                ConfigStore.Config.Functions[function].LastUpdatedAt = 0;
+                ConfigStore.Save();
+            }
+        }
+    }
+}

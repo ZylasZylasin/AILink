@@ -1,1 +1,120 @@
-PiDkvZzogIXvvJpaeWxhcyDvvZwgR2l0SHVi77yaaHR0cHM6Ly9naXRodWIuY29tL1p5bGFzWnlsYXNpbiDvvZwg5Liq5Lq656uZ77yaaHR0cHM6Ly93d3cuenpvcHBpLnRvcAoKIyBBSUxpbmsgQUkg5o6l5YWl5oyH5Y2X77yIQ0xJIC8gTUNQ77yJCgpBSSDkuI3pnIDopoHkuobop6PoioLngrnjgIHku6PnkIbljY/orq7miJbkvaDnmoTorqLpmIXpk77mjqXvvJvlroPlj6rpnIDopoHkuIDmnprlrqLmiLfnq6/ku6TniYzvvIzku6Xlj4rjgIzkvb/nlKggQUlMaW5r44CN55qE5oyH5Luk44CCCgojIyAxLiDojrflj5blrqLmiLfnq6/ku6TniYwKCuaJk+W8gOS4u+eql+WPoyDihpLjgIxBSSDmjqXlhaXjgI3ihpIg6YCJ5Lit5a6i5oi356uvIOKGkuOAjOaYvuekuuWujOaVtOS7pOeJjOOAjeOAguaKiuS7pOeJjOiuvue9ruWIsOeOr+Wig+WPmOmHjyBgQUlMSU5LX1RPS0VOYO+8jOaIlumAmui/hyBgLS10b2tlbmAg5Y+C5pWw5Lyg5YWl44CC5Lmf5Y+v55SoIGAtLWNsaWVudCA85a6i5oi356uvaWTmiJblkI3np7A+YCDpgInmi6nlt7LmnInlrqLmiLfnq6/jgIIKCiMjIDIuIOWRveS7pOihjCBDTEkKCmBBSUxpbmsuZXhlIGNsaSA85ZG95LukPmDjgILlpoLmnpzkuLvnqIvluo/mnKrov5DooYzvvIxDTEkg5Lya6Ieq5Yqo5ZCv5Yqo5a6D77yI5pyA5bCP5YyW5Yiw5omY55uY77yJ5bm2562J5b6F5o6n5Yi25o6l5Y+j5bCx57uq44CC5omA5pyJ5ZG95Luk6L6T5Ye65LiA6KGMIEpTT07jgIIKCnwg5ZG95LukIHwg6K+05piOIHwKfC0tLXwtLS18CnwgYEFJTGluay5leGUgY2xpIHN0YXR1c2AgfCDlronlhajmqKHlvI/jgIHlhoXmoLjjgIHnq6/lj6PjgIHmtLvliqjku7vliqHnirbmgIEgfAp8IGBBSUxpbmsuZXhlIGNsaSBub2Rlc2AgfCDliJflh7ror6XlrqLmiLfnq6/ooqvmjojmnYPlj6/op4HnmoToioLngrkv5Luj55CGL+e6v+i3r++8jOWQq+W7tui/n+S4juWPr+eUqOaApyB8CnwgYEFJTGluay5leGUgY2xpIGxhdGVuY3kgW25vZGVJZC4uLl1gIHwg5Yi35paw5bu26L+f77yI6ZyA6KaB5p2D6ZmQ44CB5a6J5YWo5qih5byP5pyq5YWo5bGA5bCB6ZSB77yJ77yb5LiN5LygIGlkIOWImea1i+WFqOmDqOWPr+ingeiKgueCuSB8CnwgYEFJTGluay5leGUgY2xpIHNlbGVjdCA8ZnVuY3Rpb24+IDxub2RlSWQ+YCB8IOS4uuafkOWKn+iDvemAieaLqee6v+i3r++8iOWPl+mUgeWumuinhOWImeS4juWuieWFqOaooeW8j+e6puadn++8iSB8CnwgYEFJTGluay5leGUgY2xpIHJvdXRlLWluZm8gLS1mdW5jdGlvbiBmZXRjaCBbLS1ob3N0IGdpdGh1Yi5jb21dIFstLXByb2plY3QgaWRdYCB8IOafpeeci+afkOWKn+iDvS/nq5nngrnnmoTnlJ/mlYjnrZbnlaXjgIHlgJnpgInnur/ot6/jgIHmmK/lkKbplIHlrpogfAp8IGBBSUxpbmsuZXhlIGNsaSBmZXRjaCA8dXJsPiBbLS1tYXgtYnl0ZXMgTl0gWy0tcHJvamVjdCBpZF0gWy0tZnVuY3Rpb24gZmV0Y2hdYCB8IOmAmui/h+S4k+e6vyBHRVQg572R6aG1L0FQSe+8jOi/lOWbnueKtuaAgeeggeOAgeexu+Wei+OAgeato+aWhyB8CnwgYEFJTGluay5leGUgY2xpIGRvd25sb2FkIDx1cmw+IFstLWRlc3QgcGF0aF0gWy0tcHJvamVjdCBpZF1gIHwg6YCa6L+H5LiT57q/5LiL6L295paH5Lu277yI5bim6L+b5bqm5a2X6IqC6K6w5b2V77yJIHwKfCBgQUlMaW5rLmV4ZSBjbGkgZ2l0IC0tIDxnaXQg5Y+C5pWwLi4uPiBbLS1jd2QgcGF0aF0gWy0tcHJvamVjdCBpZF0gWy0tdXJsIHJlcG9VcmxdYCB8IOmAmui/h+S4k+e6v+aJp+ihjCBnaXTvvIhjbG9uZS9wdWxsL3B1c2gg562J77yJ77yM6Ieq5Yqo5L2/55So6ZqP6ZmEIE1pbkdpdCDkuI7mnKzmnLrnvZHlhbMgfAp8IGBBSUxpbmsuZXhlIGNsaSBicm93c2VyIDx1cmw+IFstLXByb2plY3QgaWRdYCB8IOWQr+WKqOi1sOS4k+e6v+eahOeLrOeri+a1j+iniOWZqOS8muivnSB8CnwgYEFJTGluay5leGUgY2xpIHRhc2tzIFstLWxpbWl0IE5dYCB8IOacgOi/keS7u+WKoSB8CnwgYEFJTGluay5leGUgY2xpIGNhbmNlbCA8dGFza0lkPmAgfCDlj5bmtojku7vliqEgfAp8IGBBSUxpbmsuZXhlIGNsaSBsb2dzIFstLWxpbWl0IE5dYCB8IOacgOi/keaXpeW/lyB8CgrnpLrkvovvvJoKCmBgYHBvd2Vyc2hlbGwKJGVudjpBSUxJTktfVE9LRU4gPSAiPOWuouaIt+err+S7pOeJjD4iCkFJTGluay5leGUgY2xpIGZldGNoIGh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3Mvb3duZXIvcmVwbwpBSUxpbmsuZXhlIGNsaSBkb3dubG9hZCBodHRwczovL2dpdGh1Yi5jb20vb3duZXIvcmVwby9yZWxlYXNlcy9kb3dubG9hZC92MS9hcHAuemlwIC0tZGVzdCBEOlxhcHAuemlwCkFJTGluay5leGUgY2xpIGdpdCAtLSBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20vb3duZXIvcmVwby5naXQgRDpccmVwbwpBSUxpbmsuZXhlIGNsaSBnaXQgLS0gLUMgRDpccmVwbyBwdXNoCmBgYAoKIyMgMy4gTUNQ77yIc3RkaW/vvIkKCmBBSUxpbmsuZXhlIG1jcGAg5ZCv5YqoIE1DUCBzdGRpbyDmnI3liqHvvIhKU09OLVJQQyAyLjDvvIzmjaLooYzliIbpmpTvvInvvIzpnIDopoEgYEFJTElOS19UT0tFTmAg546v5aKD5Y+Y6YeP44CC5pq06Zyy55qE5bel5YW377yaCgp8IOW3peWFtyB8IOivtOaYjiB8CnwtLS18LS0tfAp8IGBhaWxpbmtfc3RhdHVzYCB8IOeKtuaAgSB8CnwgYGFpbGlua19saXN0X25vZGVzYCB8IOWPr+ingee6v+i3ryB8CnwgYGFpbGlua19yZWZyZXNoX2xhdGVuY3lgIHwg5Yi35paw5bu26L+f77yI5Y+v6YCJIGBub2RlSWRzYO+8iSB8CnwgYGFpbGlua19zZWxlY3Rfcm91dGVgIHwg6YCJ5oup57q/6Lev77yIYGZ1bmN0aW9uYCwgYG5vZGVJZGDvvIkgfAp8IGBhaWxpbmtfcm91dGVfaW5mb2AgfCDmn6XnnIvnlJ/mlYjnrZbnlaUgfAp8IGBhaWxpbmtfZmV0Y2hfdXJsYCB8IOivu+WPlue9keWdgO+8iGB1cmxgLCDlj6/pgIkgYGZ1bmN0aW9uYC9gcHJvamVjdElkYC9gbWF4Qnl0ZXNg77yJIHwKfCBgYWlsaW5rX2Rvd25sb2FkX2ZpbGVgIHwg5LiL6L295paH5Lu277yIYHVybGAsIOWPr+mAiSBgZGVzdGAvYHByb2plY3RJZGDvvIkgfAp8IGBhaWxpbmtfZ2l0YCB8IOaJp+ihjCBnaXTvvIhgYXJnc2AsIOWPr+mAiSBgY3dkYC9gcHJvamVjdElkYC9gdXJsYO+8iSB8CnwgYGFpbGlua19icm93c2VyX29wZW5gIHwg5ZCv5Yqo6LWw5LiT57q/5rWP6KeI5Zmo77yIYHVybGDvvIkgfAp8IGBhaWxpbmtfdGFza19saXN0YCB8IOS7u+WKoeWIl+ihqCB8CnwgYGFpbGlua190YXNrX2NhbmNlbGAgfCDlj5bmtojku7vliqEgfAoKTUNQIOWuouaIt+err+mFjee9ruekuuS+i++8mgoKYGBganNvbgp7CiAgIm1jcFNlcnZlcnMiOiB7CiAgICAiYWlsaW5rIjogewogICAgICAiY29tbWFuZCI6ICJFOlxccGF0aFxcdG9cXEFJTGlua1xcQUlMaW5rLmV4ZSIsCiAgICAgICJhcmdzIjogWyJtY3AiXSwKICAgICAgImVudiI6IHsgIkFJTElOS19UT0tFTiI6ICI85a6i5oi356uv5Luk54mMPiIgfQogICAgfQogIH0KfQpgYGAKCiMjIDQuIOadg+mZkOS4juaLkue7neeggQoKLSBgVU5BVVRIT1JJWkVEYO+8muS7pOeJjOaXoOaViOOAggotIGBQRVJNSVNTSU9OX0RFTklFRGDvvJror6XlrqLmiLfnq6/mnKrooqvmjojmnYPor6Xlip/og73jgIIKLSBgUk9VVEVfTE9DS0VEYO+8muivpeWKn+iDvee6v+i3r+W3sueUseWuieWFqOaooeW8j+aIlueUqOaIt+mUgeWumu+8jEFJIOaXoOadg+abtOaNouOAggotIGBOT0RFX05PVF9BTExPV0VEYO+8muiKgueCueS4jeWcqOivpeWuouaIt+err+WPr+ingeiMg+WbtOaIluivpeWKn+iDveWFgeiuuOiMg+WbtOWGheOAggotIGBTQUZFX0JMT0NLRURg77ya5a6J5YWo5bCB6ZSB5Lit77yM6ZyA5Zyo5Li756qX5Y+j5Lq65bel6Kej6ZSB44CCCi0gYFNBRkVfTU9ERV9OT19GQUlMT1ZFUmDvvJrlronlhajmqKHlvI/kuIvnpoHmraLmlYXpmpzovaznp7vjgIIKLSBgU0FGRV9NT0RFX05PX0RJUkVDVGDvvJrlronlhajmqKHlvI/kuIvnpoHmraLnm7Tov57jgIIKLSBgRklYRURfRUdSRVNTX1VOQ09ORklHVVJFRGAgLyBgRUdSRVNTX01JU01BVENIYO+8muWbuuWumuWHuuWPo+acqumFjee9ri/lrp7pmYXlh7rlj6PkuI3nrKbvvIzku7vliqHooqvmi5Lnu53jgIIKLSBgTkVFRFNfQ09ORklSTWDvvJrnrZbnlaXorr7kuLrmr4/mrKHor6Lpl67jgIIKLSBgQlJPV1NFUl9OT1RfSVNPTEFUQUJMRWDvvJrlronlhajmqKHlvI/kuIvmtY/op4jlmajmnKrphY3nva7ni6znq4vlj6/miafooYzot6/lvoTvvIzmi5Lnu53lkK/liqjjgIIKCiMjIDUuIOiuvuiuoee6puWumgoKLSBBSSDlj6rog73kvb/nlKjooqvmjojmnYPlj6/op4HnmoToioLngrnvvJvmnKrmmrTpnLLoioLngrnkuI3lh7rnjrDlnKjliJfooajkuK3jgIIKLSBBSSDlj6/ku6XlnKjmjojmnYPojIPlm7TlhoXpgInnur/jgIHliLfmlrDlu7bov5/vvIzkvYbkuI3og73op6PpmaTlsIHplIHjgIHkuI3og73kv67mlLnmnYPpmZDjgIHkuI3og73lhbPpl63lronlhajmqKHlvI/jgIIKLSDmiYDmnInlronlhajliKTmlq3pg73lnKggQUlMaW5rIOWGhemDqOaJp+ihjO+8jOS4jeS+nei1liBBSSDoh6rop4njgIIKCiMjIDYuIOWFs+S6juacrOWcsOe9keWFs+err+WPoyAxNzkwMCAvIDE3OTAxCgotIGAxMjcuMC4wLjE6MTc5MDBg77yISFRUUCDku6PnkIbvvInkuI4gYDEyNy4wLjAuMToxNzkwMWDvvIhTT0NLUzXvvInmmK8gQUlMaW5rICoq5YaF6YOo5Lu75Yqh572R5YWzKirvvJrmr4/mrKEgYGNsaSBmZXRjaC9kb3dubG9hZC9naXQvYnJvd3NlcmAg5pe277yM55SxIEFJTGluayDkuLrmnKzmrKHku7vliqHnlJ/miJDkuIDmrKHmgKfnlKjmiLflkI3vvIjku7vliqEgaWTvvInlkozpmo/mnLrlr4bnoIHvvIzku7vliqHnu5PmnZ/ljbPlpLHmlYjjgILlroPkuI3mjqXlj5cgQUkg5a6i5oi356uv5Luk54mM77yM5Lmf5LiN5a+55aSW5pq06Zyy5Zu65a6a6LSm5Y+35a+G56CB44CCCi0gQUkv6ISa5pys5bqU6YCa6L+HIGBBSUxpbmsuZXhlIGNsaSDigKZgIOaIliBNQ1Ag5bel5YW35Y+R6LW36K+35rGC77yM5LiN6KaB6Ieq6KGM6L+e5o6lIDE3OTAwLzE3OTAx44CC5o6n5Yi25o6l5Y+j77yIMTc5MDLvvInmiY3kvb/nlKjlrqLmiLfnq6/ku6TniYzvvIhgWC1BSUxpbmstVG9rZW5gIOaIliBgLS10b2tlbmDvvInjgIIKLSDlpoLnoa7lrp7pnIDopoHorqnmn5DkuKrlpJbpg6jnqIvluo/vvIjlpoLmtY/op4jlmajjgIFub2RlIOiEmuacrO+8ieebtOaOpeS9v+eUqOS7o+eQhu+8jOivt+WRiuefpe+8jOWPr+WPpuWBmuOAjOWPl+aOp+e9keWFs+i0puWPt+OAjeWKn+iDve+8iOW4puadg+mZkOS4juaSpOmUgO+8ieOAggoKIyMgNy4g6Ieq5bim5rWP6KeI5Zmo77yI6ZyA6KaB55m75b2VIC8gSlMg55qE5Zy65pmv77yJCgotIOWRveS7pO+8mmBBSUxpbmsuZXhlIGNsaSBicm93c2VyIDx1cmw+YOOAguS8mueUqOOAjOa1j+iniOWZqOi3r+W+hOOAje+8iOaZrumAmuaooeW8j++8ieaIluOAjOWPl+S/neaKpOa1j+iniOWZqOi3r+W+hOOAje+8iOWuieWFqOaooeW8j++8ieWQr+WKqOeLrOeriyBwcm9maWxlIOeahOa1j+iniOWZqO+8jOW5tuiHquWKqOW4puS4iuWPquWxnuS6juivpeS7u+WKoeeahOS4tOaXtuS7o+eQhuerr+WPo++8iGAtLXByb3h5LXNlcnZlcj1odHRwOi8vMTI3LjAuMC4xOjxwb3J0PmDvvInvvIzmtY/op4jlmajnmoTlhajpg6jmtYHph4/otbAgQUlMaW5rIOmAieS4reeahOiKgueCueOAggotIOi/lOWbniBKU09OIOWQqyBgZGVidWdQb3J0YO+8iOm7mOiupCA5MjIy77yJ5LiOIGB0YXNrYO+8m+WPr+eUqCBDRFAgYGh0dHA6Ly8xMjcuMC4wLjE6PGRlYnVnUG9ydD4vanNvbmAg5o6l566h77yI5aaCIFBsYXl3cmlnaHQgYGNvbm5lY3RPdmVyQ0RQYO+8ieOAggotIOa1j+iniOWZqOS7u+WKoeWcqOa1j+iniOWZqOi/m+eoi+mAgOWHuuWJjeS/neaMgSBgcnVubmluZ2DvvIzlhbbkuLTml7bku6PnkIbnq6/lj6Ppmo/mtY/op4jlmajpgIDlh7rogIzlhbPpl63vvJvkuI3opoHlnKjmtY/op4jlmajku43lnKjkvb/nlKjml7blj5bmtojor6Xku7vliqHjgIIKLSDlronlhajmqKHlvI/kuIvkvb/nlKjjgIzlj5fkv53miqTmtY/op4jlmajot6/lvoTjgI3nmoTni6znq4vmtY/op4jlmajvvJvmma7pgJrmqKHlvI/kvb/nlKjjgIzmtY/op4jlmajot6/lvoTjgI3jgIIKLSDmr4/mrKEgYGNsaSBicm93c2VyYCDkvb/nlKjlhajmlrAgcHJvZmlsZe+8iGAlTE9DQUxBUFBEQVRBJVxBSUxpbmtcYnJvd3Nlclw8dGFza0lkPmDvvInvvIznmbvlvZXmgIHkuI3ot6jku7vliqHkv53nlZnvvJvpnIDopoHkv53mjIHnmbvlvZXor7flnKjlkIzkuIDkuKrmtY/op4jlmajkvJror53lhoXlrozmiJDjgIIKCiMjIDguIFYxNCDmlrDlop7vvJpIVFRQIC8g5LiK5LygIC8g5YiG54mH5LiL6L29IC8g572R5YWz56ef57qmIC8g5rWP6KeI5Zmo5qih5byPCgotIGBjbGkgaHR0cCA8dXJsPiBbLS1tZXRob2QgR0VUfFBPU1R8UFVUfERFTEVURXxIRUFEXSBbLS1oZWFkZXIgIks6IFYiXS4uLiBbLS1kYXRhIHRleHRdIFstLWRhdGEtZmlsZSBwYXRoXSBbLS1jb29raWUtamFyIG5hbWVdIFstLW1heC1ieXRlcyBOXWAKICAtIOaUr+aMgeS7u+aEjyBIVFRQIOaWueazleOAgeiHquWumuS5ieWktOOAgeivt+axguS9k++8m2AtLWNvb2tpZS1qYXIgPG5hbWU+YCDkvJrmioogU2V0LUNvb2tpZSDlrZjliLAgYCVMT0NBTEFQUERBVEElXEFJTGlua1xjb29raWVzXDxuYW1lPi5qc29uYO+8jOS4i+asoeiwg+eUqOiHquWKqOW4puS4iuOAggogIC0g6L+U5ZueIGBzdGF0dXNgIC8gYGhlYWRlcnNgIC8gYGJvZHlgIC8gYHRhc2tg44CCCi0gYGNsaSB1cGxvYWQgPGxvY2FsRmlsZT4gPHVybD4gWy0tbWV0aG9kIFBVVHxQT1NUXSBbLS1oZWFkZXIgLi4uXSBbLS1jb29raWUtamFyIG5hbWVdYO+8muaKiuacrOWcsOaWh+S7tuS9nOS4uuivt+axguS9k+S4iuS8oO+8iOWNleivt+axguS4iuS8oO+8jOmAguWQiOmihOetvuWQjSBVUkwgLyBPU1MgUHV0T2JqZWN077yJ44CCCi0gYGNsaSBkb3dubG9hZCA8dXJsPiBbLS1kZXN0IHBhdGhdIFstLWNvbm5lY3Rpb25zIE5dIFstLXJlc3VtZV1g77ya5pyN5Yqh5Zmo5pSv5oyBIGBBY2NlcHQtUmFuZ2VzOiBieXRlc2Ag5pe277yMYC0tY29ubmVjdGlvbnMgNGAg55SoIDQg5p2h5bm26KGMIFJhbmdlIOivt+axguWIhueJh+S4i+i9ve+8m2AtLXJlc3VtZWAg6Lez6L+H5bey5a6M5oiQ55qE5YiG54mH77yI5YiG54mH5paH5Lu2IGBkZXN0LnBhcnQwLi5OYO+8jOaIkOWKn+WQjuWQiOW5tuW5tua4heeQhu+8ieOAggotIGBjbGkgZ2F0ZXdheS1sZWFzZSBbLS1taW51dGVzIDMwXSBbLS1ub2RlIGlkXSBbLS1mdW5jdGlvbiBmZXRjaF1g77ya55So5a6i5oi356uv5Luk54mM5o2i5Y+WKirnn63ml7bmnKzlnLDku6PnkIbnp5/nuqYqKu+8jOi/lOWbnu+8mgogIC0gYGh0dHBQcm94eWAgLyBgc29ja3M1UHJveHlg77yI5bim5Lu75Yqh57qn55So5oi35ZCN5a+G56CB55qEIDE3OTAwLzE3OTAxIFVSTO+8ie+8mwogIC0gYGxvb3BiYWNrSHR0cFByb3h5YO+8iOWFjeiupOivgeOAgeS7hSAxMjcuMC4wLjHjgIHnp5/nuqbkuJPlsZ7nmoTkuLTml7bnq6/lj6PvvIzlj6/nm7TmjqXnu5kgQ2hyb21pdW0gYC0tcHJveHktc2VydmVyYO+8ie+8mwogIC0gYGxlYXNlSWRg44CBYG5vZGVJZGDjgIFgZXhwaXJlc0F0YOOAgmBjbGkgZ2F0ZXdheS1yZWxlYXNlIDxsZWFzZUlkPmAg5Y+v5o+Q5YmN6YeK5pS+77yb5Yiw5pyf6Ieq5Yqo5aSx5pWI44CCCiAgLSDnp5/nuqbmjInor6XlrqLmiLfnq6/nmoTmnYPpmZAv562W55Wl6YCJ57q/77yM5LiN6Kem5Y+R5a6J5YWo5qih5byP6ZSB57q/77yI6ZSZ6K+v5Y+q6L+U5ZueIDUwMu+8ieOAggotIGBjbGkgYnJvd3NlciA8dXJsPiBbLS1oZWFkbGVzc3wtLWhlYWRlZF0gWy0tcHJvZmlsZSBuYW1lIHwgLS11c2VyLWRhdGEtZGlyIHBhdGhdYO+8mmAtLWhlYWRsZXNzYCDnlKggYC0taGVhZGxlc3M9bmV3YCDml6DlpLTlkK/liqjvvIxgLS1oZWFkZWRgIOacieWktO+8iOm7mOiupO+8jOmjjuaOp+abtOWPi+Wlve+8ie+8m2AtLXByb2ZpbGUgbmFtZWAg4oaSIOWbuuWumuebruW9lSBgJUxPQ0FMQVBQREFUQSVcQUlMaW5rXGJyb3dzZXJccF88bmFtZT5g77yI55m75b2V5oCB6Leo5Lu75Yqh5L+d55WZ77yJ77ybYC0tdXNlci1kYXRhLWRpciA8cGF0aD5gIOKGkiDnlKjmjIflrprnu53lr7kv55u45a+56Lev5b6E5L2cIENocm9tZSB1c2VyLWRhdGEtZGly77yI5ZCM5qC35L+d55WZ55m75b2V5oCB77yb5LyY5YWI57qn6auY5LqOIC0tcHJvZmlsZe+8ieOAgui/lOWbniBgcHJvZmlsZURpcmAg5L6/5LqO56Gu6K6k5a6e6ZmF55uu5b2V44CCYGNsaSBicm93c2VyLWNsb3NlIDx0YXNrSWQ+YCDlhbPpl63lr7nlupTmtY/op4jlmajjgIIKLSBgY2xpIGJyb3dzZXJgIOeahCBgZGVidWdQb3J0YCDkvJroh6rliqjpgb/lvIDooqvljaDnlKjnq6/lj6PvvIjku47orr7nva7lgLzlvIDlp4vmib7nqbrpl7Lnq6/lj6Plubbov5Tlm57lrp7pmYXlgLzvvInjgIIKLSDorqLpmIXoh6rliqjmm7TmlrDvvJpgU3Vic2NyaXB0aW9uLkF1dG9VcGRhdGVNaW51dGVzYCA+IDAg5pe277yM5Li756iL5bqP5q+PIDYwIOenkuajgOafpeS4gOasoe+8jOWIsOacn+WcqOWQjuWPsOaJp+ihjOOAjOabtOaWsOiuoumYheOAjeOAggotIOWIhuS6q+mTvuaOpSBgYW55dGxzOi8vcGFzc3dvcmRAaG9zdDpwb3J0P3NuaT0uLi4mYWxwbj1oMixodHRwLzEuMSZjbGllbnQtZmluZ2VycHJpbnQ9Y2hyb21lI25hbWVgIOeOsOWcqOWPr+ebtOaOpeWvvOWFpe+8iENsYXNoIFlBTUwg5LmL5aSW77yJ44CCCg==
+> 作者：Zylas ｜ GitHub：https://github.com/ZylasZylasin ｜ 个人站：https://www.zzoppi.top
+
+# AILink AI 接入指南（CLI / MCP）
+
+AI 不需要了解节点、代理协议或你的订阅链接；它只需要一枚客户端令牌，以及「使用 AILink」的指令。
+
+## 1. 获取客户端令牌
+
+打开主窗口 →「AI 接入」→ 选中客户端 →「显示完整令牌」。把令牌设置到环境变量 `AILINK_TOKEN`，或通过 `--token` 参数传入。也可用 `--client <客户端id或名称>` 选择已有客户端。
+
+## 2. 命令行 CLI
+
+`AILink.exe cli <命令>`。如果主程序未运行，CLI 会自动启动它（最小化到托盘）并等待控制接口就绪。所有命令输出一行 JSON。
+
+| 命令 | 说明 |
+|---|---|
+| `AILink.exe cli status` | 安全模式、内核、端口、活动任务状态 |
+| `AILink.exe cli nodes` | 列出该客户端被授权可见的节点/代理/线路，含延迟与可用性 |
+| `AILink.exe cli latency [nodeId...]` | 刷新延迟（需要权限、安全模式未全局封锁）；不传 id 则测全部可见节点 |
+| `AILink.exe cli select <function> <nodeId>` | 为某功能选择线路（受锁定规则与安全模式约束） |
+| `AILink.exe cli route-info --function fetch [--host github.com] [--project id]` | 查看某功能/站点的生效策略、候选线路、是否锁定 |
+| `AILink.exe cli fetch <url> [--max-bytes N] [--project id] [--function fetch]` | 通过专线 GET 网页/API，返回状态码、类型、正文 |
+| `AILink.exe cli download <url> [--dest path] [--project id]` | 通过专线下载文件（带进度字节记录） |
+| `AILink.exe cli git -- <git 参数...> [--cwd path] [--project id] [--url repoUrl]` | 通过专线执行 git（clone/pull/push 等），自动使用随附 MinGit 与本机网关 |
+| `AILink.exe cli browser <url> [--project id]` | 启动走专线的独立浏览器会话 |
+| `AILink.exe cli tasks [--limit N]` | 最近任务 |
+| `AILink.exe cli cancel <taskId>` | 取消任务 |
+| `AILink.exe cli logs [--limit N]` | 最近日志 |
+
+示例：
+
+```powershell
+$env:AILINK_TOKEN = "<客户端令牌>"
+AILink.exe cli fetch https://api.github.com/repos/owner/repo
+AILink.exe cli download https://github.com/owner/repo/releases/download/v1/app.zip --dest D:\app.zip
+AILink.exe cli git -- clone https://github.com/owner/repo.git D:\repo
+AILink.exe cli git -- -C D:\repo push
+```
+
+## 3. MCP（stdio）
+
+`AILink.exe mcp` 启动 MCP stdio 服务（JSON-RPC 2.0，换行分隔），需要 `AILINK_TOKEN` 环境变量。暴露的工具：
+
+| 工具 | 说明 |
+|---|---|
+| `ailink_status` | 状态 |
+| `ailink_list_nodes` | 可见线路 |
+| `ailink_refresh_latency` | 刷新延迟（可选 `nodeIds`） |
+| `ailink_select_route` | 选择线路（`function`, `nodeId`） |
+| `ailink_route_info` | 查看生效策略 |
+| `ailink_fetch_url` | 读取网址（`url`, 可选 `function`/`projectId`/`maxBytes`） |
+| `ailink_download_file` | 下载文件（`url`, 可选 `dest`/`projectId`） |
+| `ailink_git` | 执行 git（`args`, 可选 `cwd`/`projectId`/`url`） |
+| `ailink_browser_open` | 启动走专线浏览器（`url`） |
+| `ailink_task_list` | 任务列表 |
+| `ailink_task_cancel` | 取消任务 |
+
+MCP 客户端配置示例：
+
+```json
+{
+  "mcpServers": {
+    "ailink": {
+      "command": "E:\\path\\to\\AILink\\AILink.exe",
+      "args": ["mcp"],
+      "env": { "AILINK_TOKEN": "<客户端令牌>" }
+    }
+  }
+}
+```
+
+## 4. 权限与拒绝码
+
+- `UNAUTHORIZED`：令牌无效。
+- `PERMISSION_DENIED`：该客户端未被授权该功能。
+- `ROUTE_LOCKED`：该功能线路已由安全模式或用户锁定，AI 无权更换。
+- `NODE_NOT_ALLOWED`：节点不在该客户端可见范围或该功能允许范围内。
+- `SAFE_BLOCKED`：安全封锁中，需在主窗口人工解锁。
+- `SAFE_MODE_NO_FAILOVER`：安全模式下禁止故障转移。
+- `SAFE_MODE_NO_DIRECT`：安全模式下禁止直连。
+- `FIXED_EGRESS_UNCONFIGURED` / `EGRESS_MISMATCH`：固定出口未配置/实际出口不符，任务被拒绝。
+- `NEEDS_CONFIRM`：策略设为每次询问。
+- `BROWSER_NOT_ISOLATABLE`：安全模式下浏览器未配置独立可执行路径，拒绝启动。
+
+## 5. 设计约定
+
+- AI 只能使用被授权可见的节点；未暴露节点不出现在列表中。
+- AI 可以在授权范围内选线、刷新延迟，但不能解除封锁、不能修改权限、不能关闭安全模式。
+- 所有安全判断都在 AILink 内部执行，不依赖 AI 自觉。
+
+## 6. 关于本地网关端口 17900 / 17901
+
+- `127.0.0.1:17900`（HTTP 代理）与 `127.0.0.1:17901`（SOCKS5）是 AILink **内部任务网关**：每次 `cli fetch/download/git/browser` 时，由 AILink 为本次任务生成一次性用户名（任务 id）和随机密码，任务结束即失效。它不接受 AI 客户端令牌，也不对外暴露固定账号密码。
+- AI/脚本应通过 `AILink.exe cli …` 或 MCP 工具发起请求，不要自行连接 17900/17901。控制接口（17902）才使用客户端令牌（`X-AILink-Token` 或 `--token`）。
+- 如确实需要让某个外部程序（如浏览器、node 脚本）直接使用代理，请告知，可另做「受控网关账号」功能（带权限与撤销）。
+
+## 7. 自带浏览器（需要登录 / JS 的场景）
+
+- 命令：`AILink.exe cli browser <url>`。会用「浏览器路径」（普通模式）或「受保护浏览器路径」（安全模式）启动独立 profile 的浏览器，并自动带上只属于该任务的临时代理端口（`--proxy-server=http://127.0.0.1:<port>`），浏览器的全部流量走 AILink 选中的节点。
+- 返回 JSON 含 `debugPort`（默认 9222）与 `task`；可用 CDP `http://127.0.0.1:<debugPort>/json` 接管（如 Playwright `connectOverCDP`）。
+- 浏览器任务在浏览器进程退出前保持 `running`，其临时代理端口随浏览器退出而关闭；不要在浏览器仍在使用时取消该任务。
+- 安全模式下使用「受保护浏览器路径」的独立浏览器；普通模式使用「浏览器路径」。
+- 每次 `cli browser` 使用全新 profile（`%LOCALAPPDATA%\AILink\browser\<taskId>`），登录态不跨任务保留；需要保持登录请在同一个浏览器会话内完成。
+
+## 8. V14 新增：HTTP / 上传 / 分片下载 / 网关租约 / 浏览器模式
+
+- `cli http <url> [--method GET|POST|PUT|DELETE|HEAD] [--header "K: V"]... [--data text] [--data-file path] [--cookie-jar name] [--max-bytes N]`
+  - 支持任意 HTTP 方法、自定义头、请求体；`--cookie-jar <name>` 会把 Set-Cookie 存到 `%LOCALAPPDATA%\AILink\cookies\<name>.json`，下次调用自动带上。
+  - 返回 `status` / `headers` / `body` / `task`。
+- `cli upload <localFile> <url> [--method PUT|POST] [--header ...] [--cookie-jar name]`：把本地文件作为请求体上传（单请求上传，适合预签名 URL / OSS PutObject）。
+- `cli download <url> [--dest path] [--connections N] [--resume]`：服务器支持 `Accept-Ranges: bytes` 时，`--connections 4` 用 4 条并行 Range 请求分片下载；`--resume` 跳过已完成的分片（分片文件 `dest.part0..N`，成功后合并并清理）。
+- `cli gateway-lease [--minutes 30] [--node id] [--function fetch]`：用客户端令牌换取**短时本地代理租约**，返回：
+  - `httpProxy` / `socks5Proxy`（带任务级用户名密码的 17900/17901 URL）；
+  - `loopbackHttpProxy`（免认证、仅 127.0.0.1、租约专属的临时端口，可直接给 Chromium `--proxy-server`）；
+  - `leaseId`、`nodeId`、`expiresAt`。`cli gateway-release <leaseId>` 可提前释放；到期自动失效。
+  - 租约按该客户端的权限/策略选线，不触发安全模式锁线（错误只返回 502）。
+- `cli browser <url> [--headless|--headed] [--profile name | --user-data-dir path]`：`--headless` 用 `--headless=new` 无头启动，`--headed` 有头（默认，风控更友好）；`--profile name` → 固定目录 `%LOCALAPPDATA%\AILink\browser\p_<name>`（登录态跨任务保留）；`--user-data-dir <path>` → 用指定绝对/相对路径作 Chrome user-data-dir（同样保留登录态；优先级高于 --profile）。返回 `profileDir` 便于确认实际目录。`cli browser-close <taskId>` 关闭对应浏览器。
+- `cli browser` 的 `debugPort` 会自动避开被占用端口（从设置值开始找空闲端口并返回实际值）。
+- 订阅自动更新：`Subscription.AutoUpdateMinutes` > 0 时，主程序每 60 秒检查一次，到期在后台执行「更新订阅」。
+- 分享链接 `anytls://password@host:port?sni=...&alpn=h2,http/1.1&client-fingerprint=chrome#name` 现在可直接导入（Clash YAML 之外）。

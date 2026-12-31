@@ -1,1 +1,175 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLk5ldDsKdXNpbmcgU3lzdGVtLk5ldC5TZWN1cml0eTsKdXNpbmcgU3lzdGVtLk5ldC5Tb2NrZXRzOwp1c2luZyBTeXN0ZW0uU2VjdXJpdHkuQXV0aGVudGljYXRpb247CnVzaW5nIFN5c3RlbS5UZXh0Owp1c2luZyBTeXN0ZW0uVGhyZWFkaW5nOwoKbmFtZXNwYWNlIEFJTGluawp7CiAgICAvLy8gPHN1bW1hcnk+UmVhZC1vbmx5IGRpYWdub3N0aWMgZm9yIG9uZSBub2RlOiBzeXN0ZW0gRE5TLCBUQ1AgcmVhY2hhYmlsaXR5IGFuZCBUTFMgaGFuZHNoYWtlIHZhcmlhbnRzLjwvc3VtbWFyeT4KICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgTm9kZURpYWdub3N0aWNzCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIFRyeVRscyhzdHJpbmcgaXAsIGludCBwb3J0LCBzdHJpbmcgc25pLCBTc2xQcm90b2NvbHMgcHJvdG8sIGludCB0aW1lb3V0TXMpCiAgICAgICAgewogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdXNpbmcgKHZhciB0Y3AgPSBuZXcgVGNwQ2xpZW50KCkpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdmFyIHQgPSB0Y3AuQ29ubmVjdEFzeW5jKGlwLCBwb3J0KTsKICAgICAgICAgICAgICAgICAgICBpZiAoIXQuV2FpdCg0MDAwKSB8fCAhdGNwLkNvbm5lY3RlZCkgcmV0dXJuICLov57mjqXotoXml7YiOwogICAgICAgICAgICAgICAgICAgIHVzaW5nICh2YXIgc3NsID0gbmV3IFNzbFN0cmVhbSh0Y3AuR2V0U3RyZWFtKCksIGZhbHNlKSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBhciA9IHNzbC5CZWdpbkF1dGhlbnRpY2F0ZUFzQ2xpZW50KHNuaSwgbnVsbCwgcHJvdG8sIGZhbHNlLCBudWxsLCBudWxsKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFhci5Bc3luY1dhaXRIYW5kbGUuV2FpdE9uZSh0aW1lb3V0TXMpKSByZXR1cm4gIui2heaXtiI7CiAgICAgICAgICAgICAgICAgICAgICAgIHRyeSB7IHNzbC5FbmRBdXRoZW50aWNhdGVBc0NsaWVudChhcik7IH0gY2F0Y2ggKEV4Y2VwdGlvbiBleCkgeyByZXR1cm4gIuWksei0pTogIiArIGV4Lk1lc3NhZ2UgKyAoZXguSW5uZXJFeGNlcHRpb24gIT0gbnVsbCA/ICIgKCIgKyBleC5Jbm5lckV4Y2VwdGlvbi5NZXNzYWdlICsgIikiIDogIiIpOyB9CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiAi5oiQ5Yqf77yM5Y2P6K6uPSIgKyBzc2wuU3NsUHJvdG9jb2w7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpIHsgcmV0dXJuICLlvILluLg6ICIgKyBleC5NZXNzYWdlOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBSdW4oTm9kZSBuKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi6IqC54K5OiAiICsgbi5EaXNwbGF5TmFtZSk7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIuexu+WeizogIiArIG4uVHlwZSArICIgICDmnI3liqHlmag6ICIgKyBuLlNlcnZlciArICI6IiArIG4uUG9ydCk7CiAgICAgICAgICAgIHN0cmluZyBzbmkgPSBuLlNlcnZlcjsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkobi5SYXdKc29uKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2YXIgZCA9IEpzb24uRGljdChuLlJhd0pzb24pOwogICAgICAgICAgICAgICAgICAgIHZhciBzID0gSnNvbi5TdHIoZCwgInNuaSIpOwogICAgICAgICAgICAgICAgICAgIGlmIChzLkxlbmd0aCA9PSAwKSBzID0gSnNvbi5TdHIoZCwgInNlcnZlcm5hbWUiKTsKICAgICAgICAgICAgICAgICAgICBpZiAocy5MZW5ndGggPiAwKSBzbmkgPSBzOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJTTkk6ICIgKyBzbmkpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCk7CgogICAgICAgICAgICAvLyDohLHmlY/lrZfmrrXmuIXljZXvvJrkvr/kuo7lr7nnhacgQ2xhc2ggVmVyZ2Ug5a6e6ZmF5Yqg6L2955qE6IqC54K55Y+C5pWw77yI5a+G56CBL+WvhumSpeetieaVj+aEn+WAvOS4jeaYvuekuu+8iQogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaWYgKCFzdHJpbmcuSXNOdWxsT3JFbXB0eShuLlJhd0pzb24pKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHZhciByZCA9IEpzb24uRGljdChuLlJhd0pzb24pOwogICAgICAgICAgICAgICAgICAgIGlmIChyZCAhPSBudWxsKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiLS0tIOiKgueCueWtl+aute+8iOiEseaVj++8iS0tLSIpOwogICAgICAgICAgICAgICAgICAgICAgICBmb3JlYWNoICh2YXIga3YgaW4gcmQuT3JkZXJCeShrID0+IGsuS2V5LCBTdHJpbmdDb21wYXJlci5PcmRpbmFsSWdub3JlQ2FzZSkpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZyBrID0ga3YuS2V5OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIHY7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgdmFsID0ga3YuVmFsdWU7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAodmFsID09IG51bGwpIHYgPSAiIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgaWYgKHZhbCBpcyBzdHJpbmcpIHYgPSAoc3RyaW5nKXZhbDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgaWYgKHZhbCBpcyBTeXN0ZW0uQ29sbGVjdGlvbnMuSUVudW1lcmFibGUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHBhcnRzID0gbmV3IFN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLkxpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciBpdGVtIGluIChTeXN0ZW0uQ29sbGVjdGlvbnMuSUVudW1lcmFibGUpdmFsKSBpZiAoaXRlbSAhPSBudWxsKSBwYXJ0cy5BZGQoaXRlbS5Ub1N0cmluZygpKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ID0gIlsiICsgc3RyaW5nLkpvaW4oIiwiLCBwYXJ0cy5Ub0FycmF5KCkpICsgIl0iOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSB2ID0gdmFsLlRvU3RyaW5nKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIga2wgPSBrLlRvTG93ZXJJbnZhcmlhbnQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChrbC5Db250YWlucygicGFzcyIpIHx8IGtsLkNvbnRhaW5zKCJzZWNyZXQiKSB8fCBrbC5Db250YWlucygia2V5IikgfHwga2wuQ29udGFpbnMoInV1aWQiKSB8fCBrbC5Db250YWlucygidG9rZW4iKSkgdiA9ICIqKioiOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHYuTGVuZ3RoID4gMTIwKSB2ID0gdi5TdWJzdHJpbmcoMCwgMTIwKSArICIuLi4iOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAiICsgayArICIgPSAiICsgdik7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IH0KCiAgICAgICAgICAgIElQQWRkcmVzc1tdIGFkZHJzID0gbnVsbDsKICAgICAgICAgICAgSVBBZGRyZXNzIHBhcnNlZDsKICAgICAgICAgICAgaWYgKElQQWRkcmVzcy5UcnlQYXJzZShuLlNlcnZlciwgb3V0IHBhcnNlZCkpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGFkZHJzID0gbmV3W10geyBwYXJzZWQgfTsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIkROUzog5pyN5Yqh5Zmo5pivIElQ77yM5peg6ZyA6Kej5p6QIik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB0cnkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBhZGRycyA9IERucy5HZXRIb3N0QWRkcmVzc2VzKG4uU2VydmVyKTsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCLns7vnu58gRE5TOiAiICsgc3RyaW5nLkpvaW4oIiwgIiwgYWRkcnMuU2VsZWN0KGEgPT4gYS5Ub1N0cmluZygpKS5Ub0FycmF5KCkpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi57O757ufIEROUyDop6PmnpDlpLHotKU6ICIgKyBleC5NZXNzYWdlKTsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCk7CiAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi57uT6K66OiDml6Dms5Xop6PmnpDoioLngrnln5/lkI3vvIzlhoXmoLjml6Dms5Xov57mjqXoioLngrnmnI3liqHlmajjgIIiKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYWRkcnMgPT0gbnVsbCB8fCBhZGRycy5MZW5ndGggPT0gMCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi57uT6K66OiBETlMg5rKh5pyJ6L+U5Zue5Zyw5Z2A44CCIik7CiAgICAgICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBhZGRycyA9IGFkZHJzLk9yZGVyQnkoYSA9PiBhLkFkZHJlc3NGYW1pbHkgPT0gQWRkcmVzc0ZhbWlseS5JbnRlck5ldHdvcmsgPyAwIDogMSkuVG9BcnJheSgpOwoKICAgICAgICAgICAgc3RyaW5nIGNvbm5lY3RlZElwID0gbnVsbDsKICAgICAgICAgICAgdmFyIHRjcEVycm9ycyA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBhIGluIGFkZHJzKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB0cnkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB1c2luZyAodmFyIHRjcCA9IG5ldyBUY3BDbGllbnQoKSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBhciA9IHRjcC5CZWdpbkNvbm5lY3QoYSwgbi5Qb3J0LCBudWxsLCBudWxsKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGFyLkFzeW5jV2FpdEhhbmRsZS5XYWl0T25lKDQwMDApICYmIHRjcC5Db25uZWN0ZWQpCiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRjcC5FbmRDb25uZWN0KGFyKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3RlZElwID0gYS5Ub1N0cmluZygpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsgdGNwLkNsb3NlKCk7IH0gY2F0Y2ggeyB9CiAgICAgICAgICAgICAgICAgICAgICAgIHRjcEVycm9ycy5BcHBlbmRMaW5lKCIgICIgKyBhICsgIjoiICsgbi5Qb3J0ICsgIiDov57mjqXotoXml7YiKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHRjcEVycm9ycy5BcHBlbmRMaW5lKCIgICIgKyBhICsgIjoiICsgbi5Qb3J0ICsgIiAiICsgZXguTWVzc2FnZSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGNvbm5lY3RlZElwID09IG51bGwpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIlRDUCDov57mjqU6IOWksei0pSIpOwogICAgICAgICAgICAgICAgc2IuQXBwZW5kKHRjcEVycm9ycy5Ub1N0cmluZygpKTsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoKTsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIue7k+iuujog5Yiw6IqC54K55pyN5Yqh5Zmo55qEIFRDUCDov57mjqXkuI3pgJrvvIjlj6/og73oioLngrnmnI3liqHlmajnprvnur8v6KKr5bCB44CB5pys5py6572R57uc5oiW6Ziy54Gr5aKZ6ZmQ5Yi26K+l56iL5bqP5Ye656uZ77yJ44CCIik7CiAgICAgICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJUQ1Ag6L+e5o6lOiDmiJDlip8gKCIgKyBjb25uZWN0ZWRJcCArICI6IiArIG4uUG9ydCArICIpIik7CgogICAgICAgICAgICB2YXIgcjEgPSBUcnlUbHMoY29ubmVjdGVkSXAsIG4uUG9ydCwgc25pLCBTc2xQcm90b2NvbHMuVGxzMTIgfCAoU3NsUHJvdG9jb2xzKTEyMjg4LCA4MDAwKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiVExTIOaPoeaJiyhUTFMxLjIvMS4zKTogIiArIHIxKTsKICAgICAgICAgICAgdmFyIHIyID0gcjEuU3RhcnRzV2l0aCgi5oiQ5YqfIikgPyByMSA6IFRyeVRscyhjb25uZWN0ZWRJcCwgbi5Qb3J0LCBzbmksIChTc2xQcm90b2NvbHMpMTIyODgsIDYwMDApOwogICAgICAgICAgICBpZiAoIXIxLlN0YXJ0c1dpdGgoIuaIkOWKnyIpKSBzYi5BcHBlbmRMaW5lKCJUTFMg5o+h5omLKOS7hVRMUzEuMyk6ICIgKyByMik7CiAgICAgICAgICAgIHZhciByMyA9IChyMS5TdGFydHNXaXRoKCLmiJDlip8iKSB8fCByMi5TdGFydHNXaXRoKCLmiJDlip8iKSkgPyByMiA6IFRyeVRscyhjb25uZWN0ZWRJcCwgbi5Qb3J0LCBzbmksIFNzbFByb3RvY29scy5UbHMxMiwgNjAwMCk7CiAgICAgICAgICAgIGlmICghcjEuU3RhcnRzV2l0aCgi5oiQ5YqfIikgJiYgIXIyLlN0YXJ0c1dpdGgoIuaIkOWKnyIpKSBzYi5BcHBlbmRMaW5lKCJUTFMg5o+h5omLKOS7hVRMUzEuMik6ICIgKyByMyk7CgogICAgICAgICAgICBib29sIHRsc09rID0gcjEuU3RhcnRzV2l0aCgi5oiQ5YqfIikgfHwgcjIuU3RhcnRzV2l0aCgi5oiQ5YqfIikgfHwgcjMuU3RhcnRzV2l0aCgi5oiQ5YqfIik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoKTsKICAgICAgICAgICAgaWYgKHRsc09rKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCLnu5Porro6IOiKgueCueacjeWKoeWZqCBETlMvVENQL1RMUyDlnYflj6/ovr7jgILoi6XlhoXmoLjmtYvpgJ/ku43lpLHotKXvvIzpl67popjmm7Tlj6/og73lnKjku6PnkIbljY/orq7orqTor4HjgIHlr4bnoIHjgIHmjIfnurnopoHmsYLmiJbmtYvor5UgVVJM77yb6K+35p+l55yLIG1paG9tbyDml6Xlv5fjgIIiKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIue7k+iuujogVENQIOW3sumAmuS9hiBUTFMg5o+h5omL5pyq5oiQ5YqfIOKAlOKAlCDluLjop4Hljp/lm6DvvJrikaAg5pyN5Yqh56uv5Y+q5o6l5Y+X54m55a6aIHVUTFMg5oyH57q555qE5a6i5oi356uv77yIQ2xhc2ggVmVyZ2UvbWlob21vIOW3suiHquWKqOWwneivlSBjaHJvbWUg5oyH57q577yJ77yb4pGhIOivpeiKgueCueW3suWkseaViOOAgeiiq+mZkOmAn+aIluS4tOaXtuaVhemanO+8m+KRoiDmnKzmnLrnvZHnu5wv6Ziy54Gr5aKZ5bmy5omwIFRMU+OAgiIpOwogICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi5bu66K6uOiAxKSDlnKggQ2xhc2ggVmVyZ2Ug6YeM5rWL5ZCM6IqC54K56IO95ZCm55So77ybMikg55SoIFYxNCDph43mlrDjgIzlhajpg6jmtYvpgJ/jgI3lubbmn6XnnIsgbWlob21vIOaXpeW/l+mHjOeahOWFt+S9k+aKpemUme+8mzMpIOaNouS4gOS4quiKgueCueaIlue9kee7nOWGjeivleOAgiIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgi6K+05piOOiDmnKzor4rmlq3lj6rmo4Dmn6UgRE5TL1RDUC9UTFMg6L+e6YCa5oCn77yM5LiN5Luj6KGo5Luj55CG5Y2P6K6u6K6k6K+B5LiA5a6a5oiQ5Yqf44CCIik7CiAgICAgICAgICAgIHJldHVybiBzYi5Ub1N0cmluZygpOwogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Linq;
+using System.Net;
+using System.Net.Security;
+using System.Net.Sockets;
+using System.Security.Authentication;
+using System.Text;
+using System.Threading;
+
+namespace AILink
+{
+    /// <summary>Read-only diagnostic for one node: system DNS, TCP reachability and TLS handshake variants.</summary>
+    public static class NodeDiagnostics
+    {
+        private static string TryTls(string ip, int port, string sni, SslProtocols proto, int timeoutMs)
+        {
+            try
+            {
+                using (var tcp = new TcpClient())
+                {
+                    var t = tcp.ConnectAsync(ip, port);
+                    if (!t.Wait(4000) || !tcp.Connected) return "连接超时";
+                    using (var ssl = new SslStream(tcp.GetStream(), false))
+                    {
+                        var ar = ssl.BeginAuthenticateAsClient(sni, null, proto, false, null, null);
+                        if (!ar.AsyncWaitHandle.WaitOne(timeoutMs)) return "超时";
+                        try { ssl.EndAuthenticateAsClient(ar); } catch (Exception ex) { return "失败: " + ex.Message + (ex.InnerException != null ? " (" + ex.InnerException.Message + ")" : ""); }
+                        return "成功，协议=" + ssl.SslProtocol;
+                    }
+                }
+            }
+            catch (Exception ex) { return "异常: " + ex.Message; }
+        }
+
+        public static string Run(Node n)
+        {
+            var sb = new StringBuilder();
+            sb.AppendLine("节点: " + n.DisplayName);
+            sb.AppendLine("类型: " + n.Type + "   服务器: " + n.Server + ":" + n.Port);
+            string sni = n.Server;
+            try
+            {
+                if (!string.IsNullOrEmpty(n.RawJson))
+                {
+                    var d = Json.Dict(n.RawJson);
+                    var s = Json.Str(d, "sni");
+                    if (s.Length == 0) s = Json.Str(d, "servername");
+                    if (s.Length > 0) sni = s;
+                }
+            }
+            catch { }
+            sb.AppendLine("SNI: " + sni);
+            sb.AppendLine();
+
+            // 脱敏字段清单：便于对照 Clash Verge 实际加载的节点参数（密码/密钥等敏感值不显示）
+            try
+            {
+                if (!string.IsNullOrEmpty(n.RawJson))
+                {
+                    var rd = Json.Dict(n.RawJson);
+                    if (rd != null)
+                    {
+                        sb.AppendLine("--- 节点字段（脱敏）---");
+                        foreach (var kv in rd.OrderBy(k => k.Key, StringComparer.OrdinalIgnoreCase))
+                        {
+                            string k = kv.Key;
+                            string v;
+                            var val = kv.Value;
+                            if (val == null) v = "";
+                            else if (val is string) v = (string)val;
+                            else if (val is System.Collections.IEnumerable)
+                            {
+                                var parts = new System.Collections.Generic.List<string>();
+                                foreach (var item in (System.Collections.IEnumerable)val) if (item != null) parts.Add(item.ToString());
+                                v = "[" + string.Join(",", parts.ToArray()) + "]";
+                            }
+                            else v = val.ToString();
+                            var kl = k.ToLowerInvariant();
+                            if (kl.Contains("pass") || kl.Contains("secret") || kl.Contains("key") || kl.Contains("uuid") || kl.Contains("token")) v = "***";
+                            if (v.Length > 120) v = v.Substring(0, 120) + "...";
+                            sb.AppendLine("  " + k + " = " + v);
+                        }
+                        sb.AppendLine();
+                    }
+                }
+            }
+            catch { }
+
+            IPAddress[] addrs = null;
+            IPAddress parsed;
+            if (IPAddress.TryParse(n.Server, out parsed))
+            {
+                addrs = new[] { parsed };
+                sb.AppendLine("DNS: 服务器是 IP，无需解析");
+            }
+            else
+            {
+                try
+                {
+                    addrs = Dns.GetHostAddresses(n.Server);
+                    sb.AppendLine("系统 DNS: " + string.Join(", ", addrs.Select(a => a.ToString()).ToArray()));
+                }
+                catch (Exception ex)
+                {
+                    sb.AppendLine("系统 DNS 解析失败: " + ex.Message);
+                    sb.AppendLine();
+                    sb.AppendLine("结论: 无法解析节点域名，内核无法连接节点服务器。");
+                    return sb.ToString();
+                }
+            }
+            if (addrs == null || addrs.Length == 0)
+            {
+                sb.AppendLine("结论: DNS 没有返回地址。");
+                return sb.ToString();
+            }
+            addrs = addrs.OrderBy(a => a.AddressFamily == AddressFamily.InterNetwork ? 0 : 1).ToArray();
+
+            string connectedIp = null;
+            var tcpErrors = new StringBuilder();
+            foreach (var a in addrs)
+            {
+                try
+                {
+                    using (var tcp = new TcpClient())
+                    {
+                        var ar = tcp.BeginConnect(a, n.Port, null, null);
+                        if (ar.AsyncWaitHandle.WaitOne(4000) && tcp.Connected)
+                        {
+                            tcp.EndConnect(ar);
+                            connectedIp = a.ToString();
+                            break;
+                        }
+                        try { tcp.Close(); } catch { }
+                        tcpErrors.AppendLine("  " + a + ":" + n.Port + " 连接超时");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    tcpErrors.AppendLine("  " + a + ":" + n.Port + " " + ex.Message);
+                }
+            }
+            if (connectedIp == null)
+            {
+                sb.AppendLine("TCP 连接: 失败");
+                sb.Append(tcpErrors.ToString());
+                sb.AppendLine();
+                sb.AppendLine("结论: 到节点服务器的 TCP 连接不通（可能节点服务器离线/被封、本机网络或防火墙限制该程序出站）。");
+                return sb.ToString();
+            }
+            sb.AppendLine("TCP 连接: 成功 (" + connectedIp + ":" + n.Port + ")");
+
+            var r1 = TryTls(connectedIp, n.Port, sni, SslProtocols.Tls12 | (SslProtocols)12288, 8000);
+            sb.AppendLine("TLS 握手(TLS1.2/1.3): " + r1);
+            var r2 = r1.StartsWith("成功") ? r1 : TryTls(connectedIp, n.Port, sni, (SslProtocols)12288, 6000);
+            if (!r1.StartsWith("成功")) sb.AppendLine("TLS 握手(仅TLS1.3): " + r2);
+            var r3 = (r1.StartsWith("成功") || r2.StartsWith("成功")) ? r2 : TryTls(connectedIp, n.Port, sni, SslProtocols.Tls12, 6000);
+            if (!r1.StartsWith("成功") && !r2.StartsWith("成功")) sb.AppendLine("TLS 握手(仅TLS1.2): " + r3);
+
+            bool tlsOk = r1.StartsWith("成功") || r2.StartsWith("成功") || r3.StartsWith("成功");
+            sb.AppendLine();
+            if (tlsOk)
+            {
+                sb.AppendLine("结论: 节点服务器 DNS/TCP/TLS 均可达。若内核测速仍失败，问题更可能在代理协议认证、密码、指纹要求或测试 URL；请查看 mihomo 日志。");
+            }
+            else
+            {
+                sb.AppendLine("结论: TCP 已通但 TLS 握手未成功 —— 常见原因：① 服务端只接受特定 uTLS 指纹的客户端（Clash Verge/mihomo 已自动尝试 chrome 指纹）；② 该节点已失效、被限速或临时故障；③ 本机网络/防火墙干扰 TLS。");
+                sb.AppendLine("建议: 1) 在 Clash Verge 里测同节点能否用；2) 用 V14 重新「全部测速」并查看 mihomo 日志里的具体报错；3) 换一个节点或网络再试。");
+            }
+            sb.AppendLine();
+            sb.AppendLine("说明: 本诊断只检查 DNS/TCP/TLS 连通性，不代表代理协议认证一定成功。");
+            return sb.ToString();
+        }
+    }
+}

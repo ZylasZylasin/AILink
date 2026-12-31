@@ -1,1 +1,37 @@
-77u/JEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJwokcm9vdCA9IFNwbGl0LVBhdGggLVBhcmVudCAoU3BsaXQtUGF0aCAtUGFyZW50ICRNeUludm9jYXRpb24uTXlDb21tYW5kLlBhdGgpCiR0b29scyA9IEpvaW4tUGF0aCAkcm9vdCAnMDYt5p6E5bu6XC50b29scycKJGNzYyA9IEpvaW4tUGF0aCAkdG9vbHMgJ3Jvc2x5blx0YXNrc1xuZXQ0NzJcY3NjLmV4ZScKJHp4aW5nID0gSm9pbi1QYXRoICR0b29scyAnenhpbmdcbGliXG5ldDQ4XHp4aW5nLmRsbCcKJGJpbiA9IEpvaW4tUGF0aCAkcm9vdCAnMDUt5rWL6K+VXGJpbicKTmV3LUl0ZW0gLUl0ZW1UeXBlIERpcmVjdG9yeSAtRm9yY2UgJGJpbiB8IE91dC1OdWxsCgokY29yZSA9IEdldC1DaGlsZEl0ZW0gKEpvaW4tUGF0aCAkcm9vdCAnMDEt5rqQ56CBXHNyY1xBSUxpbmsnKSAtRmlsdGVyICouY3MgfCBXaGVyZS1PYmplY3QgeyAkXy5OYW1lIC1uZSAnUHJvZ3JhbS5jcycgfSB8IEZvckVhY2gtT2JqZWN0IHsgJF8uRnVsbE5hbWUgfQokdGVzdCA9IEpvaW4tUGF0aCAkcm9vdCAnMDUt5rWL6K+VXFRlc3RNYWluLmNzJwomICRjc2MgL25vbG9nbyAvdGFyZ2V0OmV4ZSAvcGxhdGZvcm06eDY0IC9sYW5ndmVyc2lvbjpsYXRlc3QgIi9vdXQ6JGJpblxBSUxpbmsuVGVzdHMuZXhlIiAvcjpTeXN0ZW0uZGxsIC9yOlN5c3RlbS5Db3JlLmRsbCAvcjpTeXN0ZW0uRHJhd2luZy5kbGwgL3I6U3lzdGVtLldpbmRvd3MuRm9ybXMuZGxsIC9yOlN5c3RlbS5XZWIuRXh0ZW5zaW9ucy5kbGwgL3I6U3lzdGVtLlNlY3VyaXR5LmRsbCAiL3I6JHp4aW5nIiAkY29yZSAkdGVzdAppZiAoJExBU1RFWElUQ09ERSAtbmUgMCkgeyB0aHJvdyAidGVzdCBjb21waWxlIGZhaWxlZCIgfQpXcml0ZS1Ib3N0ICJUZXN0cyBjb21waWxlZCIKQ29weS1JdGVtIChKb2luLVBhdGggJHJvb3QgJzAzLeeoi+W6j1xBSUxpbmtcQUlMaW5rLkd1YXJkLmV4ZScpIChKb2luLVBhdGggJGJpbiAnQUlMaW5rLkd1YXJkLmV4ZScpIC1Gb3JjZQpDb3B5LUl0ZW0gKEpvaW4tUGF0aCAkcm9vdCAnMDMt56iL5bqPXEFJTGlua1xBSUxpbmsuZXhlJykgKEpvaW4tUGF0aCAkYmluICdBSUxpbmsuZXhlJykgLUZvcmNlCkNvcHktSXRlbSAoSm9pbi1QYXRoICRyb290ICcwMy3nqIvluo9cQUlMaW5rXHp4aW5nLmRsbCcpIChKb2luLVBhdGggJGJpbiAnenhpbmcuZGxsJykgLUZvcmNlCmlmICgtbm90IChUZXN0LVBhdGggKEpvaW4tUGF0aCAkYmluICdjb3JlXG1paG9tby5leGUnKSkpIHsKICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlIChKb2luLVBhdGggJGJpbiAnY29yZScpIHwgT3V0LU51bGwKICAgIENvcHktSXRlbSAoSm9pbi1QYXRoICRyb290ICcwMy3nqIvluo9cQUlMaW5rXGNvcmVcbWlob21vLmV4ZScpIChKb2luLVBhdGggJGJpbiAnY29yZVxtaWhvbW8uZXhlJykgLUZvcmNlCn0KCiRlbnY6QUlMSU5LX0RBVEEgPSBKb2luLVBhdGggJHJvb3QgJzA1Lea1i+ivlVxkYXRhJwomICIkYmluXEFJTGluay5UZXN0cy5leGUiIHVuaXQKV3JpdGUtSG9zdCAoInVuaXQgZXhpdDogIiArICRMQVNURVhJVENPREUpCiYgIiRiaW5cQUlMaW5rLlRlc3RzLmV4ZSIgZ3VhcmQKV3JpdGUtSG9zdCAoImd1YXJkIGV4aXQ6ICIgKyAkTEFTVEVYSVRDT0RFKQoKR2V0LVByb2Nlc3MgQUlMaW5rLlRlc3RzIC1FcnJvckFjdGlvbiBTaWxlbnRseUNvbnRpbnVlIHwgU3RvcC1Qcm9jZXNzIC1Gb3JjZQokcHkgPSAnQzpcVXNlcnNcaWtqeWdcLmRzaFxkc2gtcnVudGltZXNcZHNoLXByaW1hcnktcnVudGltZVxkZXBlbmRlbmNpZXNccHl0aG9uXHB5dGhvbi5leGUnCiRtb2NrID0gU3RhcnQtUHJvY2VzcyAtRmlsZVBhdGggJHB5IC1Bcmd1bWVudExpc3QgImAiJHJvb3RcMDUt5rWL6K+VXG1vY2tfc2VydmVycy5weWAiIDE4MjAwIDE4MjAxIDE4MjAyIDE4MjAzIiAtUGFzc1RocnUgLVdpbmRvd1N0eWxlIEhpZGRlbgpTdGFydC1TbGVlcCAtU2Vjb25kcyAyCnRyeSB7CiAgICAmICIkYmluXEFJTGluay5UZXN0cy5leGUiIGUyZSAxODIwMCAxODIwMSAxODIwMiAxODIwMwogICAgV3JpdGUtSG9zdCAoImUyZSBleGl0OiAiICsgJExBU1RFWElUQ09ERSkKfSBmaW5hbGx5IHsKICAgIHRyeSB7IFN0b3AtUHJvY2VzcyAtSWQgJG1vY2suSWQgLUZvcmNlIH0gY2F0Y2ggeyB9Cn0K
+﻿$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
+$tools = Join-Path $root '06-构建\.tools'
+$csc = Join-Path $tools 'roslyn\tasks\net472\csc.exe'
+$zxing = Join-Path $tools 'zxing\lib\net48\zxing.dll'
+$bin = Join-Path $root '05-测试\bin'
+New-Item -ItemType Directory -Force $bin | Out-Null
+
+$core = Get-ChildItem (Join-Path $root '01-源码\src\AILink') -Filter *.cs | Where-Object { $_.Name -ne 'Program.cs' } | ForEach-Object { $_.FullName }
+$test = Join-Path $root '05-测试\TestMain.cs'
+& $csc /nologo /target:exe /platform:x64 /langversion:latest "/out:$bin\AILink.Tests.exe" /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll /r:System.Security.dll "/r:$zxing" $core $test
+if ($LASTEXITCODE -ne 0) { throw "test compile failed" }
+Write-Host "Tests compiled"
+Copy-Item (Join-Path $root '03-程序\AILink\AILink.Guard.exe') (Join-Path $bin 'AILink.Guard.exe') -Force
+Copy-Item (Join-Path $root '03-程序\AILink\AILink.exe') (Join-Path $bin 'AILink.exe') -Force
+Copy-Item (Join-Path $root '03-程序\AILink\zxing.dll') (Join-Path $bin 'zxing.dll') -Force
+if (-not (Test-Path (Join-Path $bin 'core\mihomo.exe'))) {
+    New-Item -ItemType Directory -Force (Join-Path $bin 'core') | Out-Null
+    Copy-Item (Join-Path $root '03-程序\AILink\core\mihomo.exe') (Join-Path $bin 'core\mihomo.exe') -Force
+}
+
+$env:AILINK_DATA = Join-Path $root '05-测试\data'
+& "$bin\AILink.Tests.exe" unit
+Write-Host ("unit exit: " + $LASTEXITCODE)
+& "$bin\AILink.Tests.exe" guard
+Write-Host ("guard exit: " + $LASTEXITCODE)
+
+Get-Process AILink.Tests -ErrorAction SilentlyContinue | Stop-Process -Force
+$py = 'C:\Users\ikjyg\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
+$mock = Start-Process -FilePath $py -ArgumentList "`"$root\05-测试\mock_servers.py`" 18200 18201 18202 18203" -PassThru -WindowStyle Hidden
+Start-Sleep -Seconds 2
+try {
+    & "$bin\AILink.Tests.exe" e2e 18200 18201 18202 18203
+    Write-Host ("e2e exit: " + $LASTEXITCODE)
+} finally {
+    try { Stop-Process -Id $mock.Id -Force } catch { }
+}

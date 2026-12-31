@@ -1,1 +1,351 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkdsb2JhbGl6YXRpb247CnVzaW5nIFN5c3RlbS5MaW5xOwp1c2luZyBTeXN0ZW0uVGV4dDsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgLy8vIDxzdW1tYXJ5Pk1pbmltYWwgWUFNTCBzdWJzZXQgcGFyc2VyL2VtaXR0ZXIgZm9yIENsYXNoL01paG9tbyBwcm94eSBtYXBwaW5ncy48L3N1bW1hcnk+CiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIFlhbWxMaXRlCiAgICB7CiAgICAgICAgcHJpdmF0ZSBjbGFzcyBMaW5lIHsgcHVibGljIGludCBJbmRlbnQ7IHB1YmxpYyBzdHJpbmcgVGV4dDsgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgU3RyaXBDb21tZW50KHN0cmluZyBzKQogICAgICAgIHsKICAgICAgICAgICAgYm9vbCBpblMgPSBmYWxzZSwgaW5EID0gZmFsc2U7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgcy5MZW5ndGg7IGkrKykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgY2hhciBjID0gc1tpXTsKICAgICAgICAgICAgICAgIGlmIChjID09ICdcJycgJiYgIWluRCkgaW5TID0gIWluUzsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJyInICYmICFpblMgJiYgKGkgPT0gMCB8fCBzW2kgLSAxXSAhPSAnXFwnKSkgaW5EID0gIWluRDsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJyMnICYmICFpblMgJiYgIWluRCAmJiAoaSA9PSAwIHx8IHNbaSAtIDFdID09ICcgJyB8fCBzW2kgLSAxXSA9PSAnXHQnKSkgcmV0dXJuIHMuU3Vic3RyaW5nKDAsIGkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBvYmplY3QgUGFyc2Uoc3RyaW5nIHRleHQpCiAgICAgICAgewogICAgICAgICAgICB2YXIgbGluZXMgPSBuZXcgTGlzdDxMaW5lPigpOwogICAgICAgICAgICBmb3JlYWNoICh2YXIgcmF3IGluICh0ZXh0ID8/ICIiKS5SZXBsYWNlKCJcclxuIiwgIlxuIikuUmVwbGFjZSgnXHInLCAnXG4nKS5TcGxpdCgnXG4nKSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIHMgPSBTdHJpcENvbW1lbnQocmF3KTsKICAgICAgICAgICAgICAgIGlmIChzLlRyaW0oKS5MZW5ndGggPT0gMCkgY29udGludWU7CiAgICAgICAgICAgICAgICB2YXIgdCA9IHMuVHJpbSgpOwogICAgICAgICAgICAgICAgaWYgKHQgPT0gIi0tLSIgfHwgdCA9PSAiLi4uIikgY29udGludWU7CiAgICAgICAgICAgICAgICBpbnQgaW5kID0gMDsgd2hpbGUgKGluZCA8IHMuTGVuZ3RoICYmIHNbaW5kXSA9PSAnICcpIGluZCsrOwogICAgICAgICAgICAgICAgbGluZXMuQWRkKG5ldyBMaW5lIHsgSW5kZW50ID0gaW5kLCBUZXh0ID0gcy5TdWJzdHJpbmcoaW5kKS5UcmltRW5kKCkgfSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGxpbmVzLkNvdW50ID09IDApIHJldHVybiBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKTsKICAgICAgICAgICAgaW50IGlkeCA9IDA7CiAgICAgICAgICAgIHJldHVybiBQYXJzZUJsb2NrKGxpbmVzLCByZWYgaWR4LCBsaW5lc1swXS5JbmRlbnQpOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgb2JqZWN0IFBhcnNlQmxvY2soTGlzdDxMaW5lPiBsaW5lcywgcmVmIGludCBpZHgsIGludCBpbmRlbnQpCiAgICAgICAgewogICAgICAgICAgICBpZiAoaWR4ID49IGxpbmVzLkNvdW50KSByZXR1cm4gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+KCk7CiAgICAgICAgICAgIHZhciB0ID0gbGluZXNbaWR4XS5UZXh0OwogICAgICAgICAgICBpZiAodCA9PSAiLSIgfHwgdC5TdGFydHNXaXRoKCItICIpKSByZXR1cm4gUGFyc2VMaXN0KGxpbmVzLCByZWYgaWR4LCBpbmRlbnQpOwogICAgICAgICAgICByZXR1cm4gUGFyc2VNYXAobGluZXMsIHJlZiBpZHgsIGluZGVudCk7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBMaXN0PG9iamVjdD4gUGFyc2VMaXN0KExpc3Q8TGluZT4gbGluZXMsIHJlZiBpbnQgaWR4LCBpbnQgaW5kZW50KQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGxpc3QgPSBuZXcgTGlzdDxvYmplY3Q+KCk7CiAgICAgICAgICAgIHdoaWxlIChpZHggPCBsaW5lcy5Db3VudCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGxuID0gbGluZXNbaWR4XTsKICAgICAgICAgICAgICAgIGlmIChsbi5JbmRlbnQgIT0gaW5kZW50KSBicmVhazsKICAgICAgICAgICAgICAgIGlmICghKGxuLlRleHQgPT0gIi0iIHx8IGxuLlRleHQuU3RhcnRzV2l0aCgiLSAiKSkpIGJyZWFrOwogICAgICAgICAgICAgICAgc3RyaW5nIHJlc3QgPSBsbi5UZXh0Lkxlbmd0aCA+IDEgPyBsbi5UZXh0LlN1YnN0cmluZygxKS5UcmltU3RhcnQoKSA6ICIiOwogICAgICAgICAgICAgICAgaW50IHJlc3RTdGFydCA9IGxuLlRleHQuTGVuZ3RoIC0gcmVzdC5MZW5ndGg7CiAgICAgICAgICAgICAgICBpbnQgaXRlbUluZGVudCA9IGluZGVudCArIHJlc3RTdGFydDsKICAgICAgICAgICAgICAgIGlkeCsrOwogICAgICAgICAgICAgICAgaWYgKHJlc3QuTGVuZ3RoID09IDApCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGlkeCA8IGxpbmVzLkNvdW50ICYmIGxpbmVzW2lkeF0uSW5kZW50ID4gaW5kZW50KSBsaXN0LkFkZChQYXJzZUJsb2NrKGxpbmVzLCByZWYgaWR4LCBsaW5lc1tpZHhdLkluZGVudCkpOwogICAgICAgICAgICAgICAgICAgIGVsc2UgbGlzdC5BZGQobnVsbCk7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpbnQgY29sb24gPSBGaW5kQ29sb24ocmVzdCk7CiAgICAgICAgICAgICAgICBpZiAoY29sb24gPiAwICYmICEocmVzdC5TdGFydHNXaXRoKCJ7IikgfHwgcmVzdC5TdGFydHNXaXRoKCJbIikpKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHZhciBtYXAgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKTsKICAgICAgICAgICAgICAgICAgICBzdHJpbmcga2V5ID0gVW5xdW90ZShyZXN0LlN1YnN0cmluZygwLCBjb2xvbikuVHJpbSgpKTsKICAgICAgICAgICAgICAgICAgICBzdHJpbmcgdmFsID0gcmVzdC5TdWJzdHJpbmcoY29sb24gKyAxKS5UcmltKCk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHZhbC5MZW5ndGggPT0gMCkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpZHggPCBsaW5lcy5Db3VudCAmJiBsaW5lc1tpZHhdLkluZGVudCA+IGluZGVudCkgbWFwW2tleV0gPSBQYXJzZUJsb2NrKGxpbmVzLCByZWYgaWR4LCBsaW5lc1tpZHhdLkluZGVudCk7CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgbWFwW2tleV0gPSAiIjsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZWxzZSBtYXBba2V5XSA9IFBhcnNlU2NhbGFyKHZhbCk7CiAgICAgICAgICAgICAgICAgICAgdmFyIG1vcmUgPSBQYXJzZU1hcChsaW5lcywgcmVmIGlkeCwgaXRlbUluZGVudCk7CiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGt2IGluIG1vcmUpIGlmICghbWFwLkNvbnRhaW5zS2V5KGt2LktleSkpIG1hcFtrdi5LZXldID0ga3YuVmFsdWU7CiAgICAgICAgICAgICAgICAgICAgbGlzdC5BZGQobWFwKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBsaXN0LkFkZChQYXJzZVNjYWxhcihyZXN0KSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGxpc3Q7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBQYXJzZU1hcChMaXN0PExpbmU+IGxpbmVzLCByZWYgaW50IGlkeCwgaW50IGluZGVudCkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBtYXAgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKTsKICAgICAgICAgICAgd2hpbGUgKGlkeCA8IGxpbmVzLkNvdW50KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgbG4gPSBsaW5lc1tpZHhdOwogICAgICAgICAgICAgICAgaWYgKGxuLkluZGVudCA8IGluZGVudCkgYnJlYWs7CiAgICAgICAgICAgICAgICBpZiAobG4uSW5kZW50ID4gaW5kZW50KSB7IGlkeCsrOyBjb250aW51ZTsgfQogICAgICAgICAgICAgICAgaWYgKGxuLlRleHQgPT0gIi0iIHx8IGxuLlRleHQuU3RhcnRzV2l0aCgiLSAiKSkgYnJlYWs7CiAgICAgICAgICAgICAgICBpbnQgY29sb24gPSBGaW5kQ29sb24obG4uVGV4dCk7CiAgICAgICAgICAgICAgICBpZiAoY29sb24gPCAwKSB7IGlkeCsrOyBjb250aW51ZTsgfQogICAgICAgICAgICAgICAgc3RyaW5nIGtleSA9IFVucXVvdGUobG4uVGV4dC5TdWJzdHJpbmcoMCwgY29sb24pLlRyaW0oKSk7CiAgICAgICAgICAgICAgICBzdHJpbmcgdmFsID0gbG4uVGV4dC5TdWJzdHJpbmcoY29sb24gKyAxKS5UcmltKCk7CiAgICAgICAgICAgICAgICBpZHgrKzsKICAgICAgICAgICAgICAgIGlmICh2YWwuTGVuZ3RoID09IDApCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGlkeCA8IGxpbmVzLkNvdW50ICYmIGxpbmVzW2lkeF0uSW5kZW50ID4gaW5kZW50KSBtYXBba2V5XSA9IFBhcnNlQmxvY2sobGluZXMsIHJlZiBpZHgsIGxpbmVzW2lkeF0uSW5kZW50KTsKICAgICAgICAgICAgICAgICAgICBlbHNlIG1hcFtrZXldID0gIiI7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIGlmICh2YWwgPT0gInwiIHx8IHZhbCA9PSAiPiIgfHwgdmFsID09ICJ8LSIgfHwgdmFsID09ICI+LSIpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgICAgICAgICB3aGlsZSAoaWR4IDwgbGluZXMuQ291bnQgJiYgbGluZXNbaWR4XS5JbmRlbnQgPiBpbmRlbnQpIHsgc2IuQXBwZW5kTGluZShsaW5lc1tpZHhdLlRleHQpOyBpZHgrKzsgfQogICAgICAgICAgICAgICAgICAgIG1hcFtrZXldID0gc2IuVG9TdHJpbmcoKS5UcmltRW5kKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIG1hcFtrZXldID0gUGFyc2VTY2FsYXIodmFsKTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gbWFwOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgaW50IEZpbmRDb2xvbihzdHJpbmcgcykKICAgICAgICB7CiAgICAgICAgICAgIGJvb2wgaW5TID0gZmFsc2UsIGluRCA9IGZhbHNlOwogICAgICAgICAgICBpbnQgZGVwdGggPSAwOwogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHMuTGVuZ3RoOyBpKyspCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNoYXIgYyA9IHNbaV07CiAgICAgICAgICAgICAgICBpZiAoYyA9PSAnXCcnICYmICFpbkQpIGluUyA9ICFpblM7CiAgICAgICAgICAgICAgICBlbHNlIGlmIChjID09ICciJyAmJiAhaW5TICYmIChpID09IDAgfHwgc1tpIC0gMV0gIT0gJ1xcJykpIGluRCA9ICFpbkQ7CiAgICAgICAgICAgICAgICBlbHNlIGlmICghaW5TICYmICFpbkQpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGMgPT0gJ3snIHx8IGMgPT0gJ1snKSBkZXB0aCsrOwogICAgICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJ30nIHx8IGMgPT0gJ10nKSBkZXB0aC0tOwogICAgICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJzonICYmIGRlcHRoID09IDAgJiYgKGkgKyAxID09IHMuTGVuZ3RoIHx8IHNbaSArIDFdID09ICcgJyB8fCBzW2kgKyAxXSA9PSAnXHQnKSkgcmV0dXJuIGk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIC0xOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgb2JqZWN0IFBhcnNlU2NhbGFyKHN0cmluZyB2KQogICAgICAgIHsKICAgICAgICAgICAgdiA9IHYuVHJpbSgpOwogICAgICAgICAgICBpZiAodi5MZW5ndGggPT0gMCkgcmV0dXJuICIiOwogICAgICAgICAgICBpZiAodlswXSA9PSAneycgJiYgdlt2Lkxlbmd0aCAtIDFdID09ICd9JykgcmV0dXJuIFBhcnNlRmxvd01hcCh2LlN1YnN0cmluZygxLCB2Lkxlbmd0aCAtIDIpKTsKICAgICAgICAgICAgaWYgKHZbMF0gPT0gJ1snICYmIHZbdi5MZW5ndGggLSAxXSA9PSAnXScpIHJldHVybiBQYXJzZUZsb3dMaXN0KHYuU3Vic3RyaW5nKDEsIHYuTGVuZ3RoIC0gMikpOwogICAgICAgICAgICBpZiAoKHZbMF0gPT0gJyInICYmIHZbdi5MZW5ndGggLSAxXSA9PSAnIicpIHx8ICh2WzBdID09ICdcJycgJiYgdlt2Lkxlbmd0aCAtIDFdID09ICdcJycpKSByZXR1cm4gVW5xdW90ZSh2KTsKICAgICAgICAgICAgdmFyIGxvdyA9IHYuVG9Mb3dlckludmFyaWFudCgpOwogICAgICAgICAgICBpZiAobG93ID09ICJ0cnVlIikgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIGlmIChsb3cgPT0gImZhbHNlIikgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICBpZiAobG93ID09ICJudWxsIiB8fCB2ID09ICJ+IikgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIGxvbmcgbDsgaWYgKGxvbmcuVHJ5UGFyc2UodiwgTnVtYmVyU3R5bGVzLkludGVnZXIsIEN1bHR1cmVJbmZvLkludmFyaWFudEN1bHR1cmUsIG91dCBsKSkgcmV0dXJuIGw7CiAgICAgICAgICAgIHJldHVybiB2OwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgTGlzdDxzdHJpbmc+IFNwbGl0RmxvdyhzdHJpbmcgcykKICAgICAgICB7CiAgICAgICAgICAgIHZhciBwYXJ0cyA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgaW50IGRlcHRoID0gMDsgYm9vbCBpblMgPSBmYWxzZSwgaW5EID0gZmFsc2U7IGludCBzdGFydCA9IDA7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgcy5MZW5ndGg7IGkrKykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgY2hhciBjID0gc1tpXTsKICAgICAgICAgICAgICAgIGlmIChjID09ICdcJycgJiYgIWluRCkgaW5TID0gIWluUzsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJyInICYmICFpblMgJiYgKGkgPT0gMCB8fCBzW2kgLSAxXSAhPSAnXFwnKSkgaW5EID0gIWluRDsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKCFpblMgJiYgIWluRCkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpZiAoYyA9PSAneycgfHwgYyA9PSAnWycpIGRlcHRoKys7CiAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAoYyA9PSAnfScgfHwgYyA9PSAnXScpIGRlcHRoLS07CiAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAoYyA9PSAnLCcgJiYgZGVwdGggPT0gMCkgeyBwYXJ0cy5BZGQocy5TdWJzdHJpbmcoc3RhcnQsIGkgLSBzdGFydCkpOyBzdGFydCA9IGkgKyAxOyB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGFydHMuQWRkKHMuU3Vic3RyaW5nKHN0YXJ0KSk7CiAgICAgICAgICAgIHJldHVybiBwYXJ0czsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IFBhcnNlRmxvd01hcChzdHJpbmcgaW5uZXIpCiAgICAgICAgewogICAgICAgICAgICB2YXIgbWFwID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+KCk7CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBwIGluIFNwbGl0Rmxvdyhpbm5lcikpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciB0ID0gcC5UcmltKCk7IGlmICh0Lkxlbmd0aCA9PSAwKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIGludCBjID0gRmluZENvbG9uKHQpOwogICAgICAgICAgICAgICAgaWYgKGMgPCAwKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIG1hcFtVbnF1b3RlKHQuU3Vic3RyaW5nKDAsIGMpLlRyaW0oKSldID0gUGFyc2VTY2FsYXIodC5TdWJzdHJpbmcoYyArIDEpLlRyaW0oKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIG1hcDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIExpc3Q8b2JqZWN0PiBQYXJzZUZsb3dMaXN0KHN0cmluZyBpbm5lcikKICAgICAgICB7CiAgICAgICAgICAgIHZhciBsaXN0ID0gbmV3IExpc3Q8b2JqZWN0PigpOwogICAgICAgICAgICBmb3JlYWNoICh2YXIgcCBpbiBTcGxpdEZsb3coaW5uZXIpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgdCA9IHAuVHJpbSgpOyBpZiAodC5MZW5ndGggPT0gMCkgY29udGludWU7CiAgICAgICAgICAgICAgICBsaXN0LkFkZChQYXJzZVNjYWxhcih0KSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGxpc3Q7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgVW5xdW90ZShzdHJpbmcgcykKICAgICAgICB7CiAgICAgICAgICAgIHMgPSBzLlRyaW0oKTsKICAgICAgICAgICAgaWYgKHMuTGVuZ3RoID49IDIgJiYgc1swXSA9PSAnIicgJiYgc1tzLkxlbmd0aCAtIDFdID09ICciJykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgICAgIGZvciAoaW50IGkgPSAxOyBpIDwgcy5MZW5ndGggLSAxOyBpKyspCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHNbaV0gPT0gJ1xcJyAmJiBpICsgMSA8IHMuTGVuZ3RoIC0gMSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNoYXIgbiA9IHNbKytpXTsKICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoIChuKSB7IGNhc2UgJ24nOiBzYi5BcHBlbmQoJ1xuJyk7IGJyZWFrOyBjYXNlICd0Jzogc2IuQXBwZW5kKCdcdCcpOyBicmVhazsgY2FzZSAncic6IHNiLkFwcGVuZCgnXHInKTsgYnJlYWs7IGRlZmF1bHQ6IHNiLkFwcGVuZChuKTsgYnJlYWs7IH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZWxzZSBzYi5BcHBlbmQoc1tpXSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocy5MZW5ndGggPj0gMiAmJiBzWzBdID09ICdcJycgJiYgc1tzLkxlbmd0aCAtIDFdID09ICdcJycpIHJldHVybiBzLlN1YnN0cmluZygxLCBzLkxlbmd0aCAtIDIpLlJlcGxhY2UoIicnIiwgIiciKTsKICAgICAgICAgICAgcmV0dXJuIHM7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBFbWl0KG9iamVjdCBvKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgRW1pdFZhbHVlKHNiLCBvLCAwLCBmYWxzZSk7CiAgICAgICAgICAgIHJldHVybiBzYi5Ub1N0cmluZygpOwogICAgICAgIH0KCiAgICAgICAgLy8vIDxzdW1tYXJ5PgogICAgICAgIC8vLyBOb3JtYWxpemUgdmFsdWVzIGNvbWluZyBmcm9tIEphdmFTY3JpcHRTZXJpYWxpemVyIChvYmplY3RbXSBhcnJheXMsIElEaWN0aW9uYXJ5KQogICAgICAgIC8vLyBpbnRvIERpY3Rpb25hcnkmbHQ7c3RyaW5nLCBvYmplY3QmZ3Q7IGFuZCBMaXN0Jmx0O29iamVjdCZndDsgc28gdGhlIFlBTUwgZW1pdHRlciBjYW4gc2VyaWFsaXplIG5lc3RlZCBzdHJ1Y3R1cmVzLgogICAgICAgIC8vLyA8L3N1bW1hcnk+CiAgICAgICAgcHVibGljIHN0YXRpYyBvYmplY3QgTm9ybWFsaXplKG9iamVjdCBvKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKG8gPT0gbnVsbCkgcmV0dXJuIG51bGw7CiAgICAgICAgICAgIGlmIChvIGlzIHN0cmluZyB8fCBvLkdldFR5cGUoKS5Jc1ByaW1pdGl2ZSB8fCBvIGlzIGRlY2ltYWwgfHwgbyBpcyBEYXRlVGltZSkgcmV0dXJuIG87CiAgICAgICAgICAgIHZhciBkaWN0ID0gbyBhcyBTeXN0ZW0uQ29sbGVjdGlvbnMuSURpY3Rpb25hcnk7CiAgICAgICAgICAgIGlmIChkaWN0ICE9IG51bGwpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBuZCA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PigpOwogICAgICAgICAgICAgICAgZm9yZWFjaCAoU3lzdGVtLkNvbGxlY3Rpb25zLkRpY3Rpb25hcnlFbnRyeSBrdiBpbiBkaWN0KSBuZFtDb252ZXJ0LlRvU3RyaW5nKGt2LktleSldID0gTm9ybWFsaXplKGt2LlZhbHVlKTsKICAgICAgICAgICAgICAgIHJldHVybiBuZDsKICAgICAgICAgICAgfQogICAgICAgICAgICB2YXIgZW4gPSBvIGFzIFN5c3RlbS5Db2xsZWN0aW9ucy5JRW51bWVyYWJsZTsKICAgICAgICAgICAgaWYgKGVuICE9IG51bGwpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBsaXN0ID0gbmV3IExpc3Q8b2JqZWN0PigpOwogICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIHggaW4gZW4pIGxpc3QuQWRkKE5vcm1hbGl6ZSh4KSk7CiAgICAgICAgICAgICAgICByZXR1cm4gbGlzdDsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gbzsKICAgICAgICB9CgogICAgICAgIC8vLyA8c3VtbWFyeT5FbWl0IGEgbWFwcGluZyBhcyBhIFlBTUwgc2VxdWVuY2UgaXRlbSAoIi0ga2V5OiB2YWx1ZSIgdGhlbiBpbmRlbnRlZCBrZXlzKS48L3N1bW1hcnk+CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgRW1pdExpc3RJdGVtKERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IGQpCiAgICAgICAgewogICAgICAgICAgICBkID0gTm9ybWFsaXplKGQpIGFzIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+OwogICAgICAgICAgICB2YXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICBib29sIGZpcnN0ID0gdHJ1ZTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIGt2IGluIGQpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZChmaXJzdCA/ICItICIgOiAiICAiKS5BcHBlbmQoUXVvdGVLZXkoa3YuS2V5KSkuQXBwZW5kKCc6Jyk7CiAgICAgICAgICAgICAgICB2YXIgdmFsID0ga3YuVmFsdWU7CiAgICAgICAgICAgICAgICBpZiAodmFsIGlzIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHx8ICh2YWwgaXMgTGlzdDxvYmplY3Q+ICYmICgoTGlzdDxvYmplY3Q+KXZhbCkuQ291bnQgPiAwKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCk7CiAgICAgICAgICAgICAgICAgICAgRW1pdFZhbHVlKHNiLCB2YWwsIDQsIGZhbHNlKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmQoJyAnKS5BcHBlbmRMaW5lKFNjYWxhclRleHQodmFsKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBmaXJzdCA9IGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzYi5Ub1N0cmluZygpOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgdm9pZCBFbWl0VmFsdWUoU3RyaW5nQnVpbGRlciBzYiwgb2JqZWN0IHYsIGludCBpbmRlbnQsIGJvb2wgaW5saW5lKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHBhZCA9IG5ldyBzdHJpbmcoJyAnLCBpbmRlbnQpOwogICAgICAgICAgICBpZiAodiBpcyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PikKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGQgPSAoRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4pdjsKICAgICAgICAgICAgICAgIGlmIChkLkNvdW50ID09IDApIHsgc2IuQXBwZW5kTGluZShpbmxpbmUgPyAiIHt9IiA6IHBhZCArICJ7fSIpOyByZXR1cm47IH0KICAgICAgICAgICAgICAgIGlmIChpbmxpbmUpIHNiLkFwcGVuZExpbmUoKTsKICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciBrdiBpbiBkKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHNiLkFwcGVuZChwYWQpLkFwcGVuZChRdW90ZUtleShrdi5LZXkpKS5BcHBlbmQoJzonKTsKICAgICAgICAgICAgICAgICAgICB2YXIgdmFsID0ga3YuVmFsdWU7CiAgICAgICAgICAgICAgICAgICAgaWYgKHZhbCBpcyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB8fCAodmFsIGlzIExpc3Q8b2JqZWN0PiAmJiAoKExpc3Q8b2JqZWN0Pil2YWwpLkNvdW50ID4gMCkpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCk7CiAgICAgICAgICAgICAgICAgICAgICAgIEVtaXRWYWx1ZShzYiwgdmFsLCBpbmRlbnQgKyAyLCBmYWxzZSk7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNiLkFwcGVuZCgnICcpLkFwcGVuZExpbmUoU2NhbGFyVGV4dCh2YWwpKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHYgaXMgTGlzdDxvYmplY3Q+KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgbCA9IChMaXN0PG9iamVjdD4pdjsKICAgICAgICAgICAgICAgIGlmIChsLkNvdW50ID09IDApIHsgc2IuQXBwZW5kTGluZShpbmxpbmUgPyAiIFtdIiA6IHBhZCArICJbXSIpOyByZXR1cm47IH0KICAgICAgICAgICAgICAgIGlmIChpbmxpbmUpIHNiLkFwcGVuZExpbmUoKTsKICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciBpdGVtIGluIGwpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0ZW0gaXMgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gfHwgaXRlbSBpcyBMaXN0PG9iamVjdD4pCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmQocGFkKS5BcHBlbmRMaW5lKCItIik7CiAgICAgICAgICAgICAgICAgICAgICAgIEVtaXRWYWx1ZShzYiwgaXRlbSwgaW5kZW50ICsgMiwgZmFsc2UpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmQocGFkKS5BcHBlbmQoIi0gIikuQXBwZW5kTGluZShTY2FsYXJUZXh0KGl0ZW0pKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2IuQXBwZW5kTGluZShpbmxpbmUgPyAiICIgKyBTY2FsYXJUZXh0KHYpIDogcGFkICsgU2NhbGFyVGV4dCh2KSk7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBzdHJpbmcgUXVvdGVLZXkoc3RyaW5nIGspCiAgICAgICAgewogICAgICAgICAgICBpZiAoay5MZW5ndGggPT0gMCkgcmV0dXJuICJcIlwiIjsKICAgICAgICAgICAgZm9yZWFjaCAoY2hhciBjIGluIGspIGlmICghKGNoYXIuSXNMZXR0ZXJPckRpZ2l0KGMpIHx8IGMgPT0gJ18nIHx8IGMgPT0gJy0nIHx8IGMgPT0gJy4nKSkgcmV0dXJuIFF1b3RlKGspOwogICAgICAgICAgICByZXR1cm4gazsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHN0cmluZyBRdW90ZShzdHJpbmcgcykKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiAiXCIiICsgcy5SZXBsYWNlKCJcXCIsICJcXFxcIikuUmVwbGFjZSgiXCIiLCAiXFxcIiIpLlJlcGxhY2UoIlxuIiwgIlxcbiIpLlJlcGxhY2UoIlxyIiwgIiIpLlJlcGxhY2UoIlx0IiwgIlxcdCIpICsgIlwiIjsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHN0cmluZyBTY2FsYXJUZXh0KG9iamVjdCB2KQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCkgcmV0dXJuICJudWxsIjsKICAgICAgICAgICAgaWYgKHYgaXMgYm9vbCkgcmV0dXJuICgoYm9vbCl2KSA/ICJ0cnVlIiA6ICJmYWxzZSI7CiAgICAgICAgICAgIGlmICh2IGlzIGxvbmcgfHwgdiBpcyBpbnQpIHJldHVybiBDb252ZXJ0LlRvU3RyaW5nKHYsIEN1bHR1cmVJbmZvLkludmFyaWFudEN1bHR1cmUpOwogICAgICAgICAgICB2YXIgcyA9IHYuVG9TdHJpbmcoKTsKICAgICAgICAgICAgaWYgKHMuTGVuZ3RoID09IDApIHJldHVybiAiXCJcIiI7CiAgICAgICAgICAgIGJvb2wgbmVlZFF1b3RlID0gcy5UcmltKCkgIT0gcyB8fCBzLkNvbnRhaW5zKCI6ICIpIHx8IHMuQ29udGFpbnMoIiAjIikgfHwgcy5TdGFydHNXaXRoKCIjIikgfHwgcy5TdGFydHNXaXRoKCItIikgfHwgcy5TdGFydHNXaXRoKCJ7IikgfHwgcy5TdGFydHNXaXRoKCJbIikgfHwgcy5TdGFydHNXaXRoKCImIikgfHwgcy5TdGFydHNXaXRoKCIqIikgfHwgcy5TdGFydHNXaXRoKCIhIikgfHwgcy5TdGFydHNXaXRoKCJ8IikgfHwgcy5TdGFydHNXaXRoKCI+IikgfHwgcy5TdGFydHNXaXRoKCJAIikgfHwgcy5TdGFydHNXaXRoKCJgIikgfHwgcy5TdGFydHNXaXRoKCJcIiIpIHx8IHMuU3RhcnRzV2l0aCgiJyIpIHx8IHMuQ29udGFpbnMoIlxuIik7CiAgICAgICAgICAgIHZhciBsb3cgPSBzLlRvTG93ZXJJbnZhcmlhbnQoKTsKICAgICAgICAgICAgaWYgKGxvdyA9PSAidHJ1ZSIgfHwgbG93ID09ICJmYWxzZSIgfHwgbG93ID09ICJudWxsIiB8fCBsb3cgPT0gInllcyIgfHwgbG93ID09ICJubyIgfHwgbG93ID09ICJvbiIgfHwgbG93ID09ICJvZmYiKSBuZWVkUXVvdGUgPSB0cnVlOwogICAgICAgICAgICBsb25nIG47IGlmIChsb25nLlRyeVBhcnNlKHMsIG91dCBuKSkgbmVlZFF1b3RlID0gdHJ1ZTsKICAgICAgICAgICAgcmV0dXJuIG5lZWRRdW90ZSA/IFF1b3RlKHMpIDogczsKICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.Linq;
+using System.Text;
+
+namespace AILink
+{
+    /// <summary>Minimal YAML subset parser/emitter for Clash/Mihomo proxy mappings.</summary>
+    public static class YamlLite
+    {
+        private class Line { public int Indent; public string Text; }
+
+        private static string StripComment(string s)
+        {
+            bool inS = false, inD = false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c == '\'' && !inD) inS = !inS;
+                else if (c == '"' && !inS && (i == 0 || s[i - 1] != '\\')) inD = !inD;
+                else if (c == '#' && !inS && !inD && (i == 0 || s[i - 1] == ' ' || s[i - 1] == '\t')) return s.Substring(0, i);
+            }
+            return s;
+        }
+
+        public static object Parse(string text)
+        {
+            var lines = new List<Line>();
+            foreach (var raw in (text ?? "").Replace("\r\n", "\n").Replace('\r', '\n').Split('\n'))
+            {
+                var s = StripComment(raw);
+                if (s.Trim().Length == 0) continue;
+                var t = s.Trim();
+                if (t == "---" || t == "...") continue;
+                int ind = 0; while (ind < s.Length && s[ind] == ' ') ind++;
+                lines.Add(new Line { Indent = ind, Text = s.Substring(ind).TrimEnd() });
+            }
+            if (lines.Count == 0) return new Dictionary<string, object>();
+            int idx = 0;
+            return ParseBlock(lines, ref idx, lines[0].Indent);
+        }
+
+        private static object ParseBlock(List<Line> lines, ref int idx, int indent)
+        {
+            if (idx >= lines.Count) return new Dictionary<string, object>();
+            var t = lines[idx].Text;
+            if (t == "-" || t.StartsWith("- ")) return ParseList(lines, ref idx, indent);
+            return ParseMap(lines, ref idx, indent);
+        }
+
+        private static List<object> ParseList(List<Line> lines, ref int idx, int indent)
+        {
+            var list = new List<object>();
+            while (idx < lines.Count)
+            {
+                var ln = lines[idx];
+                if (ln.Indent != indent) break;
+                if (!(ln.Text == "-" || ln.Text.StartsWith("- "))) break;
+                string rest = ln.Text.Length > 1 ? ln.Text.Substring(1).TrimStart() : "";
+                int restStart = ln.Text.Length - rest.Length;
+                int itemIndent = indent + restStart;
+                idx++;
+                if (rest.Length == 0)
+                {
+                    if (idx < lines.Count && lines[idx].Indent > indent) list.Add(ParseBlock(lines, ref idx, lines[idx].Indent));
+                    else list.Add(null);
+                    continue;
+                }
+                int colon = FindColon(rest);
+                if (colon > 0 && !(rest.StartsWith("{") || rest.StartsWith("[")))
+                {
+                    var map = new Dictionary<string, object>();
+                    string key = Unquote(rest.Substring(0, colon).Trim());
+                    string val = rest.Substring(colon + 1).Trim();
+                    if (val.Length == 0)
+                    {
+                        if (idx < lines.Count && lines[idx].Indent > indent) map[key] = ParseBlock(lines, ref idx, lines[idx].Indent);
+                        else map[key] = "";
+                    }
+                    else map[key] = ParseScalar(val);
+                    var more = ParseMap(lines, ref idx, itemIndent);
+                    foreach (var kv in more) if (!map.ContainsKey(kv.Key)) map[kv.Key] = kv.Value;
+                    list.Add(map);
+                }
+                else
+                {
+                    list.Add(ParseScalar(rest));
+                }
+            }
+            return list;
+        }
+
+        private static Dictionary<string, object> ParseMap(List<Line> lines, ref int idx, int indent)
+        {
+            var map = new Dictionary<string, object>();
+            while (idx < lines.Count)
+            {
+                var ln = lines[idx];
+                if (ln.Indent < indent) break;
+                if (ln.Indent > indent) { idx++; continue; }
+                if (ln.Text == "-" || ln.Text.StartsWith("- ")) break;
+                int colon = FindColon(ln.Text);
+                if (colon < 0) { idx++; continue; }
+                string key = Unquote(ln.Text.Substring(0, colon).Trim());
+                string val = ln.Text.Substring(colon + 1).Trim();
+                idx++;
+                if (val.Length == 0)
+                {
+                    if (idx < lines.Count && lines[idx].Indent > indent) map[key] = ParseBlock(lines, ref idx, lines[idx].Indent);
+                    else map[key] = "";
+                }
+                else if (val == "|" || val == ">" || val == "|-" || val == ">-")
+                {
+                    var sb = new StringBuilder();
+                    while (idx < lines.Count && lines[idx].Indent > indent) { sb.AppendLine(lines[idx].Text); idx++; }
+                    map[key] = sb.ToString().TrimEnd();
+                }
+                else map[key] = ParseScalar(val);
+            }
+            return map;
+        }
+
+        private static int FindColon(string s)
+        {
+            bool inS = false, inD = false;
+            int depth = 0;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c == '\'' && !inD) inS = !inS;
+                else if (c == '"' && !inS && (i == 0 || s[i - 1] != '\\')) inD = !inD;
+                else if (!inS && !inD)
+                {
+                    if (c == '{' || c == '[') depth++;
+                    else if (c == '}' || c == ']') depth--;
+                    else if (c == ':' && depth == 0 && (i + 1 == s.Length || s[i + 1] == ' ' || s[i + 1] == '\t')) return i;
+                }
+            }
+            return -1;
+        }
+
+        private static object ParseScalar(string v)
+        {
+            v = v.Trim();
+            if (v.Length == 0) return "";
+            if (v[0] == '{' && v[v.Length - 1] == '}') return ParseFlowMap(v.Substring(1, v.Length - 2));
+            if (v[0] == '[' && v[v.Length - 1] == ']') return ParseFlowList(v.Substring(1, v.Length - 2));
+            if ((v[0] == '"' && v[v.Length - 1] == '"') || (v[0] == '\'' && v[v.Length - 1] == '\'')) return Unquote(v);
+            var low = v.ToLowerInvariant();
+            if (low == "true") return true;
+            if (low == "false") return false;
+            if (low == "null" || v == "~") return null;
+            long l; if (long.TryParse(v, NumberStyles.Integer, CultureInfo.InvariantCulture, out l)) return l;
+            return v;
+        }
+
+        private static List<string> SplitFlow(string s)
+        {
+            var parts = new List<string>();
+            int depth = 0; bool inS = false, inD = false; int start = 0;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c == '\'' && !inD) inS = !inS;
+                else if (c == '"' && !inS && (i == 0 || s[i - 1] != '\\')) inD = !inD;
+                else if (!inS && !inD)
+                {
+                    if (c == '{' || c == '[') depth++;
+                    else if (c == '}' || c == ']') depth--;
+                    else if (c == ',' && depth == 0) { parts.Add(s.Substring(start, i - start)); start = i + 1; }
+                }
+            }
+            parts.Add(s.Substring(start));
+            return parts;
+        }
+
+        private static Dictionary<string, object> ParseFlowMap(string inner)
+        {
+            var map = new Dictionary<string, object>();
+            foreach (var p in SplitFlow(inner))
+            {
+                var t = p.Trim(); if (t.Length == 0) continue;
+                int c = FindColon(t);
+                if (c < 0) continue;
+                map[Unquote(t.Substring(0, c).Trim())] = ParseScalar(t.Substring(c + 1).Trim());
+            }
+            return map;
+        }
+
+        private static List<object> ParseFlowList(string inner)
+        {
+            var list = new List<object>();
+            foreach (var p in SplitFlow(inner))
+            {
+                var t = p.Trim(); if (t.Length == 0) continue;
+                list.Add(ParseScalar(t));
+            }
+            return list;
+        }
+
+        private static string Unquote(string s)
+        {
+            s = s.Trim();
+            if (s.Length >= 2 && s[0] == '"' && s[s.Length - 1] == '"')
+            {
+                var sb = new StringBuilder();
+                for (int i = 1; i < s.Length - 1; i++)
+                {
+                    if (s[i] == '\\' && i + 1 < s.Length - 1)
+                    {
+                        char n = s[++i];
+                        switch (n) { case 'n': sb.Append('\n'); break; case 't': sb.Append('\t'); break; case 'r': sb.Append('\r'); break; default: sb.Append(n); break; }
+                    }
+                    else sb.Append(s[i]);
+                }
+                return sb.ToString();
+            }
+            if (s.Length >= 2 && s[0] == '\'' && s[s.Length - 1] == '\'') return s.Substring(1, s.Length - 2).Replace("''", "'");
+            return s;
+        }
+
+        public static string Emit(object o)
+        {
+            var sb = new StringBuilder();
+            EmitValue(sb, o, 0, false);
+            return sb.ToString();
+        }
+
+        /// <summary>
+        /// Normalize values coming from JavaScriptSerializer (object[] arrays, IDictionary)
+        /// into Dictionary&lt;string, object&gt; and List&lt;object&gt; so the YAML emitter can serialize nested structures.
+        /// </summary>
+        public static object Normalize(object o)
+        {
+            if (o == null) return null;
+            if (o is string || o.GetType().IsPrimitive || o is decimal || o is DateTime) return o;
+            var dict = o as System.Collections.IDictionary;
+            if (dict != null)
+            {
+                var nd = new Dictionary<string, object>();
+                foreach (System.Collections.DictionaryEntry kv in dict) nd[Convert.ToString(kv.Key)] = Normalize(kv.Value);
+                return nd;
+            }
+            var en = o as System.Collections.IEnumerable;
+            if (en != null)
+            {
+                var list = new List<object>();
+                foreach (var x in en) list.Add(Normalize(x));
+                return list;
+            }
+            return o;
+        }
+
+        /// <summary>Emit a mapping as a YAML sequence item ("- key: value" then indented keys).</summary>
+        public static string EmitListItem(Dictionary<string, object> d)
+        {
+            d = Normalize(d) as Dictionary<string, object>;
+            var sb = new StringBuilder();
+            bool first = true;
+            foreach (var kv in d)
+            {
+                sb.Append(first ? "- " : "  ").Append(QuoteKey(kv.Key)).Append(':');
+                var val = kv.Value;
+                if (val is Dictionary<string, object> || (val is List<object> && ((List<object>)val).Count > 0))
+                {
+                    sb.AppendLine();
+                    EmitValue(sb, val, 4, false);
+                }
+                else
+                {
+                    sb.Append(' ').AppendLine(ScalarText(val));
+                }
+                first = false;
+            }
+            return sb.ToString();
+        }
+
+        private static void EmitValue(StringBuilder sb, object v, int indent, bool inline)
+        {
+            var pad = new string(' ', indent);
+            if (v is Dictionary<string, object>)
+            {
+                var d = (Dictionary<string, object>)v;
+                if (d.Count == 0) { sb.AppendLine(inline ? " {}" : pad + "{}"); return; }
+                if (inline) sb.AppendLine();
+                foreach (var kv in d)
+                {
+                    sb.Append(pad).Append(QuoteKey(kv.Key)).Append(':');
+                    var val = kv.Value;
+                    if (val is Dictionary<string, object> || (val is List<object> && ((List<object>)val).Count > 0))
+                    {
+                        sb.AppendLine();
+                        EmitValue(sb, val, indent + 2, false);
+                    }
+                    else
+                    {
+                        sb.Append(' ').AppendLine(ScalarText(val));
+                    }
+                }
+                return;
+            }
+            if (v is List<object>)
+            {
+                var l = (List<object>)v;
+                if (l.Count == 0) { sb.AppendLine(inline ? " []" : pad + "[]"); return; }
+                if (inline) sb.AppendLine();
+                foreach (var item in l)
+                {
+                    if (item is Dictionary<string, object> || item is List<object>)
+                    {
+                        sb.Append(pad).AppendLine("-");
+                        EmitValue(sb, item, indent + 2, false);
+                    }
+                    else
+                    {
+                        sb.Append(pad).Append("- ").AppendLine(ScalarText(item));
+                    }
+                }
+                return;
+            }
+            sb.AppendLine(inline ? " " + ScalarText(v) : pad + ScalarText(v));
+        }
+
+        private static string QuoteKey(string k)
+        {
+            if (k.Length == 0) return "\"\"";
+            foreach (char c in k) if (!(char.IsLetterOrDigit(c) || c == '_' || c == '-' || c == '.')) return Quote(k);
+            return k;
+        }
+
+        private static string Quote(string s)
+        {
+            return "\"" + s.Replace("\\", "\\\\").Replace("\"", "\\\"").Replace("\n", "\\n").Replace("\r", "").Replace("\t", "\\t") + "\"";
+        }
+
+        private static string ScalarText(object v)
+        {
+            if (v == null) return "null";
+            if (v is bool) return ((bool)v) ? "true" : "false";
+            if (v is long || v is int) return Convert.ToString(v, CultureInfo.InvariantCulture);
+            var s = v.ToString();
+            if (s.Length == 0) return "\"\"";
+            bool needQuote = s.Trim() != s || s.Contains(": ") || s.Contains(" #") || s.StartsWith("#") || s.StartsWith("-") || s.StartsWith("{") || s.StartsWith("[") || s.StartsWith("&") || s.StartsWith("*") || s.StartsWith("!") || s.StartsWith("|") || s.StartsWith(">") || s.StartsWith("@") || s.StartsWith("`") || s.StartsWith("\"") || s.StartsWith("'") || s.Contains("\n");
+            var low = s.ToLowerInvariant();
+            if (low == "true" || low == "false" || low == "null" || low == "yes" || low == "no" || low == "on" || low == "off") needQuote = true;
+            long n; if (long.TryParse(s, out n)) needQuote = true;
+            return needQuote ? Quote(s) : s;
+        }
+    }
+}

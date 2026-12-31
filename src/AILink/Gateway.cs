@@ -1,1 +1,321 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLklPOwp1c2luZyBTeXN0ZW0uTmV0Owp1c2luZyBTeXN0ZW0uTmV0LlNvY2tldHM7CnVzaW5nIFN5c3RlbS5UZXh0Owp1c2luZyBTeXN0ZW0uVGhyZWFkaW5nOwp1c2luZyBTeXN0ZW0uVGhyZWFkaW5nLlRhc2tzOwoKbmFtZXNwYWNlIEFJTGluawp7CiAgICAvLy8gPHN1bW1hcnk+TG9jYWwgbG9vcGJhY2sgZ2F0ZXdheTogSFRUUCBwcm94eSArIFNPQ0tTNSwgcGVyLXRhc2sgY3JlZGVudGlhbHMsIHN0cmljdCBuby1mYWxsYmFjayByb3V0aW5nLjwvc3VtbWFyeT4KICAgIHB1YmxpYyBjbGFzcyBMb2NhbEdhdGV3YXkKICAgIHsKICAgICAgICBwdWJsaWMgc3RhdGljIExvY2FsR2F0ZXdheSBJbnN0YW5jZSB7IGdldDsgfSA9IG5ldyBMb2NhbEdhdGV3YXkoKTsKICAgICAgICBwcml2YXRlIFRjcExpc3RlbmVyIF9odHRwLCBfc29ja3M7CiAgICAgICAgcHJpdmF0ZSByZWFkb25seSBEaWN0aW9uYXJ5PGludCwgc3RyaW5nPiBfZXBoZW1lcmFsID0gbmV3IERpY3Rpb25hcnk8aW50LCBzdHJpbmc+KCk7CiAgICAgICAgcHJpdmF0ZSByZWFkb25seSBEaWN0aW9uYXJ5PGludCwgVGNwTGlzdGVuZXI+IF9lcGhlbWVyYWxMaXN0ZW5lcnMgPSBuZXcgRGljdGlvbmFyeTxpbnQsIFRjcExpc3RlbmVyPigpOwogICAgICAgIHByaXZhdGUgcmVhZG9ubHkgb2JqZWN0IF9nYXRlID0gbmV3IG9iamVjdCgpOwogICAgICAgIHB1YmxpYyBpbnQgSHR0cFBvcnQgeyBnZXQ7IHByaXZhdGUgc2V0OyB9CiAgICAgICAgcHVibGljIGludCBTb2Nrc1BvcnQgeyBnZXQ7IHByaXZhdGUgc2V0OyB9CiAgICAgICAgcHVibGljIGJvb2wgUnVubmluZyB7IGdldDsgcHJpdmF0ZSBzZXQ7IH0KCiAgICAgICAgcHVibGljIHZvaWQgU3RhcnQoKQogICAgICAgIHsKICAgICAgICAgICAgU3RvcCgpOwogICAgICAgICAgICB2YXIgY2ZnID0gQ29uZmlnU3RvcmUuQ29uZmlnLlNldHRpbmdzOwogICAgICAgICAgICBIdHRwUG9ydCA9IGNmZy5IdHRwUG9ydDsgU29ja3NQb3J0ID0gY2ZnLlNvY2tzUG9ydDsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIF9odHRwID0gbmV3IFRjcExpc3RlbmVyKElQQWRkcmVzcy5Mb29wYmFjaywgSHR0cFBvcnQpOwogICAgICAgICAgICAgICAgX2h0dHAuU3RhcnQoKTsKICAgICAgICAgICAgICAgIFRhc2suUnVuKCgpID0+IEFjY2VwdExvb3AoX2h0dHAsIHRydWUsIG51bGwpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KSB7IENvbmZpZ1N0b3JlLkxvZygiZ2F0ZXdheSIsICJIVFRQIOS7o+eQhuerr+WPoyAiICsgSHR0cFBvcnQgKyAiIOWQr+WKqOWksei0pTogIiArIGV4Lk1lc3NhZ2UsICJlcnJvciIpOyB9CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBfc29ja3MgPSBuZXcgVGNwTGlzdGVuZXIoSVBBZGRyZXNzLkxvb3BiYWNrLCBTb2Nrc1BvcnQpOwogICAgICAgICAgICAgICAgX3NvY2tzLlN0YXJ0KCk7CiAgICAgICAgICAgICAgICBUYXNrLlJ1bigoKSA9PiBBY2NlcHRMb29wKF9zb2NrcywgZmFsc2UsIG51bGwpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KSB7IENvbmZpZ1N0b3JlLkxvZygiZ2F0ZXdheSIsICJTT0NLUzUg56uv5Y+jICIgKyBTb2Nrc1BvcnQgKyAiIOWQr+WKqOWksei0pTogIiArIGV4Lk1lc3NhZ2UsICJlcnJvciIpOyB9CiAgICAgICAgICAgIFJ1bm5pbmcgPSB0cnVlOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHZvaWQgU3RvcCgpCiAgICAgICAgewogICAgICAgICAgICB0cnkgeyBpZiAoX2h0dHAgIT0gbnVsbCkgX2h0dHAuU3RvcCgpOyB9IGNhdGNoIHsgfQogICAgICAgICAgICB0cnkgeyBpZiAoX3NvY2tzICE9IG51bGwpIF9zb2Nrcy5TdG9wKCk7IH0gY2F0Y2ggeyB9CiAgICAgICAgICAgIF9odHRwID0gbnVsbDsgX3NvY2tzID0gbnVsbDsgUnVubmluZyA9IGZhbHNlOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIGludCBPcGVuRXBoZW1lcmFsKHN0cmluZyB0YXNrSWQpCiAgICAgICAgewogICAgICAgICAgICB2YXIgbCA9IG5ldyBUY3BMaXN0ZW5lcihJUEFkZHJlc3MuTG9vcGJhY2ssIDApOwogICAgICAgICAgICBsLlN0YXJ0KCk7CiAgICAgICAgICAgIGludCBwb3J0ID0gKChJUEVuZFBvaW50KWwuTG9jYWxFbmRwb2ludCkuUG9ydDsKICAgICAgICAgICAgbG9jayAoX2dhdGUpIHsgX2VwaGVtZXJhbFtwb3J0XSA9IHRhc2tJZDsgX2VwaGVtZXJhbExpc3RlbmVyc1twb3J0XSA9IGw7IH0KICAgICAgICAgICAgVGFzay5SdW4oKCkgPT4gQWNjZXB0TG9vcChsLCB0cnVlLCB0YXNrSWQpKTsKICAgICAgICAgICAgcmV0dXJuIHBvcnQ7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgdm9pZCBDbG9zZUVwaGVtZXJhbChpbnQgcG9ydCkKICAgICAgICB7CiAgICAgICAgICAgIGxvY2sgKF9nYXRlKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBUY3BMaXN0ZW5lciBsOwogICAgICAgICAgICAgICAgaWYgKF9lcGhlbWVyYWxMaXN0ZW5lcnMuVHJ5R2V0VmFsdWUocG9ydCwgb3V0IGwpKSB7IHRyeSB7IGwuU3RvcCgpOyB9IGNhdGNoIHsgfSBfZXBoZW1lcmFsTGlzdGVuZXJzLlJlbW92ZShwb3J0KTsgfQogICAgICAgICAgICAgICAgX2VwaGVtZXJhbC5SZW1vdmUocG9ydCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgYXN5bmMgVGFzayBBY2NlcHRMb29wKFRjcExpc3RlbmVyIGxpc3RlbmVyLCBib29sIGlzSHR0cCwgc3RyaW5nIGZpeGVkVGFza0lkKQogICAgICAgIHsKICAgICAgICAgICAgd2hpbGUgKHRydWUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIFRjcENsaWVudCBjbGk7CiAgICAgICAgICAgICAgICB0cnkgeyBjbGkgPSBhd2FpdCBsaXN0ZW5lci5BY2NlcHRUY3BDbGllbnRBc3luYygpOyB9CiAgICAgICAgICAgICAgICBjYXRjaCB7IGJyZWFrOyB9CiAgICAgICAgICAgICAgICB2YXIgdCA9IFRhc2suUnVuKCgpID0+IEhhbmRsZUNsaWVudChjbGksIGlzSHR0cCwgZml4ZWRUYXNrSWQpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBhc3luYyBUYXNrIEhhbmRsZUNsaWVudChUY3BDbGllbnQgY2xpLCBib29sIGlzSHR0cCwgc3RyaW5nIGZpeGVkVGFza0lkKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNsaS5Ob0RlbGF5ID0gdHJ1ZTsKICAgICAgICAgICAgICAgIGlmIChpc0h0dHApIGF3YWl0IEhhbmRsZUh0dHAoY2xpLCBmaXhlZFRhc2tJZCk7CiAgICAgICAgICAgICAgICBlbHNlIGF3YWl0IEhhbmRsZVNvY2tzKGNsaSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2F0Y2ggeyB9CiAgICAgICAgICAgIGZpbmFsbHkgeyB0cnkgeyBjbGkuQ2xvc2UoKTsgfSBjYXRjaCB7IH0gfQogICAgICAgIH0KCiAgICAgICAgLy8gLS0tLS0tLS0tLS0tLS0tLSBIVFRQIHByb3h5IC0tLS0tLS0tLS0tLS0tLS0KCiAgICAgICAgcHJpdmF0ZSBhc3luYyBUYXNrIEhhbmRsZUh0dHAoVGNwQ2xpZW50IGNsaSwgc3RyaW5nIGZpeGVkVGFza0lkKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGNzID0gY2xpLkdldFN0cmVhbSgpOwogICAgICAgICAgICB2YXIgaGVhZCA9IGF3YWl0IFJlYWRIdHRwSGVhZChjcywgMjAwMDApOwogICAgICAgICAgICBpZiAoaGVhZCA9PSBudWxsKSByZXR1cm47CiAgICAgICAgICAgIHZhciBsaW5lcyA9IGhlYWQuU3BsaXQobmV3W10geyAiXHJcbiIgfSwgU3RyaW5nU3BsaXRPcHRpb25zLk5vbmUpOwogICAgICAgICAgICBpZiAobGluZXMuTGVuZ3RoID09IDApIHJldHVybjsKICAgICAgICAgICAgdmFyIGZpcnN0ID0gbGluZXNbMF0uU3BsaXQoJyAnKTsKICAgICAgICAgICAgaWYgKGZpcnN0Lkxlbmd0aCA8IDMpIHJldHVybjsKICAgICAgICAgICAgc3RyaW5nIG1ldGhvZCA9IGZpcnN0WzBdLCB0YXJnZXQgPSBmaXJzdFsxXTsKCiAgICAgICAgICAgIHN0cmluZyB1c2VyID0gbnVsbCwgcGFzcyA9IG51bGw7CiAgICAgICAgICAgIGZvciAoaW50IGkgPSAxOyBpIDwgbGluZXMuTGVuZ3RoOyBpKyspCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBsbiA9IGxpbmVzW2ldOwogICAgICAgICAgICAgICAgaW50IGMgPSBsbi5JbmRleE9mKCc6Jyk7CiAgICAgICAgICAgICAgICBpZiAoYyA8IDApIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgdmFyIGsgPSBsbi5TdWJzdHJpbmcoMCwgYykuVHJpbSgpLlRvTG93ZXJJbnZhcmlhbnQoKTsKICAgICAgICAgICAgICAgIHZhciB2ID0gbG4uU3Vic3RyaW5nKGMgKyAxKS5UcmltKCk7CiAgICAgICAgICAgICAgICBpZiAoayA9PSAicHJveHktYXV0aG9yaXphdGlvbiIgJiYgdi5TdGFydHNXaXRoKCJCYXNpYyAiLCBTdHJpbmdDb21wYXJpc29uLk9yZGluYWxJZ25vcmVDYXNlKSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB0cnkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciByYXcgPSBFbmNvZGluZy5VVEY4LkdldFN0cmluZyhDb252ZXJ0LkZyb21CYXNlNjRTdHJpbmcodi5TdWJzdHJpbmcoNikuVHJpbSgpKSk7CiAgICAgICAgICAgICAgICAgICAgICAgIGludCBjYyA9IHJhdy5JbmRleE9mKCc6Jyk7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjYyA+IDApIHsgdXNlciA9IHJhdy5TdWJzdHJpbmcoMCwgY2MpOyBwYXNzID0gcmF3LlN1YnN0cmluZyhjYyArIDEpOyB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBUYXNrUnVudGltZSBydCA9IG51bGw7CiAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkoZml4ZWRUYXNrSWQpKSBydCA9IFRhc2tNYW5hZ2VyLkluc3RhbmNlLkZpbmQoZml4ZWRUYXNrSWQpOwogICAgICAgICAgICBlbHNlIGlmICh1c2VyICE9IG51bGwpIHJ0ID0gVGFza01hbmFnZXIuSW5zdGFuY2UuRmluZEJ5Q3JlZHModXNlciwgcGFzcyk7CgogICAgICAgICAgICBpZiAocnQgPT0gbnVsbCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgYXdhaXQgV3JpdGVBc2NpaShjcywgIkhUVFAvMS4xIDQwNyBQcm94eSBBdXRoZW50aWNhdGlvbiBSZXF1aXJlZFxyXG5Qcm94eS1BdXRoZW50aWNhdGU6IEJhc2ljIHJlYWxtPVwiQUlMaW5rXCJcclxuQ29udGVudC1MZW5ndGg6IDBcclxuQ29ubmVjdGlvbjogY2xvc2VcclxuXHJcbiIpOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChTYWZlTW9kZS5Jc0Jsb2NrZWQocnQuUmVjb3JkLklkLCBydC5SZWNvcmQuTm9kZUlkKSB8fCBTYWZlTW9kZS5Jc0Jsb2NrZWQobnVsbCwgcnQuVGFyZ2V0LktpbmQgPT0gIm5vZGUiID8gcnQuVGFyZ2V0Lk5vZGVJZCA6IG51bGwpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBhd2FpdCBXcml0ZUFzY2lpKGNzLCAiSFRUUC8xLjEgNDAzIEZvcmJpZGRlblxyXG5Db250ZW50LUxlbmd0aDogMFxyXG5Db25uZWN0aW9uOiBjbG9zZVxyXG5cclxuIik7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHN0cmluZyBob3N0OyBpbnQgcG9ydDsKICAgICAgICAgICAgaWYgKG1ldGhvZCA9PSAiQ09OTkVDVCIpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmICghU3BsaXRIb3N0UG9ydCh0YXJnZXQsIG91dCBob3N0LCBvdXQgcG9ydCkpIHsgYXdhaXQgV3JpdGVBc2NpaShjcywgIkhUVFAvMS4xIDQwMCBCYWQgUmVxdWVzdFxyXG5Db250ZW50LUxlbmd0aDogMFxyXG5cclxuIik7IHJldHVybjsgfQogICAgICAgICAgICAgICAgVGNwQ2xpZW50IHVwID0gbnVsbDsKICAgICAgICAgICAgICAgIHRyeSB7IHVwID0gYXdhaXQgVXBzdHJlYW0uQ29ubmVjdEFzeW5jKGhvc3QsIHBvcnQsIHJ0LlRhcmdldCk7IH0KICAgICAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgVGFza01hbmFnZXIuSW5zdGFuY2UuT25VcHN0cmVhbUZhaWx1cmUocnQsIGV4Lk1lc3NhZ2UpOwogICAgICAgICAgICAgICAgICAgIGF3YWl0IFdyaXRlQXNjaWkoY3MsICJIVFRQLzEuMSA1MDIgQmFkIEdhdGV3YXlcclxuQ29udGVudC1MZW5ndGg6IDBcclxuQ29ubmVjdGlvbjogY2xvc2VcclxuXHJcbiIpOwogICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGF3YWl0IFdyaXRlQXNjaWkoY3MsICJIVFRQLzEuMSAyMDAgQ29ubmVjdGlvbiBFc3RhYmxpc2hlZFxyXG5cclxuIik7CiAgICAgICAgICAgICAgICBhd2FpdCBSZWxheShjbGksIHVwLCBjcyk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAvLyBhYnNvbHV0ZSBVUkkgZm9ybTogR0VUIGh0dHA6Ly9ob3N0L3BhdGggSFRUUC8xLjEKICAgICAgICAgICAgICAgIFVyaSB1OwogICAgICAgICAgICAgICAgaWYgKCFVcmkuVHJ5Q3JlYXRlKHRhcmdldCwgVXJpS2luZC5BYnNvbHV0ZSwgb3V0IHUpKSB7IGF3YWl0IFdyaXRlQXNjaWkoY3MsICJIVFRQLzEuMSA0MDAgQmFkIFJlcXVlc3RcclxuQ29udGVudC1MZW5ndGg6IDBcclxuXHJcbiIpOyByZXR1cm47IH0KICAgICAgICAgICAgICAgIGhvc3QgPSB1Lkhvc3Q7IHBvcnQgPSB1LlBvcnQ7CiAgICAgICAgICAgICAgICB2YXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICAgICAgc2IuQXBwZW5kKG1ldGhvZCkuQXBwZW5kKCcgJykuQXBwZW5kKHUuUGF0aEFuZFF1ZXJ5KS5BcHBlbmQoIiBIVFRQLzEuMVxyXG4iKTsKICAgICAgICAgICAgICAgIGZvciAoaW50IGkgPSAxOyBpIDwgbGluZXMuTGVuZ3RoOyBpKyspCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdmFyIGxuID0gbGluZXNbaV07CiAgICAgICAgICAgICAgICAgICAgaWYgKGxuLkxlbmd0aCA9PSAwKSBjb250aW51ZTsKICAgICAgICAgICAgICAgICAgICB2YXIgbG93ID0gbG4uVG9Mb3dlckludmFyaWFudCgpOwogICAgICAgICAgICAgICAgICAgIGlmIChsb3cuU3RhcnRzV2l0aCgicHJveHktYXV0aG9yaXphdGlvbjoiKSB8fCBsb3cuU3RhcnRzV2l0aCgicHJveHktY29ubmVjdGlvbjoiKSkgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kKGxuKS5BcHBlbmQoIlxyXG4iKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHNiLkFwcGVuZCgiQ29ubmVjdGlvbjogY2xvc2VcclxuXHJcbiIpOwogICAgICAgICAgICAgICAgVGNwQ2xpZW50IHVwID0gbnVsbDsKICAgICAgICAgICAgICAgIHRyeSB7IHVwID0gYXdhaXQgVXBzdHJlYW0uQ29ubmVjdEFzeW5jKGhvc3QsIHBvcnQsIHJ0LlRhcmdldCk7IH0KICAgICAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgVGFza01hbmFnZXIuSW5zdGFuY2UuT25VcHN0cmVhbUZhaWx1cmUocnQsIGV4Lk1lc3NhZ2UpOwogICAgICAgICAgICAgICAgICAgIGF3YWl0IFdyaXRlQXNjaWkoY3MsICJIVFRQLzEuMSA1MDIgQmFkIEdhdGV3YXlcclxuQ29udGVudC1MZW5ndGg6IDBcclxuQ29ubmVjdGlvbjogY2xvc2VcclxuXHJcbiIpOwogICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhciB1cyA9IHVwLkdldFN0cmVhbSgpOwogICAgICAgICAgICAgICAgdmFyIGIgPSBFbmNvZGluZy5VVEY4LkdldEJ5dGVzKHNiLlRvU3RyaW5nKCkpOwogICAgICAgICAgICAgICAgYXdhaXQgdXMuV3JpdGVBc3luYyhiLCAwLCBiLkxlbmd0aCk7CiAgICAgICAgICAgICAgICBhd2FpdCBSZWxheShjbGksIHVwLCBjcyk7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGJvb2wgU3BsaXRIb3N0UG9ydChzdHJpbmcgcywgb3V0IHN0cmluZyBob3N0LCBvdXQgaW50IHBvcnQpCiAgICAgICAgewogICAgICAgICAgICBob3N0ID0gIiI7IHBvcnQgPSAwOwogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkocykpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaWYgKHMuU3RhcnRzV2l0aCgiWyIpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpbnQgZSA9IHMuSW5kZXhPZignXScpOyBpZiAoZSA8IDApIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgICAgIGhvc3QgPSBzLlN1YnN0cmluZygxLCBlIC0gMSk7CiAgICAgICAgICAgICAgICByZXR1cm4gaW50LlRyeVBhcnNlKHMuU3Vic3RyaW5nKGUgKyAxKS5UcmltU3RhcnQoJzonKSwgb3V0IHBvcnQpICYmIHBvcnQgPiAwOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGludCBjID0gcy5MYXN0SW5kZXhPZignOicpOwogICAgICAgICAgICBpZiAoYyA8PSAwKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIGhvc3QgPSBzLlN1YnN0cmluZygwLCBjKTsKICAgICAgICAgICAgcmV0dXJuIGludC5UcnlQYXJzZShzLlN1YnN0cmluZyhjICsgMSksIG91dCBwb3J0KSAmJiBwb3J0ID4gMDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGFzeW5jIFRhc2s8c3RyaW5nPiBSZWFkSHR0cEhlYWQoTmV0d29ya1N0cmVhbSBzLCBpbnQgbWF4KQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgdmFyIGIgPSBuZXcgYnl0ZVsxXTsKICAgICAgICAgICAgd2hpbGUgKHNiLkxlbmd0aCA8IG1heCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaW50IG47CiAgICAgICAgICAgICAgICB0cnkgeyBuID0gYXdhaXQgcy5SZWFkQXN5bmMoYiwgMCwgMSk7IH0gY2F0Y2ggeyByZXR1cm4gbnVsbDsgfQogICAgICAgICAgICAgICAgaWYgKG4gPD0gMCkgcmV0dXJuIHNiLkxlbmd0aCA+IDAgPyBzYi5Ub1N0cmluZygpIDogbnVsbDsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZCgoY2hhciliWzBdKTsKICAgICAgICAgICAgICAgIGlmIChzYi5MZW5ndGggPj0gNCAmJiBzYltzYi5MZW5ndGggLSA0XSA9PSAnXHInICYmIHNiW3NiLkxlbmd0aCAtIDNdID09ICdcbicgJiYgc2Jbc2IuTGVuZ3RoIC0gMl0gPT0gJ1xyJyAmJiBzYltzYi5MZW5ndGggLSAxXSA9PSAnXG4nKSBicmVhazsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGFzeW5jIFRhc2sgV3JpdGVBc2NpaShOZXR3b3JrU3RyZWFtIHMsIHN0cmluZyB0ZXh0KQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGIgPSBFbmNvZGluZy5BU0NJSS5HZXRCeXRlcyh0ZXh0KTsKICAgICAgICAgICAgYXdhaXQgcy5Xcml0ZUFzeW5jKGIsIDAsIGIuTGVuZ3RoKTsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgYXN5bmMgVGFzayBSZWxheShUY3BDbGllbnQgY2xpLCBUY3BDbGllbnQgdXAsIE5ldHdvcmtTdHJlYW0gY3MpCiAgICAgICAgewogICAgICAgICAgICB2YXIgdXMgPSB1cC5HZXRTdHJlYW0oKTsKICAgICAgICAgICAgdmFyIHQxID0gUHVtcChjcywgdXMpOwogICAgICAgICAgICB2YXIgdDIgPSBQdW1wKHVzLCBjcyk7CiAgICAgICAgICAgIGF3YWl0IFRhc2suV2hlbkFueSh0MSwgdDIpOwogICAgICAgICAgICB0cnkgeyBjbGkuQ2xvc2UoKTsgfSBjYXRjaCB7IH0KICAgICAgICAgICAgdHJ5IHsgdXAuQ2xvc2UoKTsgfSBjYXRjaCB7IH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGFzeW5jIFRhc2sgUHVtcChOZXR3b3JrU3RyZWFtIGEsIE5ldHdvcmtTdHJlYW0gYikKICAgICAgICB7CiAgICAgICAgICAgIHZhciBidWYgPSBuZXcgYnl0ZVsxNjM4NF07CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpbnQgbiA9IGF3YWl0IGEuUmVhZEFzeW5jKGJ1ZiwgMCwgYnVmLkxlbmd0aCk7CiAgICAgICAgICAgICAgICAgICAgaWYgKG4gPD0gMCkgYnJlYWs7CiAgICAgICAgICAgICAgICAgICAgYXdhaXQgYi5Xcml0ZUFzeW5jKGJ1ZiwgMCwgbik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2F0Y2ggeyB9CiAgICAgICAgfQoKICAgICAgICAvLyAtLS0tLS0tLS0tLS0tLS0tIFNPQ0tTNSBzZXJ2ZXIgLS0tLS0tLS0tLS0tLS0tLQoKICAgICAgICBwcml2YXRlIGFzeW5jIFRhc2sgSGFuZGxlU29ja3MoVGNwQ2xpZW50IGNsaSkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBzID0gY2xpLkdldFN0cmVhbSgpOwogICAgICAgICAgICB2YXIgaGRyID0gbmV3IGJ5dGVbMl07CiAgICAgICAgICAgIGlmICghYXdhaXQgUmVhZEV4YWN0KHMsIGhkciwgMikpIHJldHVybjsKICAgICAgICAgICAgaWYgKGhkclswXSAhPSA1KSByZXR1cm47CiAgICAgICAgICAgIGludCBubSA9IGhkclsxXTsKICAgICAgICAgICAgdmFyIG1ldGhvZHMgPSBuZXcgYnl0ZVtubV07CiAgICAgICAgICAgIGlmICghYXdhaXQgUmVhZEV4YWN0KHMsIG1ldGhvZHMsIG5tKSkgcmV0dXJuOwogICAgICAgICAgICBib29sIGhhc1VzZXJQYXNzID0gZmFsc2U7CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBtIGluIG1ldGhvZHMpIGlmIChtID09IDIpIGhhc1VzZXJQYXNzID0gdHJ1ZTsKICAgICAgICAgICAgaWYgKCFoYXNVc2VyUGFzcykgeyBhd2FpdCBzLldyaXRlQXN5bmMobmV3IGJ5dGVbXSB7IDUsIDB4ZmYgfSwgMCwgMik7IHJldHVybjsgfQogICAgICAgICAgICBhd2FpdCBzLldyaXRlQXN5bmMobmV3IGJ5dGVbXSB7IDUsIDIgfSwgMCwgMik7CiAgICAgICAgICAgIC8vIFJGQzE5MjkKICAgICAgICAgICAgdmFyIHZlciA9IG5ldyBieXRlWzJdOwogICAgICAgICAgICBpZiAoIWF3YWl0IFJlYWRFeGFjdChzLCB2ZXIsIDIpKSByZXR1cm47CiAgICAgICAgICAgIHZhciB1YiA9IG5ldyBieXRlW3ZlclsxXV07IGlmICghYXdhaXQgUmVhZEV4YWN0KHMsIHViLCB1Yi5MZW5ndGgpKSByZXR1cm47CiAgICAgICAgICAgIHZhciBwbCA9IG5ldyBieXRlWzFdOyBpZiAoIWF3YWl0IFJlYWRFeGFjdChzLCBwbCwgMSkpIHJldHVybjsKICAgICAgICAgICAgdmFyIHBiID0gbmV3IGJ5dGVbcGxbMF1dOyBpZiAoIWF3YWl0IFJlYWRFeGFjdChzLCBwYiwgcGIuTGVuZ3RoKSkgcmV0dXJuOwogICAgICAgICAgICBzdHJpbmcgdXNlciA9IEVuY29kaW5nLlVURjguR2V0U3RyaW5nKHViKSwgcGFzcyA9IEVuY29kaW5nLlVURjguR2V0U3RyaW5nKHBiKTsKICAgICAgICAgICAgdmFyIHJ0ID0gVGFza01hbmFnZXIuSW5zdGFuY2UuRmluZEJ5Q3JlZHModXNlciwgcGFzcyk7CiAgICAgICAgICAgIGlmIChydCA9PSBudWxsKSB7IGF3YWl0IHMuV3JpdGVBc3luYyhuZXcgYnl0ZVtdIHsgMSwgMSB9LCAwLCAyKTsgcmV0dXJuOyB9CiAgICAgICAgICAgIGF3YWl0IHMuV3JpdGVBc3luYyhuZXcgYnl0ZVtdIHsgMSwgMCB9LCAwLCAyKTsKCiAgICAgICAgICAgIHZhciByZXEgPSBuZXcgYnl0ZVs0XTsKICAgICAgICAgICAgaWYgKCFhd2FpdCBSZWFkRXhhY3QocywgcmVxLCA0KSkgcmV0dXJuOwogICAgICAgICAgICBpZiAocmVxWzBdICE9IDUgfHwgcmVxWzFdICE9IDEpIHsgYXdhaXQgcy5Xcml0ZUFzeW5jKG5ldyBieXRlW10geyA1LCA3LCAwLCAxLCAwLCAwLCAwLCAwLCAwLCAwIH0sIDAsIDEwKTsgcmV0dXJuOyB9CiAgICAgICAgICAgIHN0cmluZyBob3N0ID0gIiI7CiAgICAgICAgICAgIGlmIChyZXFbM10gPT0gMSkgeyB2YXIgYSA9IG5ldyBieXRlWzRdOyBpZiAoIWF3YWl0IFJlYWRFeGFjdChzLCBhLCA0KSkgcmV0dXJuOyBob3N0ID0gbmV3IElQQWRkcmVzcyhhKS5Ub1N0cmluZygpOyB9CiAgICAgICAgICAgIGVsc2UgaWYgKHJlcVszXSA9PSAzKSB7IHZhciBsID0gbmV3IGJ5dGVbMV07IGlmICghYXdhaXQgUmVhZEV4YWN0KHMsIGwsIDEpKSByZXR1cm47IHZhciBoID0gbmV3IGJ5dGVbbFswXV07IGlmICghYXdhaXQgUmVhZEV4YWN0KHMsIGgsIGguTGVuZ3RoKSkgcmV0dXJuOyBob3N0ID0gRW5jb2RpbmcuQVNDSUkuR2V0U3RyaW5nKGgpOyB9CiAgICAgICAgICAgIGVsc2UgaWYgKHJlcVszXSA9PSA0KSB7IHZhciBhID0gbmV3IGJ5dGVbMTZdOyBpZiAoIWF3YWl0IFJlYWRFeGFjdChzLCBhLCAxNikpIHJldHVybjsgaG9zdCA9IG5ldyBJUEFkZHJlc3MoYSkuVG9TdHJpbmcoKTsgfQogICAgICAgICAgICBlbHNlIHJldHVybjsKICAgICAgICAgICAgdmFyIHAgPSBuZXcgYnl0ZVsyXTsgaWYgKCFhd2FpdCBSZWFkRXhhY3QocywgcCwgMikpIHJldHVybjsKICAgICAgICAgICAgaW50IHBvcnQgPSAocFswXSA8PCA4KSB8IHBbMV07CgogICAgICAgICAgICBpZiAoU2FmZU1vZGUuSXNCbG9ja2VkKHJ0LlJlY29yZC5JZCwgcnQuUmVjb3JkLk5vZGVJZCkgfHwgU2FmZU1vZGUuSXNCbG9ja2VkKG51bGwsIHJ0LlRhcmdldC5LaW5kID09ICJub2RlIiA/IHJ0LlRhcmdldC5Ob2RlSWQgOiBudWxsKSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgYXdhaXQgcy5Xcml0ZUFzeW5jKG5ldyBieXRlW10geyA1LCAyLCAwLCAxLCAwLCAwLCAwLCAwLCAwLCAwIH0sIDAsIDEwKTsgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFRjcENsaWVudCB1cDsKICAgICAgICAgICAgdHJ5IHsgdXAgPSBhd2FpdCBVcHN0cmVhbS5Db25uZWN0QXN5bmMoaG9zdCwgcG9ydCwgcnQuVGFyZ2V0KTsgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBUYXNrTWFuYWdlci5JbnN0YW5jZS5PblVwc3RyZWFtRmFpbHVyZShydCwgZXguTWVzc2FnZSk7CiAgICAgICAgICAgICAgICBhd2FpdCBzLldyaXRlQXN5bmMobmV3IGJ5dGVbXSB7IDUsIDEsIDAsIDEsIDAsIDAsIDAsIDAsIDAsIDAgfSwgMCwgMTApOyByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXdhaXQgcy5Xcml0ZUFzeW5jKG5ldyBieXRlW10geyA1LCAwLCAwLCAxLCAwLCAwLCAwLCAwLCAwLCAwIH0sIDAsIDEwKTsKICAgICAgICAgICAgYXdhaXQgUmVsYXkoY2xpLCB1cCwgcyk7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBhc3luYyBUYXNrPGJvb2w+IFJlYWRFeGFjdChOZXR3b3JrU3RyZWFtIHMsIGJ5dGVbXSBidWYsIGludCBsZW4pCiAgICAgICAgewogICAgICAgICAgICBpbnQgb2ZmID0gMDsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHdoaWxlIChvZmYgPCBsZW4pCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaW50IG4gPSBhd2FpdCBzLlJlYWRBc3luYyhidWYsIG9mZiwgbGVuIC0gb2ZmKTsKICAgICAgICAgICAgICAgICAgICBpZiAobiA8PSAwKSByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgICAgICAgICAgb2ZmICs9IG47CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IHJldHVybiBmYWxzZTsgfQogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Net;
+using System.Net.Sockets;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace AILink
+{
+    /// <summary>Local loopback gateway: HTTP proxy + SOCKS5, per-task credentials, strict no-fallback routing.</summary>
+    public class LocalGateway
+    {
+        public static LocalGateway Instance { get; } = new LocalGateway();
+        private TcpListener _http, _socks;
+        private readonly Dictionary<int, string> _ephemeral = new Dictionary<int, string>();
+        private readonly Dictionary<int, TcpListener> _ephemeralListeners = new Dictionary<int, TcpListener>();
+        private readonly object _gate = new object();
+        public int HttpPort { get; private set; }
+        public int SocksPort { get; private set; }
+        public bool Running { get; private set; }
+
+        public void Start()
+        {
+            Stop();
+            var cfg = ConfigStore.Config.Settings;
+            HttpPort = cfg.HttpPort; SocksPort = cfg.SocksPort;
+            try
+            {
+                _http = new TcpListener(IPAddress.Loopback, HttpPort);
+                _http.Start();
+                Task.Run(() => AcceptLoop(_http, true, null));
+            }
+            catch (Exception ex) { ConfigStore.Log("gateway", "HTTP 代理端口 " + HttpPort + " 启动失败: " + ex.Message, "error"); }
+            try
+            {
+                _socks = new TcpListener(IPAddress.Loopback, SocksPort);
+                _socks.Start();
+                Task.Run(() => AcceptLoop(_socks, false, null));
+            }
+            catch (Exception ex) { ConfigStore.Log("gateway", "SOCKS5 端口 " + SocksPort + " 启动失败: " + ex.Message, "error"); }
+            Running = true;
+        }
+
+        public void Stop()
+        {
+            try { if (_http != null) _http.Stop(); } catch { }
+            try { if (_socks != null) _socks.Stop(); } catch { }
+            _http = null; _socks = null; Running = false;
+        }
+
+        public int OpenEphemeral(string taskId)
+        {
+            var l = new TcpListener(IPAddress.Loopback, 0);
+            l.Start();
+            int port = ((IPEndPoint)l.LocalEndpoint).Port;
+            lock (_gate) { _ephemeral[port] = taskId; _ephemeralListeners[port] = l; }
+            Task.Run(() => AcceptLoop(l, true, taskId));
+            return port;
+        }
+
+        public void CloseEphemeral(int port)
+        {
+            lock (_gate)
+            {
+                TcpListener l;
+                if (_ephemeralListeners.TryGetValue(port, out l)) { try { l.Stop(); } catch { } _ephemeralListeners.Remove(port); }
+                _ephemeral.Remove(port);
+            }
+        }
+
+        private async Task AcceptLoop(TcpListener listener, bool isHttp, string fixedTaskId)
+        {
+            while (true)
+            {
+                TcpClient cli;
+                try { cli = await listener.AcceptTcpClientAsync(); }
+                catch { break; }
+                var t = Task.Run(() => HandleClient(cli, isHttp, fixedTaskId));
+            }
+        }
+
+        private async Task HandleClient(TcpClient cli, bool isHttp, string fixedTaskId)
+        {
+            try
+            {
+                cli.NoDelay = true;
+                if (isHttp) await HandleHttp(cli, fixedTaskId);
+                else await HandleSocks(cli);
+            }
+            catch { }
+            finally { try { cli.Close(); } catch { } }
+        }
+
+        // ---------------- HTTP proxy ----------------
+
+        private async Task HandleHttp(TcpClient cli, string fixedTaskId)
+        {
+            var cs = cli.GetStream();
+            var head = await ReadHttpHead(cs, 20000);
+            if (head == null) return;
+            var lines = head.Split(new[] { "\r\n" }, StringSplitOptions.None);
+            if (lines.Length == 0) return;
+            var first = lines[0].Split(' ');
+            if (first.Length < 3) return;
+            string method = first[0], target = first[1];
+
+            string user = null, pass = null;
+            for (int i = 1; i < lines.Length; i++)
+            {
+                var ln = lines[i];
+                int c = ln.IndexOf(':');
+                if (c < 0) continue;
+                var k = ln.Substring(0, c).Trim().ToLowerInvariant();
+                var v = ln.Substring(c + 1).Trim();
+                if (k == "proxy-authorization" && v.StartsWith("Basic ", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        var raw = Encoding.UTF8.GetString(Convert.FromBase64String(v.Substring(6).Trim()));
+                        int cc = raw.IndexOf(':');
+                        if (cc > 0) { user = raw.Substring(0, cc); pass = raw.Substring(cc + 1); }
+                    }
+                    catch { }
+                }
+            }
+
+            TaskRuntime rt = null;
+            if (!string.IsNullOrEmpty(fixedTaskId)) rt = TaskManager.Instance.Find(fixedTaskId);
+            else if (user != null) rt = TaskManager.Instance.FindByCreds(user, pass);
+
+            if (rt == null)
+            {
+                await WriteAscii(cs, "HTTP/1.1 407 Proxy Authentication Required\r\nProxy-Authenticate: Basic realm=\"AILink\"\r\nContent-Length: 0\r\nConnection: close\r\n\r\n");
+                return;
+            }
+            if (SafeMode.IsBlocked(rt.Record.Id, rt.Record.NodeId) || SafeMode.IsBlocked(null, rt.Target.Kind == "node" ? rt.Target.NodeId : null))
+            {
+                await WriteAscii(cs, "HTTP/1.1 403 Forbidden\r\nContent-Length: 0\r\nConnection: close\r\n\r\n");
+                return;
+            }
+
+            string host; int port;
+            if (method == "CONNECT")
+            {
+                if (!SplitHostPort(target, out host, out port)) { await WriteAscii(cs, "HTTP/1.1 400 Bad Request\r\nContent-Length: 0\r\n\r\n"); return; }
+                TcpClient up = null;
+                try { up = await Upstream.ConnectAsync(host, port, rt.Target); }
+                catch (Exception ex)
+                {
+                    TaskManager.Instance.OnUpstreamFailure(rt, ex.Message);
+                    await WriteAscii(cs, "HTTP/1.1 502 Bad Gateway\r\nContent-Length: 0\r\nConnection: close\r\n\r\n");
+                    return;
+                }
+                await WriteAscii(cs, "HTTP/1.1 200 Connection Established\r\n\r\n");
+                await Relay(cli, up, cs);
+            }
+            else
+            {
+                // absolute URI form: GET http://host/path HTTP/1.1
+                Uri u;
+                if (!Uri.TryCreate(target, UriKind.Absolute, out u)) { await WriteAscii(cs, "HTTP/1.1 400 Bad Request\r\nContent-Length: 0\r\n\r\n"); return; }
+                host = u.Host; port = u.Port;
+                var sb = new StringBuilder();
+                sb.Append(method).Append(' ').Append(u.PathAndQuery).Append(" HTTP/1.1\r\n");
+                for (int i = 1; i < lines.Length; i++)
+                {
+                    var ln = lines[i];
+                    if (ln.Length == 0) continue;
+                    var low = ln.ToLowerInvariant();
+                    if (low.StartsWith("proxy-authorization:") || low.StartsWith("proxy-connection:")) continue;
+                    sb.Append(ln).Append("\r\n");
+                }
+                sb.Append("Connection: close\r\n\r\n");
+                TcpClient up = null;
+                try { up = await Upstream.ConnectAsync(host, port, rt.Target); }
+                catch (Exception ex)
+                {
+                    TaskManager.Instance.OnUpstreamFailure(rt, ex.Message);
+                    await WriteAscii(cs, "HTTP/1.1 502 Bad Gateway\r\nContent-Length: 0\r\nConnection: close\r\n\r\n");
+                    return;
+                }
+                var us = up.GetStream();
+                var b = Encoding.UTF8.GetBytes(sb.ToString());
+                await us.WriteAsync(b, 0, b.Length);
+                await Relay(cli, up, cs);
+            }
+        }
+
+        private static bool SplitHostPort(string s, out string host, out int port)
+        {
+            host = ""; port = 0;
+            if (string.IsNullOrEmpty(s)) return false;
+            if (s.StartsWith("["))
+            {
+                int e = s.IndexOf(']'); if (e < 0) return false;
+                host = s.Substring(1, e - 1);
+                return int.TryParse(s.Substring(e + 1).TrimStart(':'), out port) && port > 0;
+            }
+            int c = s.LastIndexOf(':');
+            if (c <= 0) return false;
+            host = s.Substring(0, c);
+            return int.TryParse(s.Substring(c + 1), out port) && port > 0;
+        }
+
+        private static async Task<string> ReadHttpHead(NetworkStream s, int max)
+        {
+            var sb = new StringBuilder();
+            var b = new byte[1];
+            while (sb.Length < max)
+            {
+                int n;
+                try { n = await s.ReadAsync(b, 0, 1); } catch { return null; }
+                if (n <= 0) return sb.Length > 0 ? sb.ToString() : null;
+                sb.Append((char)b[0]);
+                if (sb.Length >= 4 && sb[sb.Length - 4] == '\r' && sb[sb.Length - 3] == '\n' && sb[sb.Length - 2] == '\r' && sb[sb.Length - 1] == '\n') break;
+            }
+            return sb.ToString();
+        }
+
+        private static async Task WriteAscii(NetworkStream s, string text)
+        {
+            var b = Encoding.ASCII.GetBytes(text);
+            await s.WriteAsync(b, 0, b.Length);
+        }
+
+        private async Task Relay(TcpClient cli, TcpClient up, NetworkStream cs)
+        {
+            var us = up.GetStream();
+            var t1 = Pump(cs, us);
+            var t2 = Pump(us, cs);
+            await Task.WhenAny(t1, t2);
+            try { cli.Close(); } catch { }
+            try { up.Close(); } catch { }
+        }
+
+        private static async Task Pump(NetworkStream a, NetworkStream b)
+        {
+            var buf = new byte[16384];
+            try
+            {
+                while (true)
+                {
+                    int n = await a.ReadAsync(buf, 0, buf.Length);
+                    if (n <= 0) break;
+                    await b.WriteAsync(buf, 0, n);
+                }
+            }
+            catch { }
+        }
+
+        // ---------------- SOCKS5 server ----------------
+
+        private async Task HandleSocks(TcpClient cli)
+        {
+            var s = cli.GetStream();
+            var hdr = new byte[2];
+            if (!await ReadExact(s, hdr, 2)) return;
+            if (hdr[0] != 5) return;
+            int nm = hdr[1];
+            var methods = new byte[nm];
+            if (!await ReadExact(s, methods, nm)) return;
+            bool hasUserPass = false;
+            foreach (var m in methods) if (m == 2) hasUserPass = true;
+            if (!hasUserPass) { await s.WriteAsync(new byte[] { 5, 0xff }, 0, 2); return; }
+            await s.WriteAsync(new byte[] { 5, 2 }, 0, 2);
+            // RFC1929
+            var ver = new byte[2];
+            if (!await ReadExact(s, ver, 2)) return;
+            var ub = new byte[ver[1]]; if (!await ReadExact(s, ub, ub.Length)) return;
+            var pl = new byte[1]; if (!await ReadExact(s, pl, 1)) return;
+            var pb = new byte[pl[0]]; if (!await ReadExact(s, pb, pb.Length)) return;
+            string user = Encoding.UTF8.GetString(ub), pass = Encoding.UTF8.GetString(pb);
+            var rt = TaskManager.Instance.FindByCreds(user, pass);
+            if (rt == null) { await s.WriteAsync(new byte[] { 1, 1 }, 0, 2); return; }
+            await s.WriteAsync(new byte[] { 1, 0 }, 0, 2);
+
+            var req = new byte[4];
+            if (!await ReadExact(s, req, 4)) return;
+            if (req[0] != 5 || req[1] != 1) { await s.WriteAsync(new byte[] { 5, 7, 0, 1, 0, 0, 0, 0, 0, 0 }, 0, 10); return; }
+            string host = "";
+            if (req[3] == 1) { var a = new byte[4]; if (!await ReadExact(s, a, 4)) return; host = new IPAddress(a).ToString(); }
+            else if (req[3] == 3) { var l = new byte[1]; if (!await ReadExact(s, l, 1)) return; var h = new byte[l[0]]; if (!await ReadExact(s, h, h.Length)) return; host = Encoding.ASCII.GetString(h); }
+            else if (req[3] == 4) { var a = new byte[16]; if (!await ReadExact(s, a, 16)) return; host = new IPAddress(a).ToString(); }
+            else return;
+            var p = new byte[2]; if (!await ReadExact(s, p, 2)) return;
+            int port = (p[0] << 8) | p[1];
+
+            if (SafeMode.IsBlocked(rt.Record.Id, rt.Record.NodeId) || SafeMode.IsBlocked(null, rt.Target.Kind == "node" ? rt.Target.NodeId : null))
+            {
+                await s.WriteAsync(new byte[] { 5, 2, 0, 1, 0, 0, 0, 0, 0, 0 }, 0, 10); return;
+            }
+            TcpClient up;
+            try { up = await Upstream.ConnectAsync(host, port, rt.Target); }
+            catch (Exception ex)
+            {
+                TaskManager.Instance.OnUpstreamFailure(rt, ex.Message);
+                await s.WriteAsync(new byte[] { 5, 1, 0, 1, 0, 0, 0, 0, 0, 0 }, 0, 10); return;
+            }
+            await s.WriteAsync(new byte[] { 5, 0, 0, 1, 0, 0, 0, 0, 0, 0 }, 0, 10);
+            await Relay(cli, up, s);
+        }
+
+        private static async Task<bool> ReadExact(NetworkStream s, byte[] buf, int len)
+        {
+            int off = 0;
+            try
+            {
+                while (off < len)
+                {
+                    int n = await s.ReadAsync(buf, off, len - off);
+                    if (n <= 0) return false;
+                    off += n;
+                }
+                return true;
+            }
+            catch { return false; }
+        }
+    }
+}

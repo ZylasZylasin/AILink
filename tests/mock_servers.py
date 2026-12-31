@@ -1,1 +1,238 @@
-IiIiTG9jYWwgbW9jayBzZXJ2ZXJzIGZvciBBSUxpbmsgdGVzdHM6IHRhcmdldCBIVFRQIHNlcnZlciwgSFRUUCBwcm94eSwgU09DS1M1IHByb3h5LCBkZWFkIGVuZHBvaW50LiIiIgppbXBvcnQgc29ja2V0CmltcG9ydCBzeXMKaW1wb3J0IHRocmVhZGluZwppbXBvcnQgdGltZQpmcm9tIHVybGxpYi5wYXJzZSBpbXBvcnQgdXJscGFyc2UKClRBUkdFVF9QT1JUID0gaW50KHN5cy5hcmd2WzFdKSBpZiBsZW4oc3lzLmFyZ3YpID4gMSBlbHNlIDE4MjAwClBST1hZX1BPUlQgPSBpbnQoc3lzLmFyZ3ZbMl0pIGlmIGxlbihzeXMuYXJndikgPiAyIGVsc2UgMTgyMDEKU09DS1NfUE9SVCA9IGludChzeXMuYXJndlszXSkgaWYgbGVuKHN5cy5hcmd2KSA+IDMgZWxzZSAxODIwMgpERUFEX1BPUlQgPSBpbnQoc3lzLmFyZ3ZbNF0pIGlmIGxlbihzeXMuYXJndikgPiA0IGVsc2UgMTgyMDMKCgpkZWYgcGlwZShhLCBiKToKICAgIHRyeToKICAgICAgICB3aGlsZSBUcnVlOgogICAgICAgICAgICBkID0gYS5yZWN2KDY1NTM2KQogICAgICAgICAgICBpZiBub3QgZDoKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGIuc2VuZGFsbChkKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCiAgICBmaW5hbGx5OgogICAgICAgIHRyeToKICAgICAgICAgICAgYi5zaHV0ZG93bihzb2NrZXQuU0hVVF9XUikKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCiAgICAgICAgdHJ5OgogICAgICAgICAgICBhLmNsb3NlKCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgoKZGVmIGhhbmRsZV90YXJnZXQoY29ubik6CiAgICB0cnk6CiAgICAgICAgY29ubi5zZXR0aW1lb3V0KDEwKQogICAgICAgIGRhdGEgPSBiJycKICAgICAgICB3aGlsZSBiJ1xyXG5cclxuJyBub3QgaW4gZGF0YToKICAgICAgICAgICAgYyA9IGNvbm4ucmVjdig0MDk2KQogICAgICAgICAgICBpZiBub3QgYzoKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICBkYXRhICs9IGMKICAgICAgICBoZWFkLCByZXN0ID0gZGF0YS5zcGxpdChiJ1xyXG5cclxuJywgMSkKICAgICAgICBsaW5lcyA9IGhlYWQuZGVjb2RlKCd1dGYtOCcsICdpZ25vcmUnKS5zcGxpdCgnXHJcbicpCiAgICAgICAgZmlyc3QgPSBsaW5lc1swXQogICAgICAgIHBhcnRzID0gZmlyc3Quc3BsaXQoJyAnKQogICAgICAgIG1ldGhvZCA9IHBhcnRzWzBdIGlmIHBhcnRzIGVsc2UgJ0dFVCcKICAgICAgICBwYXRoID0gcGFydHNbMV0gaWYgbGVuKHBhcnRzKSA+IDEgZWxzZSAnLycKICAgICAgICBoZWFkZXJzID0ge30KICAgICAgICBmb3IgbG4gaW4gbGluZXNbMTpdOgogICAgICAgICAgICBpZiAnOicgaW4gbG46CiAgICAgICAgICAgICAgICBrLCB2ID0gbG4uc3BsaXQoJzonLCAxKQogICAgICAgICAgICAgICAgaGVhZGVyc1trLnN0cmlwKCkubG93ZXIoKV0gPSB2LnN0cmlwKCkKICAgICAgICBjbGVuID0gaW50KGhlYWRlcnMuZ2V0KCdjb250ZW50LWxlbmd0aCcsICcwJykgb3IgJzAnKQogICAgICAgIGJvZHlfaW4gPSByZXN0CiAgICAgICAgd2hpbGUgbGVuKGJvZHlfaW4pIDwgY2xlbjoKICAgICAgICAgICAgYyA9IGNvbm4ucmVjdig0MDk2KQogICAgICAgICAgICBpZiBub3QgYzoKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGJvZHlfaW4gKz0gYwogICAgICAgIGlmIG1ldGhvZCA9PSAnUE9TVCcgYW5kIHBhdGguc3RhcnRzd2l0aCgnL2VjaG8nKToKICAgICAgICAgICAgcGF5bG9hZCA9IHsnbWV0aG9kJzogbWV0aG9kLCAnYm9keSc6IGJvZHlfaW5bOmNsZW5dLmRlY29kZSgndXRmLTgnLCAnaWdub3JlJyksCiAgICAgICAgICAgICAgICAgICAgICAgJ3gtdGVzdCc6IGhlYWRlcnMuZ2V0KCd4LXRlc3QnLCAnJyksICdjb29raWUnOiBoZWFkZXJzLmdldCgnY29va2llJywgJycpLAogICAgICAgICAgICAgICAgICAgICAgICdjb250ZW50LXR5cGUnOiBoZWFkZXJzLmdldCgnY29udGVudC10eXBlJywgJycpfQogICAgICAgICAgICBpbXBvcnQganNvbgogICAgICAgICAgICBib2R5ID0ganNvbi5kdW1wcyhwYXlsb2FkKS5lbmNvZGUoJ3V0Zi04JykKICAgICAgICAgICAgY3R5cGUgPSAnYXBwbGljYXRpb24vanNvbicKICAgICAgICAgICAgZXh0cmEgPSAnJwogICAgICAgIGVsaWYgbWV0aG9kIGluICgnUFVUJywgJ1BPU1QnKSBhbmQgcGF0aC5zdGFydHN3aXRoKCcvdXBsb2FkJyk6CiAgICAgICAgICAgIGJvZHkgPSAoJ3sib2siOnRydWUsImxlbiI6JWR9JyAlIGNsZW4pLmVuY29kZSgndXRmLTgnKQogICAgICAgICAgICBjdHlwZSA9ICdhcHBsaWNhdGlvbi9qc29uJwogICAgICAgICAgICBleHRyYSA9ICcnCiAgICAgICAgZWxpZiBwYXRoLnN0YXJ0c3dpdGgoJy9zZXRjb29raWUnKToKICAgICAgICAgICAgYm9keSA9IGIneyJjb29raWUiOiJzZXQifScKICAgICAgICAgICAgY3R5cGUgPSAnYXBwbGljYXRpb24vanNvbicKICAgICAgICAgICAgZXh0cmEgPSAnU2V0LUNvb2tpZTogc2lkPWFiYzEyMzsgUGF0aD0vOyBIdHRwT25seVxyXG5TZXQtQ29va2llOiB0aGVtZT1kYXJrOyBQYXRoPS9cclxuJwogICAgICAgIGVsaWYgcGF0aC5zdGFydHN3aXRoKCcvY29va2llJyk6CiAgICAgICAgICAgIGltcG9ydCBqc29uCiAgICAgICAgICAgIGJvZHkgPSBqc29uLmR1bXBzKHsnY29va2llJzogaGVhZGVycy5nZXQoJ2Nvb2tpZScsICcnKX0pLmVuY29kZSgndXRmLTgnKQogICAgICAgICAgICBjdHlwZSA9ICdhcHBsaWNhdGlvbi9qc29uJwogICAgICAgICAgICBleHRyYSA9ICcnCiAgICAgICAgZWxpZiBwYXRoLnN0YXJ0c3dpdGgoJy9pcCcpOgogICAgICAgICAgICBib2R5ID0gYid7ImlwIjoiMjAzLjAuMTEzLjEwIn0nCiAgICAgICAgICAgIGN0eXBlID0gJ2FwcGxpY2F0aW9uL2pzb24nCiAgICAgICAgICAgIGV4dHJhID0gJycKICAgICAgICBlbGlmIHBhdGguc3RhcnRzd2l0aCgnL2JpZycpOgogICAgICAgICAgICBib2R5ID0gYidBJyAqICgxMDI0ICogMTAyNCkKICAgICAgICAgICAgY3R5cGUgPSAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJwogICAgICAgICAgICBleHRyYSA9ICdBY2NlcHQtUmFuZ2VzOiBieXRlc1xyXG4nCiAgICAgICAgZWxzZToKICAgICAgICAgICAgYm9keSA9IGIneyJtc2ciOiJoZWxsbyBmcm9tIG1vY2sgdGFyZ2V0In0nCiAgICAgICAgICAgIGN0eXBlID0gJ2FwcGxpY2F0aW9uL2pzb24nCiAgICAgICAgICAgIGV4dHJhID0gJycKICAgICAgICBzdGF0dXMgPSBiJzIwMCBPSycKICAgICAgICBpZiBwYXRoLnN0YXJ0c3dpdGgoJy9iaWcnKSBhbmQgJ3JhbmdlJyBpbiBoZWFkZXJzOgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICByciA9IGhlYWRlcnNbJ3JhbmdlJ10ucmVwbGFjZSgnYnl0ZXM9JywgJycpLnNwbGl0KCctJykKICAgICAgICAgICAgICAgIHN0YXJ0ID0gaW50KHJyWzBdIG9yICcwJykKICAgICAgICAgICAgICAgIGVuZCA9IGludChyclsxXSkgaWYgbGVuKHJyKSA+IDEgYW5kIHJyWzFdIGVsc2UgbGVuKGJvZHkpIC0gMQogICAgICAgICAgICAgICAgZW5kID0gbWluKGVuZCwgbGVuKGJvZHkpIC0gMSkKICAgICAgICAgICAgICAgIHNlZyA9IGJvZHlbc3RhcnQ6ZW5kICsgMV0KICAgICAgICAgICAgICAgIHN0YXR1cyA9IGInMjA2IFBhcnRpYWwgQ29udGVudCcKICAgICAgICAgICAgICAgIGV4dHJhID0gKCdBY2NlcHQtUmFuZ2VzOiBieXRlc1xyXG5Db250ZW50LVJhbmdlOiBieXRlcyAlZC0lZC8lZFxyXG4nICUgKHN0YXJ0LCBlbmQsIGxlbihib2R5KSkpCiAgICAgICAgICAgICAgICBib2R5ID0gc2VnCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgaGRyID0gKGInSFRUUC8xLjEgJyArIHN0YXR1cyArIGInXHJcbkNvbnRlbnQtVHlwZTogJyArIGN0eXBlLmVuY29kZSgpCiAgICAgICAgICAgICAgICsgYidcclxuQ29udGVudC1MZW5ndGg6ICcgKyBzdHIobGVuKGJvZHkpKS5lbmNvZGUoKSArIGInXHJcbicKICAgICAgICAgICAgICAgKyBleHRyYS5lbmNvZGUoKSArIGInQ29ubmVjdGlvbjogY2xvc2VcclxuXHJcbicpCiAgICAgICAgaWYgbWV0aG9kID09ICdIRUFEJzoKICAgICAgICAgICAgY29ubi5zZW5kYWxsKGhkcikKICAgICAgICBlbHNlOgogICAgICAgICAgICBjb25uLnNlbmRhbGwoaGRyICsgYm9keSkKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgcGFzcwogICAgZmluYWxseToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGNvbm4uY2xvc2UoKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKCgpkZWYgaGFuZGxlX3Byb3h5KGNvbm4pOgogICAgdHJ5OgogICAgICAgIGNvbm4uc2V0dGltZW91dCgxNSkKICAgICAgICBkYXRhID0gYicnCiAgICAgICAgd2hpbGUgYidcclxuXHJcbicgbm90IGluIGRhdGE6CiAgICAgICAgICAgIGMgPSBjb25uLnJlY3YoNDA5NikKICAgICAgICAgICAgaWYgbm90IGM6CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgZGF0YSArPSBjCiAgICAgICAgaGVhZCA9IGRhdGEuc3BsaXQoYidcclxuXHJcbicpWzBdLmRlY29kZSgndXRmLTgnLCAnaWdub3JlJykKICAgICAgICBsaW5lcyA9IGhlYWQuc3BsaXQoJ1xyXG4nKQogICAgICAgIHBhcnRzID0gbGluZXNbMF0uc3BsaXQoJyAnKQogICAgICAgIGlmIHBhcnRzWzBdID09ICdDT05ORUNUJzoKICAgICAgICAgICAgaG9zdCwgcG9ydCA9IHBhcnRzWzFdLnJzcGxpdCgnOicsIDEpCiAgICAgICAgICAgIHVwID0gc29ja2V0LmNyZWF0ZV9jb25uZWN0aW9uKChob3N0LCBpbnQocG9ydCkpLCB0aW1lb3V0PTUpCiAgICAgICAgICAgIGNvbm4uc2VuZGFsbChiJ0hUVFAvMS4xIDIwMCBDb25uZWN0aW9uIEVzdGFibGlzaGVkXHJcblxyXG4nKQogICAgICAgICAgICB0aHJlYWRpbmcuVGhyZWFkKHRhcmdldD1waXBlLCBhcmdzPShjb25uLCB1cCksIGRhZW1vbj1UcnVlKS5zdGFydCgpCiAgICAgICAgICAgIHBpcGUodXAsIGNvbm4pCiAgICAgICAgZWxzZToKICAgICAgICAgICAgdSA9IHVybHBhcnNlKHBhcnRzWzFdKQogICAgICAgICAgICBob3N0ID0gdS5ob3N0bmFtZQogICAgICAgICAgICBwb3J0ID0gdS5wb3J0IG9yIDgwCiAgICAgICAgICAgIHVwID0gc29ja2V0LmNyZWF0ZV9jb25uZWN0aW9uKChob3N0LCBwb3J0KSwgdGltZW91dD01KQogICAgICAgICAgICBwYXRoID0gdS5wYXRoIG9yICcvJwogICAgICAgICAgICBpZiB1LnF1ZXJ5OgogICAgICAgICAgICAgICAgcGF0aCArPSAnPycgKyB1LnF1ZXJ5CiAgICAgICAgICAgIHJlcSA9IHBhcnRzWzBdICsgJyAnICsgcGF0aCArICcgJyArIHBhcnRzWzJdICsgJ1xyXG4nCiAgICAgICAgICAgIGZvciBsIGluIGxpbmVzWzE6XToKICAgICAgICAgICAgICAgIGlmIGwubG93ZXIoKS5zdGFydHN3aXRoKCdwcm94eS0nKToKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgcmVxICs9IGwgKyAnXHJcbicKICAgICAgICAgICAgcmVxICs9ICdDb25uZWN0aW9uOiBjbG9zZVxyXG5cclxuJwogICAgICAgICAgICB1cC5zZW5kYWxsKHJlcS5lbmNvZGUoKSkKICAgICAgICAgICAgdGhyZWFkaW5nLlRocmVhZCh0YXJnZXQ9cGlwZSwgYXJncz0oY29ubiwgdXApLCBkYWVtb249VHJ1ZSkuc3RhcnQoKQogICAgICAgICAgICBwaXBlKHVwLCBjb25uKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICB0cnk6CiAgICAgICAgICAgIGNvbm4uY2xvc2UoKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKCgpkZWYgcmVjdl9leGFjdChjb25uLCBuKToKICAgIGJ1ZiA9IGInJwogICAgd2hpbGUgbGVuKGJ1ZikgPCBuOgogICAgICAgIGMgPSBjb25uLnJlY3YobiAtIGxlbihidWYpKQogICAgICAgIGlmIG5vdCBjOgogICAgICAgICAgICByYWlzZSBJT0Vycm9yKCdlb2YnKQogICAgICAgIGJ1ZiArPSBjCiAgICByZXR1cm4gYnVmCgoKZGVmIGhhbmRsZV9zb2Nrcyhjb25uKToKICAgIHRyeToKICAgICAgICBjb25uLnNldHRpbWVvdXQoMTUpCiAgICAgICAgZCA9IHJlY3ZfZXhhY3QoY29ubiwgMikKICAgICAgICBuID0gZFsxXQogICAgICAgIG1ldGhvZHMgPSByZWN2X2V4YWN0KGNvbm4sIG4pCiAgICAgICAgaWYgMiBpbiBtZXRob2RzOgogICAgICAgICAgICBjb25uLnNlbmRhbGwoYidceDA1XHgwMicpCiAgICAgICAgICAgIHYgPSByZWN2X2V4YWN0KGNvbm4sIDIpCiAgICAgICAgICAgIHVsID0gdlsxXQogICAgICAgICAgICByZWN2X2V4YWN0KGNvbm4sIHVsKQogICAgICAgICAgICBwbCA9IHJlY3ZfZXhhY3QoY29ubiwgMSlbMF0KICAgICAgICAgICAgcmVjdl9leGFjdChjb25uLCBwbCkKICAgICAgICAgICAgY29ubi5zZW5kYWxsKGInXHgwMVx4MDAnKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGNvbm4uc2VuZGFsbChiJ1x4MDVceDAwJykKICAgICAgICByZXEgPSByZWN2X2V4YWN0KGNvbm4sIDQpCiAgICAgICAgYXR5cCA9IHJlcVszXQogICAgICAgIGlmIGF0eXAgPT0gMToKICAgICAgICAgICAgaG9zdCA9IHNvY2tldC5pbmV0X250b2EocmVjdl9leGFjdChjb25uLCA0KSkKICAgICAgICBlbGlmIGF0eXAgPT0gMzoKICAgICAgICAgICAgbCA9IHJlY3ZfZXhhY3QoY29ubiwgMSlbMF0KICAgICAgICAgICAgaG9zdCA9IHJlY3ZfZXhhY3QoY29ubiwgbCkuZGVjb2RlKCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBob3N0ID0gc29ja2V0LmluZXRfbnRvcChzb2NrZXQuQUZfSU5FVDYsIHJlY3ZfZXhhY3QoY29ubiwgMTYpKQogICAgICAgIHBvcnQgPSBpbnQuZnJvbV9ieXRlcyhyZWN2X2V4YWN0KGNvbm4sIDIpLCAnYmlnJykKICAgICAgICB1cCA9IHNvY2tldC5jcmVhdGVfY29ubmVjdGlvbigoaG9zdCwgcG9ydCksIHRpbWVvdXQ9NSkKICAgICAgICBjb25uLnNlbmRhbGwoYidceDA1XHgwMFx4MDBceDAxXHgwMFx4MDBceDAwXHgwMFx4MDBceDAwJykKICAgICAgICB0aHJlYWRpbmcuVGhyZWFkKHRhcmdldD1waXBlLCBhcmdzPShjb25uLCB1cCksIGRhZW1vbj1UcnVlKS5zdGFydCgpCiAgICAgICAgcGlwZSh1cCwgY29ubikKICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgdHJ5OgogICAgICAgICAgICBjb25uLmNsb3NlKCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgoKZGVmIGhhbmRsZV9kZWFkKGNvbm4pOgogICAgdHJ5OgogICAgICAgIGNvbm4uY2xvc2UoKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCgoKZGVmIHNlcnZlKHBvcnQsIGhhbmRsZXIpOgogICAgcyA9IHNvY2tldC5zb2NrZXQoc29ja2V0LkFGX0lORVQsIHNvY2tldC5TT0NLX1NUUkVBTSkKICAgIHMuc2V0c29ja29wdChzb2NrZXQuU09MX1NPQ0tFVCwgc29ja2V0LlNPX1JFVVNFQUREUiwgMSkKICAgIHMuYmluZCgoJzEyNy4wLjAuMScsIHBvcnQpKQogICAgcy5saXN0ZW4oNjQpCiAgICB3aGlsZSBUcnVlOgogICAgICAgIGMsIF8gPSBzLmFjY2VwdCgpCiAgICAgICAgdGhyZWFkaW5nLlRocmVhZCh0YXJnZXQ9aGFuZGxlciwgYXJncz0oYywpLCBkYWVtb249VHJ1ZSkuc3RhcnQoKQoKCmRlZiBtYWluKCk6CiAgICBmb3IgcG9ydCwgaCBpbiAoKFRBUkdFVF9QT1JULCBoYW5kbGVfdGFyZ2V0KSwgKFBST1hZX1BPUlQsIGhhbmRsZV9wcm94eSksIChTT0NLU19QT1JULCBoYW5kbGVfc29ja3MpLCAoREVBRF9QT1JULCBoYW5kbGVfZGVhZCkpOgogICAgICAgIHRocmVhZGluZy5UaHJlYWQodGFyZ2V0PXNlcnZlLCBhcmdzPShwb3J0LCBoKSwgZGFlbW9uPVRydWUpLnN0YXJ0KCkKICAgIHByaW50KCdSRUFEWScsIFRBUkdFVF9QT1JULCBQUk9YWV9QT1JULCBTT0NLU19QT1JULCBERUFEX1BPUlQsIGZsdXNoPVRydWUpCiAgICB3aGlsZSBUcnVlOgogICAgICAgIHRpbWUuc2xlZXAoMzYwMCkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+"""Local mock servers for AILink tests: target HTTP server, HTTP proxy, SOCKS5 proxy, dead endpoint."""
+import socket
+import sys
+import threading
+import time
+from urllib.parse import urlparse
+
+TARGET_PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 18200
+PROXY_PORT = int(sys.argv[2]) if len(sys.argv) > 2 else 18201
+SOCKS_PORT = int(sys.argv[3]) if len(sys.argv) > 3 else 18202
+DEAD_PORT = int(sys.argv[4]) if len(sys.argv) > 4 else 18203
+
+
+def pipe(a, b):
+    try:
+        while True:
+            d = a.recv(65536)
+            if not d:
+                break
+            b.sendall(d)
+    except Exception:
+        pass
+    finally:
+        try:
+            b.shutdown(socket.SHUT_WR)
+        except Exception:
+            pass
+        try:
+            a.close()
+        except Exception:
+            pass
+
+
+def handle_target(conn):
+    try:
+        conn.settimeout(10)
+        data = b''
+        while b'\r\n\r\n' not in data:
+            c = conn.recv(4096)
+            if not c:
+                return
+            data += c
+        head, rest = data.split(b'\r\n\r\n', 1)
+        lines = head.decode('utf-8', 'ignore').split('\r\n')
+        first = lines[0]
+        parts = first.split(' ')
+        method = parts[0] if parts else 'GET'
+        path = parts[1] if len(parts) > 1 else '/'
+        headers = {}
+        for ln in lines[1:]:
+            if ':' in ln:
+                k, v = ln.split(':', 1)
+                headers[k.strip().lower()] = v.strip()
+        clen = int(headers.get('content-length', '0') or '0')
+        body_in = rest
+        while len(body_in) < clen:
+            c = conn.recv(4096)
+            if not c:
+                break
+            body_in += c
+        if method == 'POST' and path.startswith('/echo'):
+            payload = {'method': method, 'body': body_in[:clen].decode('utf-8', 'ignore'),
+                       'x-test': headers.get('x-test', ''), 'cookie': headers.get('cookie', ''),
+                       'content-type': headers.get('content-type', '')}
+            import json
+            body = json.dumps(payload).encode('utf-8')
+            ctype = 'application/json'
+            extra = ''
+        elif method in ('PUT', 'POST') and path.startswith('/upload'):
+            body = ('{"ok":true,"len":%d}' % clen).encode('utf-8')
+            ctype = 'application/json'
+            extra = ''
+        elif path.startswith('/setcookie'):
+            body = b'{"cookie":"set"}'
+            ctype = 'application/json'
+            extra = 'Set-Cookie: sid=abc123; Path=/; HttpOnly\r\nSet-Cookie: theme=dark; Path=/\r\n'
+        elif path.startswith('/cookie'):
+            import json
+            body = json.dumps({'cookie': headers.get('cookie', '')}).encode('utf-8')
+            ctype = 'application/json'
+            extra = ''
+        elif path.startswith('/ip'):
+            body = b'{"ip":"203.0.113.10"}'
+            ctype = 'application/json'
+            extra = ''
+        elif path.startswith('/big'):
+            body = b'A' * (1024 * 1024)
+            ctype = 'application/octet-stream'
+            extra = 'Accept-Ranges: bytes\r\n'
+        else:
+            body = b'{"msg":"hello from mock target"}'
+            ctype = 'application/json'
+            extra = ''
+        status = b'200 OK'
+        if path.startswith('/big') and 'range' in headers:
+            try:
+                rr = headers['range'].replace('bytes=', '').split('-')
+                start = int(rr[0] or '0')
+                end = int(rr[1]) if len(rr) > 1 and rr[1] else len(body) - 1
+                end = min(end, len(body) - 1)
+                seg = body[start:end + 1]
+                status = b'206 Partial Content'
+                extra = ('Accept-Ranges: bytes\r\nContent-Range: bytes %d-%d/%d\r\n' % (start, end, len(body)))
+                body = seg
+            except Exception:
+                pass
+        hdr = (b'HTTP/1.1 ' + status + b'\r\nContent-Type: ' + ctype.encode()
+               + b'\r\nContent-Length: ' + str(len(body)).encode() + b'\r\n'
+               + extra.encode() + b'Connection: close\r\n\r\n')
+        if method == 'HEAD':
+            conn.sendall(hdr)
+        else:
+            conn.sendall(hdr + body)
+    except Exception:
+        pass
+    finally:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def handle_proxy(conn):
+    try:
+        conn.settimeout(15)
+        data = b''
+        while b'\r\n\r\n' not in data:
+            c = conn.recv(4096)
+            if not c:
+                return
+            data += c
+        head = data.split(b'\r\n\r\n')[0].decode('utf-8', 'ignore')
+        lines = head.split('\r\n')
+        parts = lines[0].split(' ')
+        if parts[0] == 'CONNECT':
+            host, port = parts[1].rsplit(':', 1)
+            up = socket.create_connection((host, int(port)), timeout=5)
+            conn.sendall(b'HTTP/1.1 200 Connection Established\r\n\r\n')
+            threading.Thread(target=pipe, args=(conn, up), daemon=True).start()
+            pipe(up, conn)
+        else:
+            u = urlparse(parts[1])
+            host = u.hostname
+            port = u.port or 80
+            up = socket.create_connection((host, port), timeout=5)
+            path = u.path or '/'
+            if u.query:
+                path += '?' + u.query
+            req = parts[0] + ' ' + path + ' ' + parts[2] + '\r\n'
+            for l in lines[1:]:
+                if l.lower().startswith('proxy-'):
+                    continue
+                req += l + '\r\n'
+            req += 'Connection: close\r\n\r\n'
+            up.sendall(req.encode())
+            threading.Thread(target=pipe, args=(conn, up), daemon=True).start()
+            pipe(up, conn)
+    except Exception:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def recv_exact(conn, n):
+    buf = b''
+    while len(buf) < n:
+        c = conn.recv(n - len(buf))
+        if not c:
+            raise IOError('eof')
+        buf += c
+    return buf
+
+
+def handle_socks(conn):
+    try:
+        conn.settimeout(15)
+        d = recv_exact(conn, 2)
+        n = d[1]
+        methods = recv_exact(conn, n)
+        if 2 in methods:
+            conn.sendall(b'\x05\x02')
+            v = recv_exact(conn, 2)
+            ul = v[1]
+            recv_exact(conn, ul)
+            pl = recv_exact(conn, 1)[0]
+            recv_exact(conn, pl)
+            conn.sendall(b'\x01\x00')
+        else:
+            conn.sendall(b'\x05\x00')
+        req = recv_exact(conn, 4)
+        atyp = req[3]
+        if atyp == 1:
+            host = socket.inet_ntoa(recv_exact(conn, 4))
+        elif atyp == 3:
+            l = recv_exact(conn, 1)[0]
+            host = recv_exact(conn, l).decode()
+        else:
+            host = socket.inet_ntop(socket.AF_INET6, recv_exact(conn, 16))
+        port = int.from_bytes(recv_exact(conn, 2), 'big')
+        up = socket.create_connection((host, port), timeout=5)
+        conn.sendall(b'\x05\x00\x00\x01\x00\x00\x00\x00\x00\x00')
+        threading.Thread(target=pipe, args=(conn, up), daemon=True).start()
+        pipe(up, conn)
+    except Exception:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def handle_dead(conn):
+    try:
+        conn.close()
+    except Exception:
+        pass
+
+
+def serve(port, handler):
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    s.bind(('127.0.0.1', port))
+    s.listen(64)
+    while True:
+        c, _ = s.accept()
+        threading.Thread(target=handler, args=(c,), daemon=True).start()
+
+
+def main():
+    for port, h in ((TARGET_PORT, handle_target), (PROXY_PORT, handle_proxy), (SOCKS_PORT, handle_socks), (DEAD_PORT, handle_dead)):
+        threading.Thread(target=serve, args=(port, h), daemon=True).start()
+    print('READY', TARGET_PORT, PROXY_PORT, SOCKS_PORT, DEAD_PORT, flush=True)
+    while True:
+        time.sleep(3600)
+
+
+if __name__ == '__main__':
+    main()

@@ -1,1 +1,52 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uSU87CnVzaW5nIFN5c3RlbS5SZWZsZWN0aW9uOwoKbmFtZXNwYWNlIEFJTGluawp7CiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIEFwcFBhdGhzCiAgICB7CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgRXhlRGlyCiAgICAgICAgewogICAgICAgICAgICBnZXQgeyByZXR1cm4gUGF0aC5HZXREaXJlY3RvcnlOYW1lKEFzc2VtYmx5LkdldEV4ZWN1dGluZ0Fzc2VtYmx5KCkuTG9jYXRpb24pOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBEYXRhRGlyCiAgICAgICAgewogICAgICAgICAgICBnZXQKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGVudiA9IEVudmlyb25tZW50LkdldEVudmlyb25tZW50VmFyaWFibGUoIkFJTElOS19EQVRBIik7CiAgICAgICAgICAgICAgICBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KGVudikpIHJldHVybiBlbnY7CiAgICAgICAgICAgICAgICB2YXIgbG9jYWwgPSBFbnZpcm9ubWVudC5HZXRGb2xkZXJQYXRoKEVudmlyb25tZW50LlNwZWNpYWxGb2xkZXIuTG9jYWxBcHBsaWNhdGlvbkRhdGEpOwogICAgICAgICAgICAgICAgcmV0dXJuIFBhdGguQ29tYmluZShsb2NhbCwgIkFJTGluayIpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBDb25maWdGaWxlIHsgZ2V0IHsgcmV0dXJuIFBhdGguQ29tYmluZShEYXRhRGlyLCAiY29uZmlnLmpzb24iKTsgfSB9CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgQ29yZURpciB7IGdldCB7IHJldHVybiBQYXRoLkNvbWJpbmUoRXhlRGlyLCAiY29yZSIpOyB9IH0KICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBNaWhvbW9FeGUgeyBnZXQgeyByZXR1cm4gUGF0aC5Db21iaW5lKENvcmVEaXIsICJtaWhvbW8uZXhlIik7IH0gfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIEd1YXJkRXhlIHsgZ2V0IHsgcmV0dXJuIFBhdGguQ29tYmluZShFeGVEaXIsICJBSUxpbmsuR3VhcmQuZXhlIik7IH0gfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIEdpdERpciB7IGdldCB7IHJldHVybiBQYXRoLkNvbWJpbmUoRXhlRGlyLCAiZ2l0Iik7IH0gfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIEdpdEV4ZSB7IGdldCB7IHJldHVybiBQYXRoLkNvbWJpbmUoR2l0RGlyLCAiY21kIiwgImdpdC5leGUiKTsgfSB9CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgQ29yZUNvbmZpZ0ZpbGUgeyBnZXQgeyByZXR1cm4gUGF0aC5Db21iaW5lKERhdGFEaXIsICJjb3JlIiwgImNvbmZpZy55YW1sIik7IH0gfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIERvd25sb2FkRGlyCiAgICAgICAgewogICAgICAgICAgICBnZXQKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGQgPSBQYXRoLkNvbWJpbmUoRGF0YURpciwgImRvd25sb2FkcyIpOwogICAgICAgICAgICAgICAgRGlyZWN0b3J5LkNyZWF0ZURpcmVjdG9yeShkKTsKICAgICAgICAgICAgICAgIHJldHVybiBkOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIEJyb3dzZXJEaXIKICAgICAgICB7CiAgICAgICAgICAgIGdldAogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgZCA9IFBhdGguQ29tYmluZShEYXRhRGlyLCAiYnJvd3NlciIpOwogICAgICAgICAgICAgICAgRGlyZWN0b3J5LkNyZWF0ZURpcmVjdG9yeShkKTsKICAgICAgICAgICAgICAgIHJldHVybiBkOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBFbnN1cmVEYXRhRGlyKCkgeyBEaXJlY3RvcnkuQ3JlYXRlRGlyZWN0b3J5KERhdGFEaXIpOyBEaXJlY3RvcnkuQ3JlYXRlRGlyZWN0b3J5KFBhdGguQ29tYmluZShEYXRhRGlyLCAiY29yZSIpKTsgfQogICAgfQp9Cg==
+using System;
+using System.IO;
+using System.Reflection;
+
+namespace AILink
+{
+    public static class AppPaths
+    {
+        public static string ExeDir
+        {
+            get { return Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location); }
+        }
+
+        public static string DataDir
+        {
+            get
+            {
+                var env = Environment.GetEnvironmentVariable("AILINK_DATA");
+                if (!string.IsNullOrEmpty(env)) return env;
+                var local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+                return Path.Combine(local, "AILink");
+            }
+        }
+
+        public static string ConfigFile { get { return Path.Combine(DataDir, "config.json"); } }
+        public static string CoreDir { get { return Path.Combine(ExeDir, "core"); } }
+        public static string MihomoExe { get { return Path.Combine(CoreDir, "mihomo.exe"); } }
+        public static string GuardExe { get { return Path.Combine(ExeDir, "AILink.Guard.exe"); } }
+        public static string GitDir { get { return Path.Combine(ExeDir, "git"); } }
+        public static string GitExe { get { return Path.Combine(GitDir, "cmd", "git.exe"); } }
+        public static string CoreConfigFile { get { return Path.Combine(DataDir, "core", "config.yaml"); } }
+        public static string DownloadDir
+        {
+            get
+            {
+                var d = Path.Combine(DataDir, "downloads");
+                Directory.CreateDirectory(d);
+                return d;
+            }
+        }
+        public static string BrowserDir
+        {
+            get
+            {
+                var d = Path.Combine(DataDir, "browser");
+                Directory.CreateDirectory(d);
+                return d;
+            }
+        }
+        public static void EnsureDataDir() { Directory.CreateDirectory(DataDir); Directory.CreateDirectory(Path.Combine(DataDir, "core")); }
+    }
+}

@@ -1,1 +1,357 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLklPOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLk5ldDsKdXNpbmcgU3lzdGVtLk5ldC5Tb2NrZXRzOwp1c2luZyBTeXN0ZW0uVGV4dDsKdXNpbmcgU3lzdGVtLlRocmVhZGluZzsKdXNpbmcgU3lzdGVtLlRocmVhZGluZy5UYXNrczsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgLy8vIDxzdW1tYXJ5Pkxvb3BiYWNrIGNvbnRyb2wgQVBJIChwbGFpbiBIVFRQIG92ZXIgVENQKSB1c2VkIGJ5IHRoZSBDTEkgYW5kIE1DUCBmcm9udC1lbmRzLjwvc3VtbWFyeT4KICAgIHB1YmxpYyBjbGFzcyBDb250cm9sU2VydmVyCiAgICB7CiAgICAgICAgcHVibGljIHN0YXRpYyBDb250cm9sU2VydmVyIEluc3RhbmNlIHsgZ2V0OyB9ID0gbmV3IENvbnRyb2xTZXJ2ZXIoKTsKICAgICAgICBwcml2YXRlIFRjcExpc3RlbmVyIF9saXN0ZW5lcjsKICAgICAgICBwcml2YXRlIHZvbGF0aWxlIGJvb2wgX3J1bm5pbmc7CiAgICAgICAgcHVibGljIGludCBQb3J0IHsgZ2V0OyBwcml2YXRlIHNldDsgfQoKICAgICAgICBwdWJsaWMgdm9pZCBTdGFydCgpCiAgICAgICAgewogICAgICAgICAgICBTdG9wKCk7CiAgICAgICAgICAgIFBvcnQgPSBDb25maWdTdG9yZS5Db25maWcuU2V0dGluZ3MuQ29udHJvbFBvcnQ7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBfbGlzdGVuZXIgPSBuZXcgVGNwTGlzdGVuZXIoSVBBZGRyZXNzLkxvb3BiYWNrLCBQb3J0KTsKICAgICAgICAgICAgICAgIF9saXN0ZW5lci5TdGFydCgpOwogICAgICAgICAgICAgICAgX3J1bm5pbmcgPSB0cnVlOwogICAgICAgICAgICAgICAgVGFzay5SdW4oKCkgPT4gTG9vcCgpKTsKICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLkxvZygiY29udHJvbCIsICLmjqfliLYgQVBJIOW3suWQr+WKqCAxMjcuMC4wLjE6IiArIFBvcnQsICJpbmZvIik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2F0Y2ggKEV4Y2VwdGlvbiBleCkgeyBDb25maWdTdG9yZS5Mb2coImNvbnRyb2wiLCAi5o6n5Yi2IEFQSSDlkK/liqjlpLHotKU6ICIgKyBleC5NZXNzYWdlLCAiZXJyb3IiKTsgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIHZvaWQgU3RvcCgpCiAgICAgICAgewogICAgICAgICAgICBfcnVubmluZyA9IGZhbHNlOwogICAgICAgICAgICB0cnkgeyBpZiAoX2xpc3RlbmVyICE9IG51bGwpIF9saXN0ZW5lci5TdG9wKCk7IH0gY2F0Y2ggeyB9CiAgICAgICAgICAgIF9saXN0ZW5lciA9IG51bGw7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGFzeW5jIFRhc2sgTG9vcCgpCiAgICAgICAgewogICAgICAgICAgICB3aGlsZSAoX3J1bm5pbmcpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIFRjcENsaWVudCBjOwogICAgICAgICAgICAgICAgdHJ5IHsgYyA9IGF3YWl0IF9saXN0ZW5lci5BY2NlcHRUY3BDbGllbnRBc3luYygpOyB9IGNhdGNoIHsgYnJlYWs7IH0KICAgICAgICAgICAgICAgIHZhciBfID0gVGFzay5SdW4oKCkgPT4gSGFuZGxlKGMpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBhc3luYyBUYXNrIEhhbmRsZShUY3BDbGllbnQgY2xpKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNsaS5Ob0RlbGF5ID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHZhciBzID0gY2xpLkdldFN0cmVhbSgpOwogICAgICAgICAgICAgICAgdmFyIGhlYWQgPSBhd2FpdCBSZWFkSGVhZChzKTsKICAgICAgICAgICAgICAgIGlmIChoZWFkID09IG51bGwpIHJldHVybjsKICAgICAgICAgICAgICAgIHZhciBsaW5lcyA9IGhlYWQuU3BsaXQobmV3W10geyAiXHJcbiIgfSwgU3RyaW5nU3BsaXRPcHRpb25zLk5vbmUpOwogICAgICAgICAgICAgICAgdmFyIGZpcnN0ID0gbGluZXNbMF0uU3BsaXQoJyAnKTsKICAgICAgICAgICAgICAgIGlmIChmaXJzdC5MZW5ndGggPCAyKSByZXR1cm47CiAgICAgICAgICAgICAgICBzdHJpbmcgbWV0aG9kID0gZmlyc3RbMF0sIHBhdGggPSBmaXJzdFsxXTsKICAgICAgICAgICAgICAgIGludCBxbSA9IHBhdGguSW5kZXhPZignPycpOyBpZiAocW0gPj0gMCkgcGF0aCA9IHBhdGguU3Vic3RyaW5nKDAsIHFtKTsKICAgICAgICAgICAgICAgIHZhciBoZWFkZXJzID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBzdHJpbmc+KCk7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMTsgaSA8IGxpbmVzLkxlbmd0aDsgaSsrKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIGludCBjID0gbGluZXNbaV0uSW5kZXhPZignOicpOwogICAgICAgICAgICAgICAgICAgIGlmIChjID4gMCkgaGVhZGVyc1tsaW5lc1tpXS5TdWJzdHJpbmcoMCwgYykuVHJpbSgpLlRvTG93ZXJJbnZhcmlhbnQoKV0gPSBsaW5lc1tpXS5TdWJzdHJpbmcoYyArIDEpLlRyaW0oKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGludCBsZW4gPSAwOwogICAgICAgICAgICAgICAgaWYgKGhlYWRlcnMuQ29udGFpbnNLZXkoImNvbnRlbnQtbGVuZ3RoIikpIGludC5UcnlQYXJzZShoZWFkZXJzWyJjb250ZW50LWxlbmd0aCJdLCBvdXQgbGVuKTsKICAgICAgICAgICAgICAgIHZhciBib2R5ID0gbmV3IGJ5dGVbbGVuXTsKICAgICAgICAgICAgICAgIGludCBvZmYgPSAwOwogICAgICAgICAgICAgICAgd2hpbGUgKG9mZiA8IGxlbikKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpbnQgbiA9IGF3YWl0IHMuUmVhZEFzeW5jKGJvZHksIG9mZiwgbGVuIC0gb2ZmKTsKICAgICAgICAgICAgICAgICAgICBpZiAobiA8PSAwKSBicmVhazsKICAgICAgICAgICAgICAgICAgICBvZmYgKz0gbjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHN0cmluZyB0b2tlbiA9IGhlYWRlcnMuQ29udGFpbnNLZXkoIngtYWlsaW5rLXRva2VuIikgPyBoZWFkZXJzWyJ4LWFpbGluay10b2tlbiJdIDogIiI7CiAgICAgICAgICAgICAgICBpZiAodG9rZW4uTGVuZ3RoID09IDAgJiYgaGVhZGVycy5Db250YWluc0tleSgiYXV0aG9yaXphdGlvbiIpICYmIGhlYWRlcnNbImF1dGhvcml6YXRpb24iXS5Ub0xvd2VySW52YXJpYW50KCkuU3RhcnRzV2l0aCgiYmVhcmVyICIpKQogICAgICAgICAgICAgICAgICAgIHRva2VuID0gaGVhZGVyc1siYXV0aG9yaXphdGlvbiJdLlN1YnN0cmluZyg3KS5UcmltKCk7CgogICAgICAgICAgICAgICAgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gcmVxID0gbnVsbDsKICAgICAgICAgICAgICAgIGlmIChsZW4gPiAwKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHRyeSB7IHJlcSA9IEpzb24uRGljdChFbmNvZGluZy5VVEY4LkdldFN0cmluZyhib2R5LCAwLCBvZmYpKTsgfSBjYXRjaCB7IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChyZXEgPT0gbnVsbCkgcmVxID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+KCk7CgogICAgICAgICAgICAgICAgdmFyIHJlc3AgPSBEaXNwYXRjaChwYXRoLCByZXEsIHRva2VuKTsKICAgICAgICAgICAgICAgIHZhciBqc29uID0gSnNvbi5UbyhyZXNwKTsKICAgICAgICAgICAgICAgIHZhciBieXRlcyA9IEVuY29kaW5nLlVURjguR2V0Qnl0ZXMoanNvbik7CiAgICAgICAgICAgICAgICB2YXIgaGRyID0gIkhUVFAvMS4xIDIwMCBPS1xyXG5Db250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLThcclxuQ29udGVudC1MZW5ndGg6ICIgKyBieXRlcy5MZW5ndGggKyAiXHJcbkNvbm5lY3Rpb246IGNsb3NlXHJcblxyXG4iOwogICAgICAgICAgICAgICAgdmFyIGhiID0gRW5jb2RpbmcuQVNDSUkuR2V0Qnl0ZXMoaGRyKTsKICAgICAgICAgICAgICAgIGF3YWl0IHMuV3JpdGVBc3luYyhoYiwgMCwgaGIuTGVuZ3RoKTsKICAgICAgICAgICAgICAgIGF3YWl0IHMuV3JpdGVBc3luYyhieXRlcywgMCwgYnl0ZXMuTGVuZ3RoKTsKICAgICAgICAgICAgICAgIGF3YWl0IHMuRmx1c2hBc3luYygpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgICAgICBmaW5hbGx5IHsgdHJ5IHsgY2xpLkNsb3NlKCk7IH0gY2F0Y2ggeyB9IH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGFzeW5jIFRhc2s8c3RyaW5nPiBSZWFkSGVhZChOZXR3b3JrU3RyZWFtIHMpCiAgICAgICAgewogICAgICAgICAgICB2YXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICB2YXIgYiA9IG5ldyBieXRlWzFdOwogICAgICAgICAgICB3aGlsZSAoc2IuTGVuZ3RoIDwgNjU1MzYpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGludCBuOwogICAgICAgICAgICAgICAgdHJ5IHsgbiA9IGF3YWl0IHMuUmVhZEFzeW5jKGIsIDAsIDEpOyB9IGNhdGNoIHsgcmV0dXJuIG51bGw7IH0KICAgICAgICAgICAgICAgIGlmIChuIDw9IDApIHJldHVybiBzYi5MZW5ndGggPiAwID8gc2IuVG9TdHJpbmcoKSA6IG51bGw7CiAgICAgICAgICAgICAgICBzYi5BcHBlbmQoKGNoYXIpYlswXSk7CiAgICAgICAgICAgICAgICBpZiAoc2IuTGVuZ3RoID49IDQgJiYgc2Jbc2IuTGVuZ3RoIC0gNF0gPT0gJ1xyJyAmJiBzYltzYi5MZW5ndGggLSAzXSA9PSAnXG4nICYmIHNiW3NiLkxlbmd0aCAtIDJdID09ICdccicgJiYgc2Jbc2IuTGVuZ3RoIC0gMV0gPT0gJ1xuJykgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHNiLlRvU3RyaW5nKCk7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBFcnIoc3RyaW5nIGNvZGUsIHN0cmluZyBtc2cpCiAgICAgICAgewogICAgICAgICAgICByZXR1cm4gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAib2siLCBmYWxzZSB9LCB7ICJjb2RlIiwgY29kZSB9LCB7ICJtZXNzYWdlIiwgbXNnIH0gfTsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IE9rKCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJvayIsIHRydWUgfSB9OwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIFMoRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gZCwgc3RyaW5nIGspIHsgcmV0dXJuIEpzb24uU3RyKGQsIGssICIiKTsgfQoKICAgICAgICBwcml2YXRlIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IERpc3BhdGNoKHN0cmluZyBwYXRoLCBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiByZXEsIHN0cmluZyB0b2tlbikKICAgICAgICB7CiAgICAgICAgICAgIHZhciBjZmcgPSBDb25maWdTdG9yZS5Db25maWc7CiAgICAgICAgICAgIGlmIChwYXRoID09ICIvYXBpL3BpbmciKSByZXR1cm4gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAib2siLCB0cnVlIH0sIHsgImFwcCIsICJBSUxpbmsiIH0sIHsgInZlcnNpb24iLCAiMS4wIiB9IH07CiAgICAgICAgICAgIENsaWVudFByb2ZpbGUgY2xpZW50ID0gbnVsbDsKICAgICAgICAgICAgYm9vbCBhZG1pbiA9IGZhbHNlOwogICAgICAgICAgICBpZiAodG9rZW4uTGVuZ3RoID4gMCAmJiB0b2tlbiA9PSBDb25maWdTdG9yZS5BZG1pblRva2VuKSBhZG1pbiA9IHRydWU7CiAgICAgICAgICAgIGVsc2UgY2xpZW50ID0gQ29uZmlnU3RvcmUuRmluZENsaWVudEJ5VG9rZW4odG9rZW4pOwogICAgICAgICAgICBpZiAoIWFkbWluICYmIGNsaWVudCA9PSBudWxsKSByZXR1cm4gRXJyKCJVTkFVVEhPUklaRUQiLCAi57y65bCR5oiW5peg5pWI55qEIEFJIOWuouaIt+err+S7pOeJjO+8iOivt+axguWktCBYLUFJTGluay1Ub2tlbu+8iSIpOwogICAgICAgICAgICBzdHJpbmcgY2xpZW50SWQgPSBhZG1pbiA/ICIiIDogY2xpZW50LklkOwoKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHN3aXRjaCAocGF0aCkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL3BpbmciOgogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAib2siLCB0cnVlIH0sIHsgImFwcCIsICJBSUxpbmsiIH0sIHsgInZlcnNpb24iLCAiVjE0IiB9IH07CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS9zdGF0dXMiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcyA9IGNmZy5TYWZlOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgclsic2FmZSJdID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7ICJnbG9iYWxFbmFibGVkIiwgcy5HbG9iYWxFbmFibGVkIH0sIHsgImxvY2tlZCIsIHMuTG9ja2VkIH0sIHsgImJsb2NrQWxsIiwgcy5CbG9ja0FsbCB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsgImVtZXJnZW5jeUJsb2NrZWQiLCBzLkVtZXJnZW5jeUJsb2NrZWQgfSwgeyAiYmxvY2tTY29wZSIsIHMuQmxvY2tTY29wZSB9LCB7ICJyZWFzb24iLCBzLkxvY2tSZWFzb24gfSwgeyAic3VtbWFyeSIsIFNhZmVNb2RlLlN1bW1hcnkoKSB9IH07CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJjb3JlUnVubmluZyJdID0gQ29yZU1hbmFnZXIuSW5zdGFuY2UuUnVubmluZzsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbImNvcmVFcnJvciJdID0gQ29yZU1hbmFnZXIuSW5zdGFuY2UuTGFzdEVycm9yOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgclsiaHR0cFBvcnQiXSA9IExvY2FsR2F0ZXdheS5JbnN0YW5jZS5IdHRwUG9ydDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbInNvY2tzUG9ydCJdID0gTG9jYWxHYXRld2F5Lkluc3RhbmNlLlNvY2tzUG9ydDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbImFjdGl2ZVRhc2tzIl0gPSBUYXNrTWFuYWdlci5JbnN0YW5jZS5BY3RpdmUoKS5Db3VudDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbIm5vZGVDb3VudCJdID0gY2ZnLk5vZGVzLkNvdW50OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHI7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL25vZGVzL2xpc3QiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgbGlzdCA9IG5ldyBMaXN0PG9iamVjdD4oKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciByZXMgaW4gUG9saWN5RW5naW5lLkFsbFJlc291cmNlcygpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghUG9saWN5RW5naW5lLkNsaWVudENhblNlZShjbGllbnQsIHJlcykpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBuID0gQ29uZmlnU3RvcmUuRmluZE5vZGUocmVzLklkKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsaXN0LkFkZChuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7ICJpZCIsIHJlcy5JZCB9LCB7ICJuYW1lIiwgcmVzLk5hbWUgfSwgeyAia2luZCIsIHJlcy5LaW5kIH0sIHsgInR5cGUiLCBuICE9IG51bGwgPyBuLlR5cGUgOiByZXMuS2luZCB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7ICJyZWdpb24iLCByZXMuUmVnaW9uIH0sIHsgImdyb3VwIiwgcmVzLkdyb3VwIH0sIHsgImxhdGVuY3lNcyIsIG4gIT0gbnVsbCA/IG4uTGF0ZW5jeU1zIDogLTEgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeyAiYXZhaWxhYmxlIiwgcmVzLkF2YWlsYWJsZSB9IH0pOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgclsibm9kZXMiXSA9IGxpc3Q7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJhbGxvd1NlbGVjdCJdID0gYWRtaW4gfHwgKGNsaWVudCAhPSBudWxsICYmIGNsaWVudC5BbGxvd1NlbGVjdCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJhbGxvd0xhdGVuY3lSZWZyZXNoIl0gPSBhZG1pbiB8fCAoY2xpZW50ICE9IG51bGwgJiYgY2xpZW50LkFsbG93TGF0ZW5jeVJlZnJlc2gpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHI7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL25vZGVzL2xhdGVuY3kiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWFkbWluICYmICFjbGllbnQuQWxsb3dMYXRlbmN5UmVmcmVzaCkgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadg+WIt+aWsOW7tui/nyIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKFNhZmVNb2RlLklzR2xvYmFsbHlCbG9ja2VkKSByZXR1cm4gRXJyKCJTQUZFX0JMT0NLRUQiLCAi5a6J5YWo5bCB6ZSB5pyf6Ze05pqC5YGc6IqC54K55rWL6YCfIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgaWRzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgb2JqZWN0IGFycjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZXEuVHJ5R2V0VmFsdWUoIm5vZGVJZHMiLCBvdXQgYXJyKSAmJiBhcnIgaXMgb2JqZWN0W10pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIHggaW4gKG9iamVjdFtdKWFycikgaWRzLkFkZChDb252ZXJ0LlRvU3RyaW5nKHgpKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpZHMuQ291bnQgPT0gMCkgaWRzID0gUG9saWN5RW5naW5lLkFsbFJlc291cmNlcygpLldoZXJlKHggPT4gUG9saWN5RW5naW5lLkNsaWVudENhblNlZShjbGllbnQsIHgpICYmIHguS2luZCA9PSAibm9kZSIpLlNlbGVjdCh4ID0+IHguSWQpLlRvTGlzdCgpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGlkIGluIGlkcykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcmVzID0gUG9saWN5RW5naW5lLkZpbmRSZXNvdXJjZShpZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlcyA9PSBudWxsIHx8ICFQb2xpY3lFbmdpbmUuQ2xpZW50Q2FuU2VlKGNsaWVudCwgcmVzKSkgcmV0dXJuIEVycigiTk9ERV9OT1RfQUxMT1dFRCIsICLoioLngrnkuI3lj6/op4E6ICIgKyBpZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcmVzdWx0cyA9IFRhc2tSdW5uZXIuVGVzdExhdGVuY3koaWRzKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciByID0gT2soKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciByZCA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PigpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGt2IGluIHJlc3VsdHMpIHJkW2t2LktleV0gPSBrdi5WYWx1ZTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbInJlc3VsdHMiXSA9IHJkOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHI7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL3JvdXRlL3NlbGVjdCI6CiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghYWRtaW4gJiYgIWNsaWVudC5BbGxvd1NlbGVjdCkgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadg+mAieaLqee6v+i3ryIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIGZ1bmN0aW9uID0gUyhyZXEsICJmdW5jdGlvbiIpOyBpZiAoZnVuY3Rpb24uTGVuZ3RoID09IDApIGZ1bmN0aW9uID0gImZldGNoIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZyBub2RlSWQgPSBTKHJlcSwgIm5vZGVJZCIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGQgPSBQb2xpY3lFbmdpbmUuRXZhbHVhdGUoZnVuY3Rpb24sICIiLCBjbGllbnRJZCwgIiIsIG51bGwpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGQuTG9ja2VkKSByZXR1cm4gRXJyKCJST1VURV9MT0NLRUQiLCAi6K+l5Yqf6IO957q/6Lev5bey6ZSB5a6a77yI5a6J5YWo5qih5byP5oiW55So5oi36ZSB5a6a77yJ77yMQUkg5peg5p2D5pu05o2iIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWQuQ2FuZGlkYXRlcy5Db250YWlucyhub2RlSWQpKSByZXR1cm4gRXJyKCJOT0RFX05PVF9BTExPV0VEIiwgIuiKgueCueS4jeWcqOivpeWKn+iDveWFgeiuuOiMg+WbtOWGhTogIiArIG5vZGVJZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBQb2xpY3lFbmdpbmUuUmVjb3JkQ2hvaWNlKGZ1bmN0aW9uLCBub2RlSWQsIGQuTWVtb3J5U2NvcGUpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJmdW5jdGlvbiJdID0gZnVuY3Rpb247IHJbIm5vZGVJZCJdID0gbm9kZUlkOyByWyJtZW1vcnlTY29wZSJdID0gZC5NZW1vcnlTY29wZTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2ZldGNoIjoKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFhZG1pbiAmJiAhY2xpZW50LkFsbG93RmV0Y2gpIHJldHVybiBFcnIoIlBFUk1JU1NJT05fREVOSUVEIiwgIuivpSBBSSDlrqLmiLfnq6/mnKrooqvmjojmnYPnvZHpobXmipPlj5YiKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBmciA9IFRhc2tSdW5uZXIuRmV0Y2goY2xpZW50SWQsIFMocmVxLCAiZnVuY3Rpb24iKS5MZW5ndGggPiAwID8gUyhyZXEsICJmdW5jdGlvbiIpIDogImZldGNoIiwgUyhyZXEsICJwcm9qZWN0SWQiKSwgUyhyZXEsICJ1cmwiKSwgSnNvbi5JbnQocmVxLCAibWF4Qnl0ZXMiLCAyMDAwMDApKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghZnIuT2spIHsgdmFyIGUgPSBFcnIoZnIuRXJyb3IuU3RhcnRzV2l0aCgiU0FGRSIpID8gIlNBRkVfQkxPQ0tFRCIgOiAiVEFTS19GQUlMRUQiLCBmci5FcnJvcik7IGlmIChmci5UYXNrICE9IG51bGwpIGVbInRhc2siXSA9IGZyLlRhc2s7IHJldHVybiBlOyB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJzdGF0dXMiXSA9IGZyLlN0YXR1czsgclsiY29udGVudFR5cGUiXSA9IGZyLkNvbnRlbnRUeXBlOyByWyJib2R5Il0gPSBmci5Cb2R5OyByWyJ0YXNrIl0gPSBmci5UYXNrOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHI7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL3Rhc2svZG93bmxvYWQiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWFkbWluICYmICFjbGllbnQuQWxsb3dEb3dubG9hZCkgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadg+aWh+S7tuS4i+i9vSIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGRyID0gVGFza1J1bm5lci5Eb3dubG9hZChjbGllbnRJZCwgUyhyZXEsICJmdW5jdGlvbiIpLkxlbmd0aCA+IDAgPyBTKHJlcSwgImZ1bmN0aW9uIikgOiAiZG93bmxvYWQiLCBTKHJlcSwgInByb2plY3RJZCIpLCBTKHJlcSwgInVybCIpLCBTKHJlcSwgImRlc3QiKSwgSnNvbi5JbnQocmVxLCAicmVzdW1lIiwgMCkgIT0gMCwgSnNvbi5JbnQocmVxLCAiY29ubmVjdGlvbnMiLCAxKSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWRyLk9rKSB7IHZhciBlID0gRXJyKGRyLkVycm9yLlN0YXJ0c1dpdGgoIlNBRkUiKSA/ICJTQUZFX0JMT0NLRUQiIDogIlRBU0tfRkFJTEVEIiwgZHIuRXJyb3IpOyBpZiAoZHIuVGFzayAhPSBudWxsKSBlWyJ0YXNrIl0gPSBkci5UYXNrOyByZXR1cm4gZTsgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJ0YXNrIl0gPSBkci5UYXNrOyByWyJwYXRoIl0gPSBkci5UYXNrLkZpbGVQYXRoOyByWyJieXRlcyJdID0gZHIuVGFzay5CeXRlczsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2h0dHAiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWFkbWluICYmICFjbGllbnQuQWxsb3dGZXRjaCkgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadgyBIVFRQIOivt+axgiIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGhzID0gbmV3IExpc3Q8c3RyaW5nPigpOyBvYmplY3QgaGFycjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZXEuVHJ5R2V0VmFsdWUoImhlYWRlcnMiLCBvdXQgaGFycikgJiYgaGFyciBpcyBvYmplY3RbXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb3JlYWNoICh2YXIgeCBpbiAob2JqZWN0W10paGFycikgaHMuQWRkKENvbnZlcnQuVG9TdHJpbmcoeCkpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGZyID0gVGFza1J1bm5lci5IdHRwQ2FsbChjbGllbnRJZCwgUyhyZXEsICJmdW5jdGlvbiIpLkxlbmd0aCA+IDAgPyBTKHJlcSwgImZ1bmN0aW9uIikgOiAiZmV0Y2giLCBTKHJlcSwgInByb2plY3RJZCIpLCBTKHJlcSwgInVybCIpLCBTKHJlcSwgIm1ldGhvZCIpLCBocy5Ub0FycmF5KCksIFMocmVxLCAiZGF0YSIpLCBTKHJlcSwgImRhdGFGaWxlIiksIFMocmVxLCAiY29va2llSmFyIiksIEpzb24uSW50KHJlcSwgIm1heEJ5dGVzIiwgMjAwMDAwKSwgSnNvbi5JbnQocmVxLCAidGltZW91dE1zIiwgMzAwMDApKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghZnIuT2spIHsgdmFyIGUgPSBFcnIoZnIuRXJyb3IuU3RhcnRzV2l0aCgiU0FGRSIpID8gIlNBRkVfQkxPQ0tFRCIgOiAiVEFTS19GQUlMRUQiLCBmci5FcnJvcik7IGlmIChmci5UYXNrICE9IG51bGwpIGVbInRhc2siXSA9IGZyLlRhc2s7IHJldHVybiBlOyB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJzdGF0dXMiXSA9IGZyLlN0YXR1czsgclsiY29udGVudFR5cGUiXSA9IGZyLkNvbnRlbnRUeXBlOyByWyJoZWFkZXJzIl0gPSBmci5IZWFkZXJzSnNvbjsgclsiYm9keSJdID0gZnIuQm9keTsgclsidGFzayJdID0gZnIuVGFzazsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2dpdCI6CiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghYWRtaW4gJiYgIWNsaWVudC5BbGxvd0dpdCkgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadgyBHaXQg5pON5L2cIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgYXJncyA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9iamVjdCBhcnI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocmVxLlRyeUdldFZhbHVlKCJhcmdzIiwgb3V0IGFycikgJiYgYXJyIGlzIG9iamVjdFtdKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciB4IGluIChvYmplY3RbXSlhcnIpIGFyZ3MuQWRkKENvbnZlcnQuVG9TdHJpbmcoeCkpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGFyZ3MuQ291bnQgPT0gMCkgcmV0dXJuIEVycigiQkFEX1JFUVVFU1QiLCAi57y65bCRIGFyZ3MiKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBnciA9IFRhc2tSdW5uZXIuR2l0KGNsaWVudElkLCBTKHJlcSwgInByb2plY3RJZCIpLCBhcmdzLlRvQXJyYXkoKSwgUyhyZXEsICJjd2QiKSwgUyhyZXEsICJ1cmwiKSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWdyLk9rKSB7IHZhciBlID0gRXJyKGdyLkVycm9yLlN0YXJ0c1dpdGgoIlNBRkUiKSA/ICJTQUZFX0JMT0NLRUQiIDogIlRBU0tfRkFJTEVEIiwgZ3IuRXJyb3IpOyBpZiAoZ3IuVGFzayAhPSBudWxsKSBlWyJ0YXNrIl0gPSBnci5UYXNrOyBlWyJleGl0Q29kZSJdID0gZ3IuRXhpdENvZGU7IGVbInN0ZGVyciJdID0gZ3IuU3RkRXJyOyByZXR1cm4gZTsgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJ0YXNrIl0gPSBnci5UYXNrOyByWyJleGl0Q29kZSJdID0gZ3IuRXhpdENvZGU7IHJbInN0ZG91dCJdID0gZ3IuU3RkT3V0OyByWyJzdGRlcnIiXSA9IGdyLlN0ZEVycjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2Jyb3dzZXIiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWFkbWluICYmICFjbGllbnQuQWxsb3dCcm93c2VyKSByZXR1cm4gRXJyKCJQRVJNSVNTSU9OX0RFTklFRCIsICLor6UgQUkg5a6i5oi356uv5pyq6KKr5o6I5p2D5rWP6KeI5Zmo5pON5L2cIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgYnIgPSBUYXNrUnVubmVyLkJyb3dzZXIoY2xpZW50SWQsIFMocmVxLCAicHJvamVjdElkIiksIFMocmVxLCAidXJsIiksIFMocmVxLCAicHJvZmlsZSIpLCBKc29uLkJvb2wocmVxLCAiaGVhZGxlc3MiLCBmYWxzZSksIFMocmVxLCAidXNlckRhdGFEaXIiKSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWJyLk9rKSB7IHZhciBlID0gRXJyKGJyLkVycm9yLlN0YXJ0c1dpdGgoIlNBRkUiKSA/ICJTQUZFX0JMT0NLRUQiIDogIlRBU0tfRkFJTEVEIiwgYnIuRXJyb3IpOyBpZiAoYnIuVGFzayAhPSBudWxsKSBlWyJ0YXNrIl0gPSBici5UYXNrOyByZXR1cm4gZTsgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJ0YXNrIl0gPSBici5UYXNrOyByWyJkZWJ1Z1BvcnQiXSA9IGJyLkRlYnVnUG9ydDsgclsicHJvZmlsZURpciJdID0gYnIuUHJvZmlsZURpcjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2Jyb3dzZXIvY2xvc2UiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmcgaWQgPSBTKHJlcSwgInRhc2tJZCIpOyBpZiAoaWQuTGVuZ3RoID09IDApIGlkID0gUyhyZXEsICJpZCIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYm9vbCBjbG9zZWQgPSBUYXNrUnVubmVyLkNsb3NlQnJvd3NlcihpZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7IHJbInRhc2tJZCJdID0gaWQ7IHJbImNsb3NlZCJdID0gY2xvc2VkOyByZXR1cm4gcjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhc2UgIi9hcGkvZ2F0ZXdheS9sZWFzZSI6CiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZyBmdW5jdGlvbiA9IFMocmVxLCAiZnVuY3Rpb24iKTsgaWYgKGZ1bmN0aW9uLkxlbmd0aCA9PSAwKSBmdW5jdGlvbiA9ICJmZXRjaCI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgbWludXRlcyA9IEpzb24uSW50KHJlcSwgIm1pbnV0ZXMiLCAzMCk7IGlmIChtaW51dGVzIDwgMSkgbWludXRlcyA9IDE7IGlmIChtaW51dGVzID4gMTgwKSBtaW51dGVzID0gMTgwOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFhZG1pbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBib29sIG9rID0gZnVuY3Rpb24gPT0gImRvd25sb2FkIiA/IGNsaWVudC5BbGxvd0Rvd25sb2FkIDogZnVuY3Rpb24gPT0gImdpdCIgPyBjbGllbnQuQWxsb3dHaXQgOiBmdW5jdGlvbiA9PSAiYnJvd3NlciIgPyBjbGllbnQuQWxsb3dCcm93c2VyIDogY2xpZW50LkFsbG93RmV0Y2g7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFvaykgcmV0dXJuIEVycigiUEVSTUlTU0lPTl9ERU5JRUQiLCAi6K+lIEFJIOWuouaIt+err+acquiiq+aOiOadg+ivpeWKn+iDvSIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RyaW5nIHByZWZlcnJlZCA9IFMocmVxLCAibm9kZUlkIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgZCA9IFBvbGljeUVuZ2luZS5FdmFsdWF0ZShmdW5jdGlvbiwgIiIsIGNsaWVudElkLCBTKHJlcSwgInByb2plY3RJZCIpLCBwcmVmZXJyZWQuTGVuZ3RoID4gMCA/IHByZWZlcnJlZCA6IG51bGwpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFkLk9rKSByZXR1cm4gRXJyKCJST1VURV9GQUlMRUQiLCBkLkVycm9yKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChkLk5lZWRzQ29uZmlybSkgcmV0dXJuIEVycigiTkVFRFNfQ09ORklSTSIsICLor6Xlip/og73nrZbnlaXkuLrmr4/mrKHor6Lpl67vvIzor7flnKjkuLvnqpflj6Pnoa7orqTlkI7lho3miafooYwiKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChkLlByb3RlY3RlZCAmJiBkLk5vZGVJZCA9PSAiZGlyZWN0IikgcmV0dXJuIEVycigiU0FGRV9NT0RFX05PX0RJUkVDVCIsICLlronlhajmqKHlvI/kuIvnpoHmraLnm7Tov54iKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChTYWZlTW9kZS5Jc0Jsb2NrZWQobnVsbCwgZC5Ob2RlSWQpKSByZXR1cm4gRXJyKCJTQUZFX0JMT0NLRUQiLCAi57q/6Lev5aSE5LqO5a6J5YWo5bCB6ZSB54q25oCB77yM6ZyA5Zyo5Li756qX5Y+j5Lq65bel6Kej6ZSBIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgdGFyZ2V0ID0gUG9saWN5RW5naW5lLlRhcmdldEZvcihkLk5vZGVJZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAodGFyZ2V0ID09IG51bGwpIHJldHVybiBFcnIoIk5PX1JPVVRFIiwgIuaXoOazleino+aekOe6v+i3ryAiICsgZC5Ob2RlSWQpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHJlYyA9IG5ldyBUYXNrUmVjb3JkCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgS2luZCA9ICJnYXRld2F5IiwgRnVuY3Rpb24gPSBmdW5jdGlvbiwgQ2xpZW50SWQgPSBjbGllbnRJZCwgUHJvamVjdElkID0gUyhyZXEsICJwcm9qZWN0SWQiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBVcmwgPSAiZ2F0ZXdheS1sZWFzZSIsIFRhcmdldEhvc3QgPSAiIiwgUm91dGVNb2RlID0gZC5Nb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFByb3RlY3RlZCA9IGZhbHNlLCBGaXhlZEVncmVzcyA9IGQuRml4ZWRFZ3Jlc3MsIEV4cGVjdGVkSXAgPSBkLkV4cGVjdGVkSXAsIE1ldGEgPSBkLlJ1bGVOYW1lCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHJ0ID0gVGFza01hbmFnZXIuSW5zdGFuY2UuQ3JlYXRlKHJlYywgdGFyZ2V0KTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJ0LlJlY29yZC5TdGF0ZSA9ICJydW5uaW5nIjsgcnQuUmVjb3JkLlN0YXJ0ZWRBdCA9IEpzb24uTm93TXMoKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJ0LkV4cGlyZXNBdCA9IEpzb24uTm93TXMoKSArIChsb25nKW1pbnV0ZXMgKiA2MDAwMEw7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgZXBoID0gTG9jYWxHYXRld2F5Lkluc3RhbmNlLk9wZW5FcGhlbWVyYWwocnQuUmVjb3JkLklkKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJ0LkVwaGVtZXJhbFBvcnQgPSBlcGg7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJsZWFzZUlkIl0gPSBydC5SZWNvcmQuSWQ7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJodHRwUHJveHkiXSA9ICJodHRwOi8vIiArIHJ0LlJlY29yZC5JZCArICI6IiArIHJ0LlBhc3MgKyAiQDEyNy4wLjAuMToiICsgTG9jYWxHYXRld2F5Lkluc3RhbmNlLkh0dHBQb3J0OwogICAgICAgICAgICAgICAgICAgICAgICAgICAgclsic29ja3M1UHJveHkiXSA9ICJzb2NrczVoOi8vIiArIHJ0LlJlY29yZC5JZCArICI6IiArIHJ0LlBhc3MgKyAiQDEyNy4wLjAuMToiICsgTG9jYWxHYXRld2F5Lkluc3RhbmNlLlNvY2tzUG9ydDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbImxvb3BiYWNrSHR0cFByb3h5Il0gPSAiaHR0cDovLzEyNy4wLjAuMToiICsgZXBoOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgclsibm9kZUlkIl0gPSBydC5SZWNvcmQuTm9kZUlkOyByWyJmdW5jdGlvbiJdID0gZnVuY3Rpb247IHJbImV4cGlyZXNBdCJdID0gcnQuRXhwaXJlc0F0OyByWyJtaW51dGVzIl0gPSBtaW51dGVzOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIF9sZWFzZSA9IHJ0OyBpbnQgX21pbnMgPSBtaW51dGVzOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGFzay5SdW4oYXN5bmMgKCkgPT4geyB0cnkgeyBhd2FpdCBUYXNrLkRlbGF5KF9taW5zICogNjAwMDAgKyA1MDApOyB2YXIgY3VyID0gVGFza01hbmFnZXIuSW5zdGFuY2UuRmluZChfbGVhc2UuUmVjb3JkLklkKTsgaWYgKGN1ciAhPSBudWxsKSBUYXNrTWFuYWdlci5JbnN0YW5jZS5GaW5pc2goY3VyLCAiZG9uZSIsICJsZWFzZSBleHBpcmVkIik7IH0gY2F0Y2ggeyB9IH0pOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHI7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXNlICIvYXBpL2dhdGV3YXkvcmVsZWFzZSI6CiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZyBpZCA9IFMocmVxLCAibGVhc2VJZCIpOyBpZiAoaWQuTGVuZ3RoID09IDApIGlkID0gUyhyZXEsICJpZCIpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHJ0ID0gVGFza01hbmFnZXIuSW5zdGFuY2UuRmluZChpZCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocnQgPT0gbnVsbCB8fCBydC5SZWNvcmQgPT0gbnVsbCB8fCBydC5SZWNvcmQuS2luZCAhPSAiZ2F0ZXdheSIpIHJldHVybiBFcnIoIk5PVF9GT1VORCIsICLnp5/nuqbkuI3lrZjlnKjmiJblt7Lov4fmnJ8iKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRhc2tNYW5hZ2VyLkluc3RhbmNlLkZpbmlzaChydCwgImRvbmUiLCAicmVsZWFzZWQiKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciByID0gT2soKTsgclsibGVhc2VJZCJdID0gaWQ7IHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS90YXNrL2xpc3QiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgbGlzdCA9IGNmZy5UYXNrcy5Bc0VudW1lcmFibGUoKS5SZXZlcnNlKCkuVGFrZShKc29uLkludChyZXEsICJsaW1pdCIsIDUwKSkuVG9MaXN0KCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgciA9IE9rKCk7IHJbInRhc2tzIl0gPSBsaXN0OyByZXR1cm4gcjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhc2UgIi9hcGkvdGFzay9jYW5jZWwiOgogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmcgaWQgPSBTKHJlcSwgImlkIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcnQgPSBUYXNrTWFuYWdlci5JbnN0YW5jZS5GaW5kKGlkKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChydCA9PSBudWxsKSByZXR1cm4gRXJyKCJOT1RfRk9VTkQiLCAi5Lu75Yqh5LiN5a2Y5Zyo5oiW5bey57uT5p2fIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUYXNrTWFuYWdlci5JbnN0YW5jZS5DYW5jZWwoaWQpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJpZCJdID0gaWQ7IHJldHVybiByOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiL2FwaS9sb2dzIjoKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGxpc3QgPSBjZmcuTG9ncy5Bc0VudW1lcmFibGUoKS5SZXZlcnNlKCkuVGFrZShKc29uLkludChyZXEsICJsaW1pdCIsIDEwMCkpLlRvTGlzdCgpOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHIgPSBPaygpOyByWyJsb2dzIl0gPSBsaXN0OyByZXR1cm4gcjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhc2UgIi9hcGkvcm91dGUvaW5mbyI6CiAgICAgICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZyBmdW5jdGlvbiA9IFMocmVxLCAiZnVuY3Rpb24iKTsgaWYgKGZ1bmN0aW9uLkxlbmd0aCA9PSAwKSBmdW5jdGlvbiA9ICJmZXRjaCI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgZCA9IFBvbGljeUVuZ2luZS5FdmFsdWF0ZShmdW5jdGlvbiwgUyhyZXEsICJob3N0IiksIGNsaWVudElkLCBTKHJlcSwgInByb2plY3RJZCIpLCBudWxsKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciByID0gT2soKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbIm1vZGUiXSA9IGQuTW9kZTsgclsibm9kZUlkIl0gPSBkLk5vZGVJZDsgclsibG9ja2VkIl0gPSBkLkxvY2tlZDsgclsicHJvdGVjdGVkIl0gPSBkLlByb3RlY3RlZDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJbInJ1bGUiXSA9IGQuUnVsZU5hbWU7IHJbImNhbmRpZGF0ZXMiXSA9IGQuQ2FuZGlkYXRlczsgclsibWVtb3J5U2NvcGUiXSA9IGQuTWVtb3J5U2NvcGU7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByWyJmaXhlZEVncmVzcyJdID0gZC5GaXhlZEVncmVzczsgclsiZXJyb3IiXSA9IGQuRXJyb3I7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcjsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBFcnIoIk5PVF9GT1VORCIsICLmnKrnn6XmjqXlj6M6ICIgKyBwYXRoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coImNvbnRyb2wiLCAi5o6l5Y+j5byC5bi4ICIgKyBwYXRoICsgIjogIiArIGV4Lk1lc3NhZ2UsICJlcnJvciIpOwogICAgICAgICAgICAgICAgcmV0dXJuIEVycigiSU5URVJOQUxfRVJST1IiLCBleC5NZXNzYWdlKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Net;
+using System.Net.Sockets;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
+
+namespace AILink
+{
+    /// <summary>Loopback control API (plain HTTP over TCP) used by the CLI and MCP front-ends.</summary>
+    public class ControlServer
+    {
+        public static ControlServer Instance { get; } = new ControlServer();
+        private TcpListener _listener;
+        private volatile bool _running;
+        public int Port { get; private set; }
+
+        public void Start()
+        {
+            Stop();
+            Port = ConfigStore.Config.Settings.ControlPort;
+            try
+            {
+                _listener = new TcpListener(IPAddress.Loopback, Port);
+                _listener.Start();
+                _running = true;
+                Task.Run(() => Loop());
+                ConfigStore.Log("control", "控制 API 已启动 127.0.0.1:" + Port, "info");
+            }
+            catch (Exception ex) { ConfigStore.Log("control", "控制 API 启动失败: " + ex.Message, "error"); }
+        }
+
+        public void Stop()
+        {
+            _running = false;
+            try { if (_listener != null) _listener.Stop(); } catch { }
+            _listener = null;
+        }
+
+        private async Task Loop()
+        {
+            while (_running)
+            {
+                TcpClient c;
+                try { c = await _listener.AcceptTcpClientAsync(); } catch { break; }
+                var _ = Task.Run(() => Handle(c));
+            }
+        }
+
+        private async Task Handle(TcpClient cli)
+        {
+            try
+            {
+                cli.NoDelay = true;
+                var s = cli.GetStream();
+                var head = await ReadHead(s);
+                if (head == null) return;
+                var lines = head.Split(new[] { "\r\n" }, StringSplitOptions.None);
+                var first = lines[0].Split(' ');
+                if (first.Length < 2) return;
+                string method = first[0], path = first[1];
+                int qm = path.IndexOf('?'); if (qm >= 0) path = path.Substring(0, qm);
+                var headers = new Dictionary<string, string>();
+                for (int i = 1; i < lines.Length; i++)
+                {
+                    int c = lines[i].IndexOf(':');
+                    if (c > 0) headers[lines[i].Substring(0, c).Trim().ToLowerInvariant()] = lines[i].Substring(c + 1).Trim();
+                }
+                int len = 0;
+                if (headers.ContainsKey("content-length")) int.TryParse(headers["content-length"], out len);
+                var body = new byte[len];
+                int off = 0;
+                while (off < len)
+                {
+                    int n = await s.ReadAsync(body, off, len - off);
+                    if (n <= 0) break;
+                    off += n;
+                }
+                string token = headers.ContainsKey("x-ailink-token") ? headers["x-ailink-token"] : "";
+                if (token.Length == 0 && headers.ContainsKey("authorization") && headers["authorization"].ToLowerInvariant().StartsWith("bearer "))
+                    token = headers["authorization"].Substring(7).Trim();
+
+                Dictionary<string, object> req = null;
+                if (len > 0)
+                {
+                    try { req = Json.Dict(Encoding.UTF8.GetString(body, 0, off)); } catch { }
+                }
+                if (req == null) req = new Dictionary<string, object>();
+
+                var resp = Dispatch(path, req, token);
+                var json = Json.To(resp);
+                var bytes = Encoding.UTF8.GetBytes(json);
+                var hdr = "HTTP/1.1 200 OK\r\nContent-Type: application/json; charset=utf-8\r\nContent-Length: " + bytes.Length + "\r\nConnection: close\r\n\r\n";
+                var hb = Encoding.ASCII.GetBytes(hdr);
+                await s.WriteAsync(hb, 0, hb.Length);
+                await s.WriteAsync(bytes, 0, bytes.Length);
+                await s.FlushAsync();
+            }
+            catch { }
+            finally { try { cli.Close(); } catch { } }
+        }
+
+        private static async Task<string> ReadHead(NetworkStream s)
+        {
+            var sb = new StringBuilder();
+            var b = new byte[1];
+            while (sb.Length < 65536)
+            {
+                int n;
+                try { n = await s.ReadAsync(b, 0, 1); } catch { return null; }
+                if (n <= 0) return sb.Length > 0 ? sb.ToString() : null;
+                sb.Append((char)b[0]);
+                if (sb.Length >= 4 && sb[sb.Length - 4] == '\r' && sb[sb.Length - 3] == '\n' && sb[sb.Length - 2] == '\r' && sb[sb.Length - 1] == '\n') break;
+            }
+            return sb.ToString();
+        }
+
+        private static Dictionary<string, object> Err(string code, string msg)
+        {
+            return new Dictionary<string, object> { { "ok", false }, { "code", code }, { "message", msg } };
+        }
+
+        private static Dictionary<string, object> Ok()
+        {
+            return new Dictionary<string, object> { { "ok", true } };
+        }
+
+        private static string S(Dictionary<string, object> d, string k) { return Json.Str(d, k, ""); }
+
+        private Dictionary<string, object> Dispatch(string path, Dictionary<string, object> req, string token)
+        {
+            var cfg = ConfigStore.Config;
+            if (path == "/api/ping") return new Dictionary<string, object> { { "ok", true }, { "app", "AILink" }, { "version", "1.0" } };
+            ClientProfile client = null;
+            bool admin = false;
+            if (token.Length > 0 && token == ConfigStore.AdminToken) admin = true;
+            else client = ConfigStore.FindClientByToken(token);
+            if (!admin && client == null) return Err("UNAUTHORIZED", "缺少或无效的 AI 客户端令牌（请求头 X-AILink-Token）");
+            string clientId = admin ? "" : client.Id;
+
+            try
+            {
+                switch (path)
+                {
+                    case "/api/ping":
+                        return new Dictionary<string, object> { { "ok", true }, { "app", "AILink" }, { "version", "V14" } };
+                    case "/api/status":
+                        {
+                            var r = Ok();
+                            var s = cfg.Safe;
+                            r["safe"] = new Dictionary<string, object> {
+                                { "globalEnabled", s.GlobalEnabled }, { "locked", s.Locked }, { "blockAll", s.BlockAll },
+                                { "emergencyBlocked", s.EmergencyBlocked }, { "blockScope", s.BlockScope }, { "reason", s.LockReason }, { "summary", SafeMode.Summary() } };
+                            r["coreRunning"] = CoreManager.Instance.Running;
+                            r["coreError"] = CoreManager.Instance.LastError;
+                            r["httpPort"] = LocalGateway.Instance.HttpPort;
+                            r["socksPort"] = LocalGateway.Instance.SocksPort;
+                            r["activeTasks"] = TaskManager.Instance.Active().Count;
+                            r["nodeCount"] = cfg.Nodes.Count;
+                            return r;
+                        }
+                    case "/api/nodes/list":
+                        {
+                            var list = new List<object>();
+                            foreach (var res in PolicyEngine.AllResources())
+                            {
+                                if (!PolicyEngine.ClientCanSee(client, res)) continue;
+                                var n = ConfigStore.FindNode(res.Id);
+                                list.Add(new Dictionary<string, object> {
+                                    { "id", res.Id }, { "name", res.Name }, { "kind", res.Kind }, { "type", n != null ? n.Type : res.Kind },
+                                    { "region", res.Region }, { "group", res.Group }, { "latencyMs", n != null ? n.LatencyMs : -1 },
+                                    { "available", res.Available } });
+                            }
+                            var r = Ok();
+                            r["nodes"] = list;
+                            r["allowSelect"] = admin || (client != null && client.AllowSelect);
+                            r["allowLatencyRefresh"] = admin || (client != null && client.AllowLatencyRefresh);
+                            return r;
+                        }
+                    case "/api/nodes/latency":
+                        {
+                            if (!admin && !client.AllowLatencyRefresh) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权刷新延迟");
+                            if (SafeMode.IsGloballyBlocked) return Err("SAFE_BLOCKED", "安全封锁期间暂停节点测速");
+                            var ids = new List<string>();
+                            object arr;
+                            if (req.TryGetValue("nodeIds", out arr) && arr is object[])
+                                foreach (var x in (object[])arr) ids.Add(Convert.ToString(x));
+                            if (ids.Count == 0) ids = PolicyEngine.AllResources().Where(x => PolicyEngine.ClientCanSee(client, x) && x.Kind == "node").Select(x => x.Id).ToList();
+                            foreach (var id in ids)
+                            {
+                                var res = PolicyEngine.FindResource(id);
+                                if (res == null || !PolicyEngine.ClientCanSee(client, res)) return Err("NODE_NOT_ALLOWED", "节点不可见: " + id);
+                            }
+                            var results = TaskRunner.TestLatency(ids);
+                            var r = Ok();
+                            var rd = new Dictionary<string, object>();
+                            foreach (var kv in results) rd[kv.Key] = kv.Value;
+                            r["results"] = rd;
+                            return r;
+                        }
+                    case "/api/route/select":
+                        {
+                            if (!admin && !client.AllowSelect) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权选择线路");
+                            string function = S(req, "function"); if (function.Length == 0) function = "fetch";
+                            string nodeId = S(req, "nodeId");
+                            var d = PolicyEngine.Evaluate(function, "", clientId, "", null);
+                            if (d.Locked) return Err("ROUTE_LOCKED", "该功能线路已锁定（安全模式或用户锁定），AI 无权更换");
+                            if (!d.Candidates.Contains(nodeId)) return Err("NODE_NOT_ALLOWED", "节点不在该功能允许范围内: " + nodeId);
+                            PolicyEngine.RecordChoice(function, nodeId, d.MemoryScope);
+                            var r = Ok(); r["function"] = function; r["nodeId"] = nodeId; r["memoryScope"] = d.MemoryScope;
+                            return r;
+                        }
+                    case "/api/task/fetch":
+                        {
+                            if (!admin && !client.AllowFetch) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权网页抓取");
+                            var fr = TaskRunner.Fetch(clientId, S(req, "function").Length > 0 ? S(req, "function") : "fetch", S(req, "projectId"), S(req, "url"), Json.Int(req, "maxBytes", 200000));
+                            if (!fr.Ok) { var e = Err(fr.Error.StartsWith("SAFE") ? "SAFE_BLOCKED" : "TASK_FAILED", fr.Error); if (fr.Task != null) e["task"] = fr.Task; return e; }
+                            var r = Ok();
+                            r["status"] = fr.Status; r["contentType"] = fr.ContentType; r["body"] = fr.Body; r["task"] = fr.Task;
+                            return r;
+                        }
+                    case "/api/task/download":
+                        {
+                            if (!admin && !client.AllowDownload) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权文件下载");
+                            var dr = TaskRunner.Download(clientId, S(req, "function").Length > 0 ? S(req, "function") : "download", S(req, "projectId"), S(req, "url"), S(req, "dest"), Json.Int(req, "resume", 0) != 0, Json.Int(req, "connections", 1));
+                            if (!dr.Ok) { var e = Err(dr.Error.StartsWith("SAFE") ? "SAFE_BLOCKED" : "TASK_FAILED", dr.Error); if (dr.Task != null) e["task"] = dr.Task; return e; }
+                            var r = Ok(); r["task"] = dr.Task; r["path"] = dr.Task.FilePath; r["bytes"] = dr.Task.Bytes;
+                            return r;
+                        }
+                    case "/api/task/http":
+                        {
+                            if (!admin && !client.AllowFetch) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权 HTTP 请求");
+                            var hs = new List<string>(); object harr;
+                            if (req.TryGetValue("headers", out harr) && harr is object[])
+                                foreach (var x in (object[])harr) hs.Add(Convert.ToString(x));
+                            var fr = TaskRunner.HttpCall(clientId, S(req, "function").Length > 0 ? S(req, "function") : "fetch", S(req, "projectId"), S(req, "url"), S(req, "method"), hs.ToArray(), S(req, "data"), S(req, "dataFile"), S(req, "cookieJar"), Json.Int(req, "maxBytes", 200000), Json.Int(req, "timeoutMs", 30000));
+                            if (!fr.Ok) { var e = Err(fr.Error.StartsWith("SAFE") ? "SAFE_BLOCKED" : "TASK_FAILED", fr.Error); if (fr.Task != null) e["task"] = fr.Task; return e; }
+                            var r = Ok();
+                            r["status"] = fr.Status; r["contentType"] = fr.ContentType; r["headers"] = fr.HeadersJson; r["body"] = fr.Body; r["task"] = fr.Task;
+                            return r;
+                        }
+                    case "/api/task/git":
+                        {
+                            if (!admin && !client.AllowGit) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权 Git 操作");
+                            var args = new List<string>();
+                            object arr;
+                            if (req.TryGetValue("args", out arr) && arr is object[])
+                                foreach (var x in (object[])arr) args.Add(Convert.ToString(x));
+                            if (args.Count == 0) return Err("BAD_REQUEST", "缺少 args");
+                            var gr = TaskRunner.Git(clientId, S(req, "projectId"), args.ToArray(), S(req, "cwd"), S(req, "url"));
+                            if (!gr.Ok) { var e = Err(gr.Error.StartsWith("SAFE") ? "SAFE_BLOCKED" : "TASK_FAILED", gr.Error); if (gr.Task != null) e["task"] = gr.Task; e["exitCode"] = gr.ExitCode; e["stderr"] = gr.StdErr; return e; }
+                            var r = Ok(); r["task"] = gr.Task; r["exitCode"] = gr.ExitCode; r["stdout"] = gr.StdOut; r["stderr"] = gr.StdErr;
+                            return r;
+                        }
+                    case "/api/task/browser":
+                        {
+                            if (!admin && !client.AllowBrowser) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权浏览器操作");
+                            var br = TaskRunner.Browser(clientId, S(req, "projectId"), S(req, "url"), S(req, "profile"), Json.Bool(req, "headless", false), S(req, "userDataDir"));
+                            if (!br.Ok) { var e = Err(br.Error.StartsWith("SAFE") ? "SAFE_BLOCKED" : "TASK_FAILED", br.Error); if (br.Task != null) e["task"] = br.Task; return e; }
+                            var r = Ok(); r["task"] = br.Task; r["debugPort"] = br.DebugPort; r["profileDir"] = br.ProfileDir;
+                            return r;
+                        }
+                    case "/api/task/browser/close":
+                        {
+                            string id = S(req, "taskId"); if (id.Length == 0) id = S(req, "id");
+                            bool closed = TaskRunner.CloseBrowser(id);
+                            var r = Ok(); r["taskId"] = id; r["closed"] = closed; return r;
+                        }
+                    case "/api/gateway/lease":
+                        {
+                            string function = S(req, "function"); if (function.Length == 0) function = "fetch";
+                            int minutes = Json.Int(req, "minutes", 30); if (minutes < 1) minutes = 1; if (minutes > 180) minutes = 180;
+                            if (!admin)
+                            {
+                                bool ok = function == "download" ? client.AllowDownload : function == "git" ? client.AllowGit : function == "browser" ? client.AllowBrowser : client.AllowFetch;
+                                if (!ok) return Err("PERMISSION_DENIED", "该 AI 客户端未被授权该功能");
+                            }
+                            string preferred = S(req, "nodeId");
+                            var d = PolicyEngine.Evaluate(function, "", clientId, S(req, "projectId"), preferred.Length > 0 ? preferred : null);
+                            if (!d.Ok) return Err("ROUTE_FAILED", d.Error);
+                            if (d.NeedsConfirm) return Err("NEEDS_CONFIRM", "该功能策略为每次询问，请在主窗口确认后再执行");
+                            if (d.Protected && d.NodeId == "direct") return Err("SAFE_MODE_NO_DIRECT", "安全模式下禁止直连");
+                            if (SafeMode.IsBlocked(null, d.NodeId)) return Err("SAFE_BLOCKED", "线路处于安全封锁状态，需在主窗口人工解锁");
+                            var target = PolicyEngine.TargetFor(d.NodeId);
+                            if (target == null) return Err("NO_ROUTE", "无法解析线路 " + d.NodeId);
+                            var rec = new TaskRecord
+                            {
+                                Kind = "gateway", Function = function, ClientId = clientId, ProjectId = S(req, "projectId"),
+                                Url = "gateway-lease", TargetHost = "", RouteMode = d.Mode,
+                                Protected = false, FixedEgress = d.FixedEgress, ExpectedIp = d.ExpectedIp, Meta = d.RuleName
+                            };
+                            var rt = TaskManager.Instance.Create(rec, target);
+                            rt.Record.State = "running"; rt.Record.StartedAt = Json.NowMs();
+                            rt.ExpiresAt = Json.NowMs() + (long)minutes * 60000L;
+                            int eph = LocalGateway.Instance.OpenEphemeral(rt.Record.Id);
+                            rt.EphemeralPort = eph;
+                            var r = Ok();
+                            r["leaseId"] = rt.Record.Id;
+                            r["httpProxy"] = "http://" + rt.Record.Id + ":" + rt.Pass + "@127.0.0.1:" + LocalGateway.Instance.HttpPort;
+                            r["socks5Proxy"] = "socks5h://" + rt.Record.Id + ":" + rt.Pass + "@127.0.0.1:" + LocalGateway.Instance.SocksPort;
+                            r["loopbackHttpProxy"] = "http://127.0.0.1:" + eph;
+                            r["nodeId"] = rt.Record.NodeId; r["function"] = function; r["expiresAt"] = rt.ExpiresAt; r["minutes"] = minutes;
+                            var _lease = rt; int _mins = minutes;
+                            Task.Run(async () => { try { await Task.Delay(_mins * 60000 + 500); var cur = TaskManager.Instance.Find(_lease.Record.Id); if (cur != null) TaskManager.Instance.Finish(cur, "done", "lease expired"); } catch { } });
+                            return r;
+                        }
+                    case "/api/gateway/release":
+                        {
+                            string id = S(req, "leaseId"); if (id.Length == 0) id = S(req, "id");
+                            var rt = TaskManager.Instance.Find(id);
+                            if (rt == null || rt.Record == null || rt.Record.Kind != "gateway") return Err("NOT_FOUND", "租约不存在或已过期");
+                            TaskManager.Instance.Finish(rt, "done", "released");
+                            var r = Ok(); r["leaseId"] = id; return r;
+                        }
+                    case "/api/task/list":
+                        {
+                            var list = cfg.Tasks.AsEnumerable().Reverse().Take(Json.Int(req, "limit", 50)).ToList();
+                            var r = Ok(); r["tasks"] = list; return r;
+                        }
+                    case "/api/task/cancel":
+                        {
+                            string id = S(req, "id");
+                            var rt = TaskManager.Instance.Find(id);
+                            if (rt == null) return Err("NOT_FOUND", "任务不存在或已结束");
+                            TaskManager.Instance.Cancel(id);
+                            var r = Ok(); r["id"] = id; return r;
+                        }
+                    case "/api/logs":
+                        {
+                            var list = cfg.Logs.AsEnumerable().Reverse().Take(Json.Int(req, "limit", 100)).ToList();
+                            var r = Ok(); r["logs"] = list; return r;
+                        }
+                    case "/api/route/info":
+                        {
+                            string function = S(req, "function"); if (function.Length == 0) function = "fetch";
+                            var d = PolicyEngine.Evaluate(function, S(req, "host"), clientId, S(req, "projectId"), null);
+                            var r = Ok();
+                            r["mode"] = d.Mode; r["nodeId"] = d.NodeId; r["locked"] = d.Locked; r["protected"] = d.Protected;
+                            r["rule"] = d.RuleName; r["candidates"] = d.Candidates; r["memoryScope"] = d.MemoryScope;
+                            r["fixedEgress"] = d.FixedEgress; r["error"] = d.Error;
+                            return r;
+                        }
+                    default:
+                        return Err("NOT_FOUND", "未知接口: " + path);
+                }
+            }
+            catch (Exception ex)
+            {
+                ConfigStore.Log("control", "接口异常 " + path + ": " + ex.Message, "error");
+                return Err("INTERNAL_ERROR", ex.Message);
+            }
+        }
+    }
+}

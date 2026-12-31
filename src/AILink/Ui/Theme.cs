@@ -1,1 +1,98 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uRHJhd2luZzsKdXNpbmcgU3lzdGVtLldpbmRvd3MuRm9ybXM7CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgVGhlbWUKICAgIHsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IENvbG9yIEJnID0gQ29sb3IuRnJvbUFyZ2IoMjAsIDIyLCAyNik7CiAgICAgICAgcHVibGljIHN0YXRpYyByZWFkb25seSBDb2xvciBQYW5lbEJnID0gQ29sb3IuRnJvbUFyZ2IoMjgsIDMxLCAzNik7CiAgICAgICAgcHVibGljIHN0YXRpYyByZWFkb25seSBDb2xvciBDYXJkID0gQ29sb3IuRnJvbUFyZ2IoMzQsIDM4LCA0NSk7CiAgICAgICAgcHVibGljIHN0YXRpYyByZWFkb25seSBDb2xvciBJbnB1dCA9IENvbG9yLkZyb21BcmdiKDQyLCA0NywgNTYpOwogICAgICAgIHB1YmxpYyBzdGF0aWMgcmVhZG9ubHkgQ29sb3IgQWNjZW50ID0gQ29sb3IuRnJvbUFyZ2IoNzYsIDE0MSwgMjU1KTsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IENvbG9yIFRleHQgPSBDb2xvci5Gcm9tQXJnYigyMzAsIDIzMiwgMjM1KTsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IENvbG9yIE11dGVkID0gQ29sb3IuRnJvbUFyZ2IoMTM5LCAxNDcsIDE2MSk7CiAgICAgICAgcHVibGljIHN0YXRpYyByZWFkb25seSBDb2xvciBHb29kID0gQ29sb3IuRnJvbUFyZ2IoNjEsIDIyMCwgMTMyKTsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IENvbG9yIFdhcm4gPSBDb2xvci5Gcm9tQXJnYigyNTUsIDE3NiwgMzIpOwogICAgICAgIHB1YmxpYyBzdGF0aWMgcmVhZG9ubHkgQ29sb3IgQmFkID0gQ29sb3IuRnJvbUFyZ2IoMjU1LCA5MiwgOTIpOwogICAgICAgIHB1YmxpYyBzdGF0aWMgcmVhZG9ubHkgRm9udCBGID0gbmV3IEZvbnQoIk1pY3Jvc29mdCBZYUhlaSBVSSIsIDlmKTsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IEZvbnQgRkIgPSBuZXcgRm9udCgiTWljcm9zb2Z0IFlhSGVpIFVJIiwgOWYsIEZvbnRTdHlsZS5Cb2xkKTsKICAgICAgICBwdWJsaWMgc3RhdGljIHJlYWRvbmx5IEZvbnQgRlRpdGxlID0gbmV3IEZvbnQoIk1pY3Jvc29mdCBZYUhlaSBVSSIsIDEzZiwgRm9udFN0eWxlLkJvbGQpOwogICAgICAgIHB1YmxpYyBzdGF0aWMgcmVhZG9ubHkgRm9udCBGU21hbGwgPSBuZXcgRm9udCgiTWljcm9zb2Z0IFlhSGVpIFVJIiwgOC41Zik7CgogICAgICAgIHB1YmxpYyBzdGF0aWMgTGFiZWwgTChzdHJpbmcgdGV4dCwgQ29sb3I/IGNvbG9yID0gbnVsbCwgRm9udCBmb250ID0gbnVsbCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBuZXcgTGFiZWwgeyBUZXh0ID0gdGV4dCwgRm9yZUNvbG9yID0gY29sb3IgPz8gVGV4dCwgRm9udCA9IGZvbnQgPz8gRiwgQXV0b1NpemUgPSB0cnVlLCBCYWNrQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudCB9OwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBCdXR0b24gQihzdHJpbmcgdGV4dCwgRXZlbnRIYW5kbGVyIG9uQ2xpY2ssIENvbG9yPyBiZyA9IG51bGwsIENvbG9yPyBmZyA9IG51bGwsIGludCB3ID0gMCkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBiID0gbmV3IEJ1dHRvbgogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBUZXh0ID0gdGV4dCwgRmxhdFN0eWxlID0gRmxhdFN0eWxlLkZsYXQsIEJhY2tDb2xvciA9IGJnID8/IENhcmQsIEZvcmVDb2xvciA9IGZnID8/IFRleHQsCiAgICAgICAgICAgICAgICBGb250ID0gRiwgQ3Vyc29yID0gQ3Vyc29ycy5IYW5kLCBBdXRvU2l6ZSA9IHcgPT0gMCwgUGFkZGluZyA9IG5ldyBQYWRkaW5nKDgsIDMsIDgsIDMpLAogICAgICAgICAgICAgICAgVGFiU3RvcCA9IGZhbHNlCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGIuRmxhdEFwcGVhcmFuY2UuQm9yZGVyU2l6ZSA9IDE7CiAgICAgICAgICAgIGIuRmxhdEFwcGVhcmFuY2UuQm9yZGVyQ29sb3IgPSBDb2xvci5Gcm9tQXJnYig2MCwgNjYsIDc4KTsKICAgICAgICAgICAgaWYgKHcgPiAwKSB7IGIuV2lkdGggPSB3OyBiLkF1dG9TaXplID0gZmFsc2U7IGIuSGVpZ2h0ID0gMzA7IH0KICAgICAgICAgICAgaWYgKG9uQ2xpY2sgIT0gbnVsbCkgYi5DbGljayArPSBvbkNsaWNrOwogICAgICAgICAgICByZXR1cm4gYjsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgVGV4dEJveCBUKHN0cmluZyB2YWx1ZSA9ICIiLCBpbnQgdyA9IDMyMCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBuZXcgVGV4dEJveCB7IFRleHQgPSB2YWx1ZSA/PyAiIiwgV2lkdGggPSB3LCBCYWNrQ29sb3IgPSBJbnB1dCwgRm9yZUNvbG9yID0gVGV4dCwgQm9yZGVyU3R5bGUgPSBCb3JkZXJTdHlsZS5GaXhlZFNpbmdsZSwgRm9udCA9IEYgfTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgQ29tYm9Cb3ggQyhzdHJpbmdbXSBpdGVtcywgc3RyaW5nIHNlbGVjdGVkID0gbnVsbCwgaW50IHcgPSAxODApCiAgICAgICAgewogICAgICAgICAgICB2YXIgYyA9IG5ldyBDb21ib0JveCB7IERyb3BEb3duU3R5bGUgPSBDb21ib0JveFN0eWxlLkRyb3BEb3duTGlzdCwgV2lkdGggPSB3LCBCYWNrQ29sb3IgPSBJbnB1dCwgRm9yZUNvbG9yID0gVGV4dCwgRm9udCA9IEYsIEZsYXRTdHlsZSA9IEZsYXRTdHlsZS5GbGF0IH07CiAgICAgICAgICAgIGMuSXRlbXMuQWRkUmFuZ2UoaXRlbXMpOwogICAgICAgICAgICBpZiAoc2VsZWN0ZWQgIT0gbnVsbCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaW50IGkgPSBjLkl0ZW1zLkluZGV4T2Yoc2VsZWN0ZWQpOwogICAgICAgICAgICAgICAgaWYgKGkgPj0gMCkgYy5TZWxlY3RlZEluZGV4ID0gaTsgZWxzZSBpZiAoYy5JdGVtcy5Db3VudCA+IDApIGMuU2VsZWN0ZWRJbmRleCA9IDA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSBpZiAoYy5JdGVtcy5Db3VudCA+IDApIGMuU2VsZWN0ZWRJbmRleCA9IDA7CiAgICAgICAgICAgIHJldHVybiBjOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBDaGVja0JveCBDaGsoc3RyaW5nIHRleHQsIGJvb2wgdmFsdWUpCiAgICAgICAgewogICAgICAgICAgICB2YXIgYyA9IG5ldyBUaGVtZUNoZWNrQm94IHsgVGV4dCA9IHRleHQsIENoZWNrZWQgPSB2YWx1ZSB9OwogICAgICAgICAgICBjLkZpdFRleHQoKTsKICAgICAgICAgICAgcmV0dXJuIGM7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIERhdGFHcmlkVmlldyBHKHBhcmFtcyBzdHJpbmdbXSBjb2xzKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGcgPSBuZXcgRGF0YUdyaWRWaWV3CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIERvY2sgPSBEb2NrU3R5bGUuRmlsbCwgQmFja2dyb3VuZENvbG9yID0gUGFuZWxCZywgQm9yZGVyU3R5bGUgPSBCb3JkZXJTdHlsZS5Ob25lLAogICAgICAgICAgICAgICAgRW5hYmxlSGVhZGVyc1Zpc3VhbFN0eWxlcyA9IGZhbHNlLCBSb3dIZWFkZXJzVmlzaWJsZSA9IGZhbHNlLCBBbGxvd1VzZXJUb0FkZFJvd3MgPSBmYWxzZSwKICAgICAgICAgICAgICAgIEFsbG93VXNlclRvRGVsZXRlUm93cyA9IGZhbHNlLCBSZWFkT25seSA9IHRydWUsIFNlbGVjdGlvbk1vZGUgPSBEYXRhR3JpZFZpZXdTZWxlY3Rpb25Nb2RlLkZ1bGxSb3dTZWxlY3QsCiAgICAgICAgICAgICAgICBNdWx0aVNlbGVjdCA9IGZhbHNlLCBBdXRvU2l6ZUNvbHVtbnNNb2RlID0gRGF0YUdyaWRWaWV3QXV0b1NpemVDb2x1bW5zTW9kZS5GaWxsLAogICAgICAgICAgICAgICAgQ29sdW1uSGVhZGVyc0hlaWdodFNpemVNb2RlID0gRGF0YUdyaWRWaWV3Q29sdW1uSGVhZGVyc0hlaWdodFNpemVNb2RlLkRpc2FibGVSZXNpemluZywKICAgICAgICAgICAgICAgIENvbHVtbkhlYWRlcnNIZWlnaHQgPSAzMiwgUm93VGVtcGxhdGUgPSB7IEhlaWdodCA9IDI4IH0sIEZvbnQgPSBGLCBHcmlkQ29sb3IgPSBDb2xvci5Gcm9tQXJnYig0OCwgNTMsIDYyKQogICAgICAgICAgICB9OwogICAgICAgICAgICBnLkNvbHVtbkhlYWRlcnNEZWZhdWx0Q2VsbFN0eWxlLkJhY2tDb2xvciA9IENhcmQ7CiAgICAgICAgICAgIGcuQ29sdW1uSGVhZGVyc0RlZmF1bHRDZWxsU3R5bGUuRm9yZUNvbG9yID0gTXV0ZWQ7CiAgICAgICAgICAgIGcuQ29sdW1uSGVhZGVyc0RlZmF1bHRDZWxsU3R5bGUuRm9udCA9IEZCOwogICAgICAgICAgICBnLkNvbHVtbkhlYWRlcnNEZWZhdWx0Q2VsbFN0eWxlLlNlbGVjdGlvbkJhY2tDb2xvciA9IENhcmQ7CiAgICAgICAgICAgIGcuRGVmYXVsdENlbGxTdHlsZS5CYWNrQ29sb3IgPSBQYW5lbEJnOwogICAgICAgICAgICBnLkRlZmF1bHRDZWxsU3R5bGUuRm9yZUNvbG9yID0gVGV4dDsKICAgICAgICAgICAgZy5EZWZhdWx0Q2VsbFN0eWxlLlNlbGVjdGlvbkJhY2tDb2xvciA9IENvbG9yLkZyb21BcmdiKDQ1LCA3MiwgMTI4KTsKICAgICAgICAgICAgZy5EZWZhdWx0Q2VsbFN0eWxlLlNlbGVjdGlvbkZvcmVDb2xvciA9IFRleHQ7CiAgICAgICAgICAgIGcuRW5hYmxlSGVhZGVyc1Zpc3VhbFN0eWxlcyA9IGZhbHNlOwogICAgICAgICAgICBmb3JlYWNoICh2YXIgYyBpbiBjb2xzKSBnLkNvbHVtbnMuQWRkKGMsIGMpOwogICAgICAgICAgICByZXR1cm4gZzsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgUGFuZWwgQ2FyZFBhbmVsKGludCB3LCBpbnQgaCkKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiBuZXcgUGFuZWwgeyBXaWR0aCA9IHcsIEhlaWdodCA9IGgsIEJhY2tDb2xvciA9IENhcmQsIFBhZGRpbmcgPSBuZXcgUGFkZGluZygxMikgfTsKICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace AILink
+{
+    public static class Theme
+    {
+        public static readonly Color Bg = Color.FromArgb(20, 22, 26);
+        public static readonly Color PanelBg = Color.FromArgb(28, 31, 36);
+        public static readonly Color Card = Color.FromArgb(34, 38, 45);
+        public static readonly Color Input = Color.FromArgb(42, 47, 56);
+        public static readonly Color Accent = Color.FromArgb(76, 141, 255);
+        public static readonly Color Text = Color.FromArgb(230, 232, 235);
+        public static readonly Color Muted = Color.FromArgb(139, 147, 161);
+        public static readonly Color Good = Color.FromArgb(61, 220, 132);
+        public static readonly Color Warn = Color.FromArgb(255, 176, 32);
+        public static readonly Color Bad = Color.FromArgb(255, 92, 92);
+        public static readonly Font F = new Font("Microsoft YaHei UI", 9f);
+        public static readonly Font FB = new Font("Microsoft YaHei UI", 9f, FontStyle.Bold);
+        public static readonly Font FTitle = new Font("Microsoft YaHei UI", 13f, FontStyle.Bold);
+        public static readonly Font FSmall = new Font("Microsoft YaHei UI", 8.5f);
+
+        public static Label L(string text, Color? color = null, Font font = null)
+        {
+            return new Label { Text = text, ForeColor = color ?? Text, Font = font ?? F, AutoSize = true, BackColor = Color.Transparent };
+        }
+
+        public static Button B(string text, EventHandler onClick, Color? bg = null, Color? fg = null, int w = 0)
+        {
+            var b = new Button
+            {
+                Text = text, FlatStyle = FlatStyle.Flat, BackColor = bg ?? Card, ForeColor = fg ?? Text,
+                Font = F, Cursor = Cursors.Hand, AutoSize = w == 0, Padding = new Padding(8, 3, 8, 3),
+                TabStop = false
+            };
+            b.FlatAppearance.BorderSize = 1;
+            b.FlatAppearance.BorderColor = Color.FromArgb(60, 66, 78);
+            if (w > 0) { b.Width = w; b.AutoSize = false; b.Height = 30; }
+            if (onClick != null) b.Click += onClick;
+            return b;
+        }
+
+        public static TextBox T(string value = "", int w = 320)
+        {
+            return new TextBox { Text = value ?? "", Width = w, BackColor = Input, ForeColor = Text, BorderStyle = BorderStyle.FixedSingle, Font = F };
+        }
+
+        public static ComboBox C(string[] items, string selected = null, int w = 180)
+        {
+            var c = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Width = w, BackColor = Input, ForeColor = Text, Font = F, FlatStyle = FlatStyle.Flat };
+            c.Items.AddRange(items);
+            if (selected != null)
+            {
+                int i = c.Items.IndexOf(selected);
+                if (i >= 0) c.SelectedIndex = i; else if (c.Items.Count > 0) c.SelectedIndex = 0;
+            }
+            else if (c.Items.Count > 0) c.SelectedIndex = 0;
+            return c;
+        }
+
+        public static CheckBox Chk(string text, bool value)
+        {
+            var c = new ThemeCheckBox { Text = text, Checked = value };
+            c.FitText();
+            return c;
+        }
+
+        public static DataGridView G(params string[] cols)
+        {
+            var g = new DataGridView
+            {
+                Dock = DockStyle.Fill, BackgroundColor = PanelBg, BorderStyle = BorderStyle.None,
+                EnableHeadersVisualStyles = false, RowHeadersVisible = false, AllowUserToAddRows = false,
+                AllowUserToDeleteRows = false, ReadOnly = true, SelectionMode = DataGridViewSelectionMode.FullRowSelect,
+                MultiSelect = false, AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
+                ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing,
+                ColumnHeadersHeight = 32, RowTemplate = { Height = 28 }, Font = F, GridColor = Color.FromArgb(48, 53, 62)
+            };
+            g.ColumnHeadersDefaultCellStyle.BackColor = Card;
+            g.ColumnHeadersDefaultCellStyle.ForeColor = Muted;
+            g.ColumnHeadersDefaultCellStyle.Font = FB;
+            g.ColumnHeadersDefaultCellStyle.SelectionBackColor = Card;
+            g.DefaultCellStyle.BackColor = PanelBg;
+            g.DefaultCellStyle.ForeColor = Text;
+            g.DefaultCellStyle.SelectionBackColor = Color.FromArgb(45, 72, 128);
+            g.DefaultCellStyle.SelectionForeColor = Text;
+            g.EnableHeadersVisualStyles = false;
+            foreach (var c in cols) g.Columns.Add(c, c);
+            return g;
+        }
+
+        public static Panel CardPanel(int w, int h)
+        {
+            return new Panel { Width = w, Height = h, BackColor = Card, Padding = new Padding(12) };
+        }
+    }
+}

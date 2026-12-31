@@ -1,1 +1,101 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkxpbnE7CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIHB1YmxpYyBjbGFzcyBUYXNrUnVudGltZQogICAgewogICAgICAgIHB1YmxpYyBUYXNrUmVjb3JkIFJlY29yZDsKICAgICAgICBwdWJsaWMgUm91dGVUYXJnZXQgVGFyZ2V0OwogICAgICAgIHB1YmxpYyBTeXN0ZW0uVGhyZWFkaW5nLkNhbmNlbGxhdGlvblRva2VuU291cmNlIEN0cyA9IG5ldyBTeXN0ZW0uVGhyZWFkaW5nLkNhbmNlbGxhdGlvblRva2VuU291cmNlKCk7CiAgICAgICAgcHVibGljIHN0cmluZyBQYXNzID0gIiI7CiAgICAgICAgcHVibGljIGludCBFcGhlbWVyYWxQb3J0ID0gMDsKICAgICAgICBwdWJsaWMgdm9sYXRpbGUgYm9vbCBDYW5jZWxSZXF1ZXN0ZWQgPSBmYWxzZTsKICAgICAgICBwdWJsaWMgbG9uZyBFeHBpcmVzQXQgPSAwOwogICAgfQoKICAgIHB1YmxpYyBjbGFzcyBUYXNrTWFuYWdlcgogICAgewogICAgICAgIHB1YmxpYyBzdGF0aWMgVGFza01hbmFnZXIgSW5zdGFuY2UgeyBnZXQ7IH0gPSBuZXcgVGFza01hbmFnZXIoKTsKICAgICAgICBwcml2YXRlIHJlYWRvbmx5IERpY3Rpb25hcnk8c3RyaW5nLCBUYXNrUnVudGltZT4gX2FjdGl2ZSA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgVGFza1J1bnRpbWU+KCk7CiAgICAgICAgcHJpdmF0ZSByZWFkb25seSBvYmplY3QgX2dhdGUgPSBuZXcgb2JqZWN0KCk7CiAgICAgICAgcHVibGljIGV2ZW50IEFjdGlvbiBDaGFuZ2VkOwoKICAgICAgICBwdWJsaWMgVGFza1J1bnRpbWUgQ3JlYXRlKFRhc2tSZWNvcmQgcmVjLCBSb3V0ZVRhcmdldCB0YXJnZXQpCiAgICAgICAgewogICAgICAgICAgICByZWMuSWQgPSAidF8iICsgSnNvbi5SYW5kb21IZXgoNSk7CiAgICAgICAgICAgIHJlYy5DcmVhdGVkQXQgPSBKc29uLk5vd01zKCk7CiAgICAgICAgICAgIHJlYy5TdGF0ZSA9ICJwZW5kaW5nIjsKICAgICAgICAgICAgaWYgKHRhcmdldCAhPSBudWxsKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpZiAodGFyZ2V0LktpbmQgPT0gIm5vZGUiKSByZWMuTm9kZUlkID0gdGFyZ2V0Lk5vZGVJZDsKICAgICAgICAgICAgICAgIGVsc2UgaWYgKHRhcmdldC5LaW5kID09ICJwcm94eSIpIHJlYy5Ob2RlSWQgPSB0YXJnZXQuUHJveHlJZDsKICAgICAgICAgICAgICAgIGVsc2UgcmVjLk5vZGVJZCA9ICJkaXJlY3QiOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhciBydCA9IG5ldyBUYXNrUnVudGltZSB7IFJlY29yZCA9IHJlYywgVGFyZ2V0ID0gdGFyZ2V0ID8/IG5ldyBSb3V0ZVRhcmdldCB7IEtpbmQgPSAiZGlyZWN0IiB9LCBQYXNzID0gSnNvbi5SYW5kb21IZXgoMTIpIH07CiAgICAgICAgICAgIGxvY2sgKF9nYXRlKSB7IF9hY3RpdmVbcmVjLklkXSA9IHJ0OyB9CiAgICAgICAgICAgIENvbmZpZ1N0b3JlLkNvbmZpZy5UYXNrcy5BZGQocmVjKTsKICAgICAgICAgICAgaWYgKENvbmZpZ1N0b3JlLkNvbmZpZy5UYXNrcy5Db3VudCA+IDMwMCkKICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLkNvbmZpZy5UYXNrcy5SZW1vdmVSYW5nZSgwLCBDb25maWdTdG9yZS5Db25maWcuVGFza3MuQ291bnQgLSAzMDApOwogICAgICAgICAgICB2YXIgaCA9IENoYW5nZWQ7IGlmIChoICE9IG51bGwpIGgoKTsKICAgICAgICAgICAgcmV0dXJuIHJ0OwogICAgICAgIH0KCiAgICAgICAgcHVibGljIFRhc2tSdW50aW1lIEZpbmRCeUNyZWRzKHN0cmluZyB1c2VyLCBzdHJpbmcgcGFzcykKICAgICAgICB7CiAgICAgICAgICAgIGxvY2sgKF9nYXRlKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBUYXNrUnVudGltZSBydDsKICAgICAgICAgICAgICAgIGlmICh1c2VyICE9IG51bGwgJiYgX2FjdGl2ZS5UcnlHZXRWYWx1ZSh1c2VyLCBvdXQgcnQpICYmIHJ0LlBhc3MgPT0gcGFzcykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpZiAocnQuRXhwaXJlc0F0ID4gMCAmJiBydC5FeHBpcmVzQXQgPD0gSnNvbi5Ob3dNcygpKSByZXR1cm4gbnVsbDsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gcnQ7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIFRhc2tSdW50aW1lIEZpbmQoc3RyaW5nIGlkKQogICAgICAgIHsKICAgICAgICAgICAgbG9jayAoX2dhdGUpIHsgVGFza1J1bnRpbWUgcnQ7IHJldHVybiBpZCAhPSBudWxsICYmIF9hY3RpdmUuVHJ5R2V0VmFsdWUoaWQsIG91dCBydCkgPyBydCA6IG51bGw7IH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBMaXN0PFRhc2tSdW50aW1lPiBBY3RpdmUoKQogICAgICAgIHsKICAgICAgICAgICAgbG9jayAoX2dhdGUpIHJldHVybiBfYWN0aXZlLlZhbHVlcy5Ub0xpc3QoKTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyB2b2lkIEZpbmlzaChUYXNrUnVudGltZSBydCwgc3RyaW5nIHN0YXRlLCBzdHJpbmcgZXJyb3IpCiAgICAgICAgewogICAgICAgICAgICBpZiAocnQgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgICAgICBydC5SZWNvcmQuU3RhdGUgPSBzdGF0ZTsKICAgICAgICAgICAgcnQuUmVjb3JkLkVycm9yID0gZXJyb3IgPz8gIiI7CiAgICAgICAgICAgIHJ0LlJlY29yZC5GaW5pc2hlZEF0ID0gSnNvbi5Ob3dNcygpOwogICAgICAgICAgICBpZiAocnQuRXBoZW1lcmFsUG9ydCA+IDApIHsgTG9jYWxHYXRld2F5Lkluc3RhbmNlLkNsb3NlRXBoZW1lcmFsKHJ0LkVwaGVtZXJhbFBvcnQpOyBydC5FcGhlbWVyYWxQb3J0ID0gMDsgfQogICAgICAgICAgICBsb2NrIChfZ2F0ZSkgeyBfYWN0aXZlLlJlbW92ZShydC5SZWNvcmQuSWQpOyB9CiAgICAgICAgICAgIENvbmZpZ1N0b3JlLkxvZygidGFzayIsIHJ0LlJlY29yZC5LaW5kICsgIiAiICsgcnQuUmVjb3JkLlN0YXRlICsgKHN0cmluZy5Jc051bGxPckVtcHR5KGVycm9yKSA/ICIiIDogIjogIiArIGVycm9yKSwgc3RhdGUgPT0gImRvbmUiID8gImluZm8iIDogIndhcm4iKTsKICAgICAgICAgICAgdHJ5IHsgQ29uZmlnU3RvcmUuU2F2ZSgpOyB9IGNhdGNoIHsgfQogICAgICAgICAgICB2YXIgaCA9IENoYW5nZWQ7IGlmIChoICE9IG51bGwpIGgoKTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyB2b2lkIE9uVXBzdHJlYW1GYWlsdXJlKFRhc2tSdW50aW1lIHJ0LCBzdHJpbmcgZXJyb3IpCiAgICAgICAgewogICAgICAgICAgICBpZiAocnQgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgICAgICBpZiAocnQuUmVjb3JkICE9IG51bGwgJiYgcnQuUmVjb3JkLktpbmQgPT0gImdhdGV3YXkiKSB7IHJ0LlJlY29yZC5FcnJvciA9IGVycm9yOyByZXR1cm47IH0KICAgICAgICAgICAgaWYgKHJ0LlJlY29yZC5Qcm90ZWN0ZWQgJiYgIXJ0LlJlY29yZC5GaXhlZEVncmVzcyAmJiAhU2FmZU1vZGUuSXNCbG9ja2VkKHJ0LlJlY29yZC5JZCwgcnQuUmVjb3JkLk5vZGVJZCkpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIFNhZmVNb2RlLlRyaWdnZXIoIuS7u+WKoSAiICsgcnQuUmVjb3JkLklkICsgIiDnur/ot6/kuK3mlq06ICIgKyBlcnJvciwgcnQuUmVjb3JkLklkLCBydC5SZWNvcmQuTm9kZUlkKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBydC5SZWNvcmQuRXJyb3IgPSBlcnJvcjsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyB2b2lkIENhbmNlbChzdHJpbmcgdGFza0lkKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHJ0ID0gRmluZCh0YXNrSWQpOwogICAgICAgICAgICBpZiAocnQgPT0gbnVsbCkgcmV0dXJuOwogICAgICAgICAgICBydC5DYW5jZWxSZXF1ZXN0ZWQgPSB0cnVlOwogICAgICAgICAgICB0cnkgeyBydC5DdHMuQ2FuY2VsKCk7IH0gY2F0Y2ggeyB9CiAgICAgICAgfQogICAgfQp9Cg==
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace AILink
+{
+    public class TaskRuntime
+    {
+        public TaskRecord Record;
+        public RouteTarget Target;
+        public System.Threading.CancellationTokenSource Cts = new System.Threading.CancellationTokenSource();
+        public string Pass = "";
+        public int EphemeralPort = 0;
+        public volatile bool CancelRequested = false;
+        public long ExpiresAt = 0;
+    }
+
+    public class TaskManager
+    {
+        public static TaskManager Instance { get; } = new TaskManager();
+        private readonly Dictionary<string, TaskRuntime> _active = new Dictionary<string, TaskRuntime>();
+        private readonly object _gate = new object();
+        public event Action Changed;
+
+        public TaskRuntime Create(TaskRecord rec, RouteTarget target)
+        {
+            rec.Id = "t_" + Json.RandomHex(5);
+            rec.CreatedAt = Json.NowMs();
+            rec.State = "pending";
+            if (target != null)
+            {
+                if (target.Kind == "node") rec.NodeId = target.NodeId;
+                else if (target.Kind == "proxy") rec.NodeId = target.ProxyId;
+                else rec.NodeId = "direct";
+            }
+            var rt = new TaskRuntime { Record = rec, Target = target ?? new RouteTarget { Kind = "direct" }, Pass = Json.RandomHex(12) };
+            lock (_gate) { _active[rec.Id] = rt; }
+            ConfigStore.Config.Tasks.Add(rec);
+            if (ConfigStore.Config.Tasks.Count > 300)
+                ConfigStore.Config.Tasks.RemoveRange(0, ConfigStore.Config.Tasks.Count - 300);
+            var h = Changed; if (h != null) h();
+            return rt;
+        }
+
+        public TaskRuntime FindByCreds(string user, string pass)
+        {
+            lock (_gate)
+            {
+                TaskRuntime rt;
+                if (user != null && _active.TryGetValue(user, out rt) && rt.Pass == pass)
+                {
+                    if (rt.ExpiresAt > 0 && rt.ExpiresAt <= Json.NowMs()) return null;
+                    return rt;
+                }
+                return null;
+            }
+        }
+
+        public TaskRuntime Find(string id)
+        {
+            lock (_gate) { TaskRuntime rt; return id != null && _active.TryGetValue(id, out rt) ? rt : null; }
+        }
+
+        public List<TaskRuntime> Active()
+        {
+            lock (_gate) return _active.Values.ToList();
+        }
+
+        public void Finish(TaskRuntime rt, string state, string error)
+        {
+            if (rt == null) return;
+            rt.Record.State = state;
+            rt.Record.Error = error ?? "";
+            rt.Record.FinishedAt = Json.NowMs();
+            if (rt.EphemeralPort > 0) { LocalGateway.Instance.CloseEphemeral(rt.EphemeralPort); rt.EphemeralPort = 0; }
+            lock (_gate) { _active.Remove(rt.Record.Id); }
+            ConfigStore.Log("task", rt.Record.Kind + " " + rt.Record.State + (string.IsNullOrEmpty(error) ? "" : ": " + error), state == "done" ? "info" : "warn");
+            try { ConfigStore.Save(); } catch { }
+            var h = Changed; if (h != null) h();
+        }
+
+        public void OnUpstreamFailure(TaskRuntime rt, string error)
+        {
+            if (rt == null) return;
+            if (rt.Record != null && rt.Record.Kind == "gateway") { rt.Record.Error = error; return; }
+            if (rt.Record.Protected && !rt.Record.FixedEgress && !SafeMode.IsBlocked(rt.Record.Id, rt.Record.NodeId))
+            {
+                SafeMode.Trigger("任务 " + rt.Record.Id + " 线路中断: " + error, rt.Record.Id, rt.Record.NodeId);
+            }
+            rt.Record.Error = error;
+        }
+
+        public void Cancel(string taskId)
+        {
+            var rt = Find(taskId);
+            if (rt == null) return;
+            rt.CancelRequested = true;
+            try { rt.Cts.Cancel(); } catch { }
+        }
+    }
+}

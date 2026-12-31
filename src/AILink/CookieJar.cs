@@ -1,1 +1,93 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLklPOwp1c2luZyBTeXN0ZW0uTGlucTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIFN5c3RlbS5UZXh0LlJlZ3VsYXJFeHByZXNzaW9uczsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgcHVibGljIGNsYXNzIENvb2tpZUl0ZW0KICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIERvbWFpbiB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBOYW1lIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFZhbHVlIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgIH0KCiAgICAvLy8gPHN1bW1hcnk+VjE0OiBzaW1wbGUgcGVyc2lzdGVudCBjb29raWUgamFyIGZvciBjbGkgaHR0cCAvIHVwbG9hZCAocGVyIG5hbWVkIGphciwgc3RvcmVkIHVuZGVyIGRhdGFcY29va2llcykuPC9zdW1tYXJ5PgogICAgcHVibGljIHN0YXRpYyBjbGFzcyBDb29raWVKYXIKICAgIHsKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBEaXIgeyBnZXQgeyB0cnkgeyByZXR1cm4gUGF0aC5Db21iaW5lKEFwcFBhdGhzLkRhdGFEaXIsICJjb29raWVzIik7IH0gY2F0Y2ggeyByZXR1cm4gIiI7IH0gfSB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHN0cmluZyBQYXRoRm9yKHN0cmluZyBuYW1lKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHNhZmUgPSBSZWdleC5SZXBsYWNlKG5hbWUgPz8gImRlZmF1bHQiLCAiW15BLVphLXowLTlfLi1dIiwgIl8iKTsKICAgICAgICAgICAgaWYgKHNhZmUuTGVuZ3RoID09IDApIHNhZmUgPSAiZGVmYXVsdCI7CiAgICAgICAgICAgIHJldHVybiBQYXRoLkNvbWJpbmUoRGlyLCBzYWZlICsgIi5qc29uIik7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBMaXN0PENvb2tpZUl0ZW0+IExvYWRSYXcoc3RyaW5nIG5hbWUpCiAgICAgICAgewogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIHAgPSBQYXRoRm9yKG5hbWUpOwogICAgICAgICAgICAgICAgaWYgKEZpbGUuRXhpc3RzKHApKSB7IHZhciBsID0gSnNvbi5Gcm9tPExpc3Q8Q29va2llSXRlbT4+KEZpbGUuUmVhZEFsbFRleHQocCwgRW5jb2RpbmcuVVRGOCkpOyBpZiAobCAhPSBudWxsKSByZXR1cm4gbDsgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgICAgICByZXR1cm4gbmV3IExpc3Q8Q29va2llSXRlbT4oKTsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHZvaWQgU2F2ZVJhdyhzdHJpbmcgbmFtZSwgTGlzdDxDb29raWVJdGVtPiBsaXN0KQogICAgICAgIHsKICAgICAgICAgICAgdHJ5IHsgRGlyZWN0b3J5LkNyZWF0ZURpcmVjdG9yeShEaXIpOyBGaWxlLldyaXRlQWxsVGV4dChQYXRoRm9yKG5hbWUpLCBKc29uLlRvKGxpc3QpLCBuZXcgVVRGOEVuY29kaW5nKGZhbHNlKSk7IH0gY2F0Y2ggeyB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBib29sIERvbWFpbk1hdGNoKHN0cmluZyBob3N0LCBzdHJpbmcgZG9tYWluKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KGhvc3QpIHx8IHN0cmluZy5Jc051bGxPckVtcHR5KGRvbWFpbikpIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgaG9zdCA9IGhvc3QuVG9Mb3dlckludmFyaWFudCgpLlRyaW1FbmQoJy4nKTsKICAgICAgICAgICAgdmFyIGQgPSBkb21haW4uVG9Mb3dlckludmFyaWFudCgpLlRyaW0oKS5UcmltU3RhcnQoJy4nKTsKICAgICAgICAgICAgaWYgKGQuTGVuZ3RoID09IDApIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgcmV0dXJuIGhvc3QgPT0gZCB8fCBob3N0LkVuZHNXaXRoKCIuIiArIGQpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgSGVhZGVyRm9yKHN0cmluZyBuYW1lLCBzdHJpbmcgaG9zdCkKICAgICAgICB7CiAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShuYW1lKSkgcmV0dXJuICIiOwogICAgICAgICAgICB2YXIgbGlzdCA9IExvYWRSYXcobmFtZSk7CiAgICAgICAgICAgIHZhciBwYXJ0cyA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIGMgaW4gbGlzdCkgaWYgKERvbWFpbk1hdGNoKGhvc3QsIGMuRG9tYWluKSkgcGFydHMuQWRkKGMuTmFtZSArICI9IiArIGMuVmFsdWUpOwogICAgICAgICAgICByZXR1cm4gc3RyaW5nLkpvaW4oIjsgIiwgcGFydHMuVG9BcnJheSgpKTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBBYnNvcmIoc3RyaW5nIG5hbWUsIHN0cmluZyBob3N0LCBMaXN0PHN0cmluZz4gc2V0Q29va2llcykKICAgICAgICB7CiAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShuYW1lKSB8fCBzZXRDb29raWVzID09IG51bGwgfHwgc2V0Q29va2llcy5Db3VudCA9PSAwKSByZXR1cm47CiAgICAgICAgICAgIHZhciBsaXN0ID0gTG9hZFJhdyhuYW1lKTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIHNjIGluIHNldENvb2tpZXMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShzYykpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgdmFyIHBhcnRzID0gc2MuU3BsaXQoJzsnKTsKICAgICAgICAgICAgICAgIHZhciBudiA9IHBhcnRzWzBdLlRyaW0oKTsKICAgICAgICAgICAgICAgIGludCBlcSA9IG52LkluZGV4T2YoJz0nKTsKICAgICAgICAgICAgICAgIGlmIChlcSA8PSAwKSBjb250aW51ZTsKICAgICAgICAgICAgICAgIHZhciBjbiA9IG52LlN1YnN0cmluZygwLCBlcSkuVHJpbSgpOwogICAgICAgICAgICAgICAgdmFyIGN2ID0gbnYuU3Vic3RyaW5nKGVxICsgMSkuVHJpbSgpOwogICAgICAgICAgICAgICAgdmFyIGRvbSA9IGhvc3QgPz8gIiI7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMTsgaSA8IHBhcnRzLkxlbmd0aDsgaSsrKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHZhciBwID0gcGFydHNbaV0uVHJpbSgpOwogICAgICAgICAgICAgICAgICAgIGlmIChwLlN0YXJ0c1dpdGgoImRvbWFpbj0iLCBTdHJpbmdDb21wYXJpc29uLk9yZGluYWxJZ25vcmVDYXNlKSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBkZCA9IHAuU3Vic3RyaW5nKDcpLlRyaW0oKS5UcmltU3RhcnQoJy4nKTsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGRkLkxlbmd0aCA+IDApIGRvbSA9ICIuIiArIGRkOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhciBmb3VuZCA9IGxpc3QuRmlyc3RPckRlZmF1bHQoeCA9PiB4Lk5hbWUgPT0gY24gJiYgc3RyaW5nLkVxdWFscyh4LkRvbWFpbiwgZG9tLCBTdHJpbmdDb21wYXJpc29uLk9yZGluYWxJZ25vcmVDYXNlKSk7CiAgICAgICAgICAgICAgICBpZiAoZm91bmQgIT0gbnVsbCkgZm91bmQuVmFsdWUgPSBjdjsKICAgICAgICAgICAgICAgIGVsc2UgbGlzdC5BZGQobmV3IENvb2tpZUl0ZW0geyBEb21haW4gPSBkb20sIE5hbWUgPSBjbiwgVmFsdWUgPSBjdiB9KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBTYXZlUmF3KG5hbWUsIGxpc3QpOwogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Text.RegularExpressions;
+
+namespace AILink
+{
+    public class CookieItem
+    {
+        public string Domain { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Value { get; set; } = "";
+    }
+
+    /// <summary>V14: simple persistent cookie jar for cli http / upload (per named jar, stored under data\cookies).</summary>
+    public static class CookieJar
+    {
+        public static string Dir { get { try { return Path.Combine(AppPaths.DataDir, "cookies"); } catch { return ""; } } }
+
+        private static string PathFor(string name)
+        {
+            var safe = Regex.Replace(name ?? "default", "[^A-Za-z0-9_.-]", "_");
+            if (safe.Length == 0) safe = "default";
+            return Path.Combine(Dir, safe + ".json");
+        }
+
+        private static List<CookieItem> LoadRaw(string name)
+        {
+            try
+            {
+                var p = PathFor(name);
+                if (File.Exists(p)) { var l = Json.From<List<CookieItem>>(File.ReadAllText(p, Encoding.UTF8)); if (l != null) return l; }
+            }
+            catch { }
+            return new List<CookieItem>();
+        }
+
+        private static void SaveRaw(string name, List<CookieItem> list)
+        {
+            try { Directory.CreateDirectory(Dir); File.WriteAllText(PathFor(name), Json.To(list), new UTF8Encoding(false)); } catch { }
+        }
+
+        private static bool DomainMatch(string host, string domain)
+        {
+            if (string.IsNullOrEmpty(host) || string.IsNullOrEmpty(domain)) return false;
+            host = host.ToLowerInvariant().TrimEnd('.');
+            var d = domain.ToLowerInvariant().Trim().TrimStart('.');
+            if (d.Length == 0) return false;
+            return host == d || host.EndsWith("." + d);
+        }
+
+        public static string HeaderFor(string name, string host)
+        {
+            if (string.IsNullOrEmpty(name)) return "";
+            var list = LoadRaw(name);
+            var parts = new List<string>();
+            foreach (var c in list) if (DomainMatch(host, c.Domain)) parts.Add(c.Name + "=" + c.Value);
+            return string.Join("; ", parts.ToArray());
+        }
+
+        public static void Absorb(string name, string host, List<string> setCookies)
+        {
+            if (string.IsNullOrEmpty(name) || setCookies == null || setCookies.Count == 0) return;
+            var list = LoadRaw(name);
+            foreach (var sc in setCookies)
+            {
+                if (string.IsNullOrEmpty(sc)) continue;
+                var parts = sc.Split(';');
+                var nv = parts[0].Trim();
+                int eq = nv.IndexOf('=');
+                if (eq <= 0) continue;
+                var cn = nv.Substring(0, eq).Trim();
+                var cv = nv.Substring(eq + 1).Trim();
+                var dom = host ?? "";
+                for (int i = 1; i < parts.Length; i++)
+                {
+                    var p = parts[i].Trim();
+                    if (p.StartsWith("domain=", StringComparison.OrdinalIgnoreCase))
+                    {
+                        var dd = p.Substring(7).Trim().TrimStart('.');
+                        if (dd.Length > 0) dom = "." + dd;
+                    }
+                }
+                var found = list.FirstOrDefault(x => x.Name == cn && string.Equals(x.Domain, dom, StringComparison.OrdinalIgnoreCase));
+                if (found != null) found.Value = cv;
+                else list.Add(new CookieItem { Domain = dom, Name = cn, Value = cv });
+            }
+            SaveRaw(name, list);
+        }
+    }
+}

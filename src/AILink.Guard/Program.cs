@@ -1,1 +1,158 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkRpYWdub3N0aWNzOwp1c2luZyBTeXN0ZW0uSU87CnVzaW5nIFN5c3RlbS5UZXh0OwoKbmFtZXNwYWNlIEFJTGluay5HdWFyZAp7CiAgICAvLy8gPHN1bW1hcnk+CiAgICAvLy8gQUlMaW5rLkd1YXJkOiBhcHBsaWVzL3JlbW92ZXMgcHJvZ3JhbS1zY29wZWQgb3V0Ym91bmQgYmxvY2sgcnVsZXMgaW4gV2luZG93cyBGaXJld2FsbC4KICAgIC8vLyBNdXN0IGJlIHJ1biBlbGV2YXRlZCAoVUFDKS4gUnVsZXMgcGVyc2lzdCBhY3Jvc3MgQUlMaW5rIG1haW4gcHJvY2VzcyBleGl0IC8gY3Jhc2ggLyByZWJvb3QKICAgIC8vLyB1bnRpbCBleHBsaWNpdGx5IHJlbW92ZWQuIExvb3BiYWNrICgxMjcuMC4wLjEpIGlzIG5vdCBmaWx0ZXJlZCBieSBXaW5kb3dzIEZpcmV3YWxsLCBzbwogICAgLy8vIHByb3RlY3RlZCBwcm9ncmFtcyBjYW4gb25seSByZWFjaCB0aGUgbG9jYWwgQUlMaW5rIGdhdGV3YXkuCiAgICAvLy8gPC9zdW1tYXJ5PgogICAgcHVibGljIHN0YXRpYyBjbGFzcyBQcm9ncmFtCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIFN0YXRlRmlsZQogICAgICAgIHsKICAgICAgICAgICAgZ2V0CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBlbnYgPSBFbnZpcm9ubWVudC5HZXRFbnZpcm9ubWVudFZhcmlhYmxlKCJBSUxJTktfR1VBUkRfU1RBVEUiKTsKICAgICAgICAgICAgICAgIGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkoZW52KSkgcmV0dXJuIGVudjsKICAgICAgICAgICAgICAgIHZhciBwZCA9IEVudmlyb25tZW50LkdldEZvbGRlclBhdGgoRW52aXJvbm1lbnQuU3BlY2lhbEZvbGRlci5Db21tb25BcHBsaWNhdGlvbkRhdGEpOwogICAgICAgICAgICAgICAgcmV0dXJuIFBhdGguQ29tYmluZShwZCwgIkFJTGluayIsICJndWFyZC1zdGF0ZS5qc29uIik7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgaW50IE1haW4oc3RyaW5nW10gYXJncykKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpZiAoYXJncy5MZW5ndGggPT0gMCkgeyBDb25zb2xlLldyaXRlTGluZSgiQUlMaW5rLkd1YXJkIGFwcGx5IC0tcGF0aHMgXCJhO2JcIiBbLS1kcnktcnVuXSB8IHJlbW92ZSBbLS1kcnktcnVuXSB8IHN0YXR1cyIpOyByZXR1cm4gMjsgfQogICAgICAgICAgICAgICAgc3RyaW5nIGNtZCA9IGFyZ3NbMF0uVG9Mb3dlckludmFyaWFudCgpOwogICAgICAgICAgICAgICAgYm9vbCBkcnkgPSBBcnJheS5JbmRleE9mKGFyZ3MsICItLWRyeS1ydW4iKSA+PSAwOwogICAgICAgICAgICAgICAgc3RyaW5nIHBhdGhzID0gIiI7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGFyZ3MuTGVuZ3RoIC0gMTsgaSsrKSBpZiAoYXJnc1tpXSA9PSAiLS1wYXRocyIpIHBhdGhzID0gYXJnc1tpICsgMV07CgogICAgICAgICAgICAgICAgc3dpdGNoIChjbWQpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiYXBwbHkiOiByZXR1cm4gQXBwbHkocGF0aHMsIGRyeSk7CiAgICAgICAgICAgICAgICAgICAgY2FzZSAicmVtb3ZlIjogcmV0dXJuIFJlbW92ZShkcnkpOwogICAgICAgICAgICAgICAgICAgIGNhc2UgInN0YXR1cyI6IHJldHVybiBTdGF0dXMoKTsKICAgICAgICAgICAgICAgICAgICBjYXNlICItLXZlcnNpb24iOiBDb25zb2xlLldyaXRlTGluZSgiQUlMaW5rLkd1YXJkIDEuMC4wIik7IHJldHVybiAwOwogICAgICAgICAgICAgICAgICAgIGRlZmF1bHQ6IENvbnNvbGUuV3JpdGVMaW5lKCLmnKrnn6Xlkb3ku6Q6ICIgKyBjbWQpOyByZXR1cm4gMjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KSB7IENvbnNvbGUuV3JpdGVMaW5lKCJ7XCJva1wiOmZhbHNlLFwiZXJyb3JcIjoiICsgUXVvdGUoZXguTWVzc2FnZSkgKyAifSIpOyByZXR1cm4gMTsgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIFF1b3RlKHN0cmluZyBzKSB7IHJldHVybiAiXCIiICsgKHMgPz8gIiIpLlJlcGxhY2UoIlxcIiwgIlxcXFwiKS5SZXBsYWNlKCJcIiIsICJcXFwiIikgKyAiXCIiOyB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHN0cmluZyBSdWxlTmFtZShzdHJpbmcgcGF0aCkKICAgICAgICB7CiAgICAgICAgICAgIHVzaW5nICh2YXIgc2hhID0gU3lzdGVtLlNlY3VyaXR5LkNyeXB0b2dyYXBoeS5TSEExLkNyZWF0ZSgpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgaCA9IHNoYS5Db21wdXRlSGFzaChFbmNvZGluZy5VVEY4LkdldEJ5dGVzKHBhdGguVG9Mb3dlckludmFyaWFudCgpKSk7CiAgICAgICAgICAgICAgICB2YXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCA2OyBpKyspIHNiLkFwcGVuZChoW2ldLlRvU3RyaW5nKCJ4MiIpKTsKICAgICAgICAgICAgICAgIHJldHVybiAiQUlMaW5rLUd1YXJkLSIgKyBzYjsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgaW50IEFwcGx5KHN0cmluZyBwYXRocywgYm9vbCBkcnkpCiAgICAgICAgewogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkocGF0aHMpKSB7IENvbnNvbGUuV3JpdGVMaW5lKCJ7XCJva1wiOmZhbHNlLFwiZXJyb3JcIjpcIm1pc3NpbmcgLS1wYXRoc1wifSIpOyByZXR1cm4gMjsgfQogICAgICAgICAgICB2YXIgbGlzdCA9IHBhdGhzLlNwbGl0KG5ld1tdIHsgJzsnIH0sIFN0cmluZ1NwbGl0T3B0aW9ucy5SZW1vdmVFbXB0eUVudHJpZXMpOwogICAgICAgICAgICB2YXIgcnVsZXMgPSBuZXcgTGlzdDxzdHJpbmc+KCk7CiAgICAgICAgICAgIHZhciBjbWRzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICBmb3JlYWNoICh2YXIgcmF3IGluIGxpc3QpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBwID0gcmF3LlRyaW0oKS5UcmltKCciJyk7CiAgICAgICAgICAgICAgICBpZiAocC5MZW5ndGggPT0gMCkgY29udGludWU7CiAgICAgICAgICAgICAgICBpZiAoIUZpbGUuRXhpc3RzKHApKSB7IENvbnNvbGUuV3JpdGVMaW5lKCJ7XCJva1wiOmZhbHNlLFwiZXJyb3JcIjpcIueoi+W6j+i3r+W+hOS4jeWtmOWcqDogIiArIHAuUmVwbGFjZSgiXFwiLCAiXFxcXCIpICsgIlwifSIpOyByZXR1cm4gMTsgfQogICAgICAgICAgICAgICAgdmFyIG5hbWUgPSBSdWxlTmFtZShwKTsKICAgICAgICAgICAgICAgIHZhciBkZWwgPSAiYWR2ZmlyZXdhbGwgZmlyZXdhbGwgZGVsZXRlIHJ1bGUgbmFtZT1cIiIgKyBuYW1lICsgIlwiIjsKICAgICAgICAgICAgICAgIHZhciBhZGQgPSAiYWR2ZmlyZXdhbGwgZmlyZXdhbGwgYWRkIHJ1bGUgbmFtZT1cIiIgKyBuYW1lICsgIlwiIGRpcj1vdXQgYWN0aW9uPWJsb2NrIHByb2dyYW09XCIiICsgcCArICJcIiBlbmFibGU9eWVzIHByb2ZpbGU9YW55IjsKICAgICAgICAgICAgICAgIGNtZHMuQWRkKGRlbCk7IGNtZHMuQWRkKGFkZCk7CiAgICAgICAgICAgICAgICBydWxlcy5BZGQobmFtZSArICJ8IiArIHApOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChydWxlcy5Db3VudCA9PSAwKSB7IENvbnNvbGUuV3JpdGVMaW5lKCJ7XCJva1wiOmZhbHNlLFwiZXJyb3JcIjpcIuayoeacieWPr+eUqOeahOeoi+W6j+i3r+W+hFwifSIpOyByZXR1cm4gMTsgfQogICAgICAgICAgICBpZiAoZHJ5KQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICAgICAgc2IuQXBwZW5kKCJ7XCJva1wiOnRydWUsXCJkcnlSdW5cIjp0cnVlLFwicnVsZXNcIjpbIik7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHJ1bGVzLkNvdW50OyBpKyspIHsgaWYgKGkgPiAwKSBzYi5BcHBlbmQoIiwiKTsgc2IuQXBwZW5kKFF1b3RlKHJ1bGVzW2ldKSk7IH0KICAgICAgICAgICAgICAgIHNiLkFwcGVuZCgiXSxcImNvbW1hbmRzXCI6WyIpOwogICAgICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjbWRzLkNvdW50OyBpKyspIHsgaWYgKGkgPiAwKSBzYi5BcHBlbmQoIiwiKTsgc2IuQXBwZW5kKFF1b3RlKCJuZXRzaCAiICsgY21kc1tpXSkpOyB9CiAgICAgICAgICAgICAgICBzYi5BcHBlbmQoIl19Iik7CiAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZShzYi5Ub1N0cmluZygpKTsKICAgICAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBjIGluIGNtZHMpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciAoY29kZSwgb3V0cHV0KSA9IFJ1bk5ldHNoKGMpOwogICAgICAgICAgICAgICAgaWYgKGMuQ29udGFpbnMoIiBhZGQgIikgJiYgY29kZSAhPSAwKSB7IENvbnNvbGUuV3JpdGVMaW5lKCJ7XCJva1wiOmZhbHNlLFwiZXJyb3JcIjoiICsgUXVvdGUoIm5ldHNoIOWksei0pTogIiArIG91dHB1dCkgKyAifSIpOyByZXR1cm4gMTsgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIERpcmVjdG9yeS5DcmVhdGVEaXJlY3RvcnkoUGF0aC5HZXREaXJlY3RvcnlOYW1lKFN0YXRlRmlsZSkpOwogICAgICAgICAgICB2YXIgc3RhdGUgPSBuZXcgU3RyaW5nQnVpbGRlcigpOwogICAgICAgICAgICBzdGF0ZS5BcHBlbmQoIntcImFwcGxpZWRBdFwiOiIpLkFwcGVuZChEYXRlVGltZU9mZnNldC5VdGNOb3cuVG9Vbml4VGltZU1pbGxpc2Vjb25kcygpKS5BcHBlbmQoIixcInJ1bGVzXCI6WyIpOwogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHJ1bGVzLkNvdW50OyBpKyspCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmIChpID4gMCkgc3RhdGUuQXBwZW5kKCIsIik7CiAgICAgICAgICAgICAgICB2YXIgcGFydHMgPSBydWxlc1tpXS5TcGxpdCgnfCcpOwogICAgICAgICAgICAgICAgc3RhdGUuQXBwZW5kKCJ7XCJuYW1lXCI6IikuQXBwZW5kKFF1b3RlKHBhcnRzWzBdKSkuQXBwZW5kKCIsXCJwYXRoXCI6IikuQXBwZW5kKFF1b3RlKHBhcnRzWzFdKSkuQXBwZW5kKCJ9Iik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3RhdGUuQXBwZW5kKCJdfSIpOwogICAgICAgICAgICBGaWxlLldyaXRlQWxsVGV4dChTdGF0ZUZpbGUsIHN0YXRlLlRvU3RyaW5nKCksIG5ldyBVVEY4RW5jb2RpbmcoZmFsc2UpKTsKICAgICAgICAgICAgQ29uc29sZS5Xcml0ZUxpbmUoIntcIm9rXCI6dHJ1ZSxcImFwcGxpZWRcIjoiICsgcnVsZXMuQ291bnQgKyAifSIpOwogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIGludCBSZW1vdmUoYm9vbCBkcnkpCiAgICAgICAgewogICAgICAgICAgICBpZiAoIUZpbGUuRXhpc3RzKFN0YXRlRmlsZSkpIHsgQ29uc29sZS5Xcml0ZUxpbmUoIntcIm9rXCI6dHJ1ZSxcInJlbW92ZWRcIjowfSIpOyByZXR1cm4gMDsgfQogICAgICAgICAgICB2YXIgdGV4dCA9IEZpbGUuUmVhZEFsbFRleHQoU3RhdGVGaWxlKTsKICAgICAgICAgICAgdmFyIG5hbWVzID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgICAgICBpbnQgaWR4ID0gMDsKICAgICAgICAgICAgd2hpbGUgKHRydWUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGludCBhID0gdGV4dC5JbmRleE9mKCJcIm5hbWVcIjpcIiIsIGlkeCwgU3RyaW5nQ29tcGFyaXNvbi5PcmRpbmFsKTsKICAgICAgICAgICAgICAgIGlmIChhIDwgMCkgYnJlYWs7CiAgICAgICAgICAgICAgICBhICs9IDg7CiAgICAgICAgICAgICAgICBpbnQgYiA9IHRleHQuSW5kZXhPZignIicsIGEpOwogICAgICAgICAgICAgICAgaWYgKGIgPCAwKSBicmVhazsKICAgICAgICAgICAgICAgIG5hbWVzLkFkZCh0ZXh0LlN1YnN0cmluZyhhLCBiIC0gYSkpOwogICAgICAgICAgICAgICAgaWR4ID0gYjsKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3JlYWNoICh2YXIgbiBpbiBuYW1lcykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGMgPSAiYWR2ZmlyZXdhbGwgZmlyZXdhbGwgZGVsZXRlIHJ1bGUgbmFtZT1cIiIgKyBuICsgIlwiIjsKICAgICAgICAgICAgICAgIGlmIChkcnkpIENvbnNvbGUuV3JpdGVMaW5lKCJuZXRzaCAiICsgYyk7CiAgICAgICAgICAgICAgICBlbHNlIFJ1bk5ldHNoKGMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghZHJ5KSBGaWxlLkRlbGV0ZShTdGF0ZUZpbGUpOwogICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgie1wib2tcIjp0cnVlLFwicmVtb3ZlZFwiOiIgKyBuYW1lcy5Db3VudCArICJ9Iik7CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgaW50IFN0YXR1cygpCiAgICAgICAgewogICAgICAgICAgICBpZiAoIUZpbGUuRXhpc3RzKFN0YXRlRmlsZSkpIHsgQ29uc29sZS5Xcml0ZUxpbmUoIntcIm9rXCI6dHJ1ZSxcImFwcGxpZWRcIjpmYWxzZX0iKTsgcmV0dXJuIDA7IH0KICAgICAgICAgICAgQ29uc29sZS5Xcml0ZUxpbmUoIntcIm9rXCI6dHJ1ZSxcImFwcGxpZWRcIjp0cnVlLFwic3RhdGVcIjoiICsgRmlsZS5SZWFkQWxsVGV4dChTdGF0ZUZpbGUpICsgIn0iKTsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBUdXBsZTxpbnQsIHN0cmluZz4gUnVuTmV0c2goc3RyaW5nIGFyZ3MpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcHNpID0gbmV3IFByb2Nlc3NTdGFydEluZm8geyBGaWxlTmFtZSA9ICJuZXRzaCIsIEFyZ3VtZW50cyA9IGFyZ3MsIFVzZVNoZWxsRXhlY3V0ZSA9IGZhbHNlLCBDcmVhdGVOb1dpbmRvdyA9IHRydWUsIFJlZGlyZWN0U3RhbmRhcmRPdXRwdXQgPSB0cnVlLCBSZWRpcmVjdFN0YW5kYXJkRXJyb3IgPSB0cnVlIH07CiAgICAgICAgICAgIHVzaW5nICh2YXIgcCA9IFByb2Nlc3MuU3RhcnQocHNpKSkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIHNvID0gcC5TdGFuZGFyZE91dHB1dC5SZWFkVG9FbmQoKTsKICAgICAgICAgICAgICAgIHZhciBzZSA9IHAuU3RhbmRhcmRFcnJvci5SZWFkVG9FbmQoKTsKICAgICAgICAgICAgICAgIHAuV2FpdEZvckV4aXQoMzAwMDApOwogICAgICAgICAgICAgICAgcmV0dXJuIFR1cGxlLkNyZWF0ZShwLkV4aXRDb2RlLCAoc28gKyBzZSkuVHJpbSgpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Text;
+
+namespace AILink.Guard
+{
+    /// <summary>
+    /// AILink.Guard: applies/removes program-scoped outbound block rules in Windows Firewall.
+    /// Must be run elevated (UAC). Rules persist across AILink main process exit / crash / reboot
+    /// until explicitly removed. Loopback (127.0.0.1) is not filtered by Windows Firewall, so
+    /// protected programs can only reach the local AILink gateway.
+    /// </summary>
+    public static class Program
+    {
+        private static string StateFile
+        {
+            get
+            {
+                var env = Environment.GetEnvironmentVariable("AILINK_GUARD_STATE");
+                if (!string.IsNullOrEmpty(env)) return env;
+                var pd = Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData);
+                return Path.Combine(pd, "AILink", "guard-state.json");
+            }
+        }
+
+        public static int Main(string[] args)
+        {
+            try
+            {
+                if (args.Length == 0) { Console.WriteLine("AILink.Guard apply --paths \"a;b\" [--dry-run] | remove [--dry-run] | status"); return 2; }
+                string cmd = args[0].ToLowerInvariant();
+                bool dry = Array.IndexOf(args, "--dry-run") >= 0;
+                string paths = "";
+                for (int i = 0; i < args.Length - 1; i++) if (args[i] == "--paths") paths = args[i + 1];
+
+                switch (cmd)
+                {
+                    case "apply": return Apply(paths, dry);
+                    case "remove": return Remove(dry);
+                    case "status": return Status();
+                    case "--version": Console.WriteLine("AILink.Guard 1.0.0"); return 0;
+                    default: Console.WriteLine("未知命令: " + cmd); return 2;
+                }
+            }
+            catch (Exception ex) { Console.WriteLine("{\"ok\":false,\"error\":" + Quote(ex.Message) + "}"); return 1; }
+        }
+
+        private static string Quote(string s) { return "\"" + (s ?? "").Replace("\\", "\\\\").Replace("\"", "\\\"") + "\""; }
+
+        private static string RuleName(string path)
+        {
+            using (var sha = System.Security.Cryptography.SHA1.Create())
+            {
+                var h = sha.ComputeHash(Encoding.UTF8.GetBytes(path.ToLowerInvariant()));
+                var sb = new StringBuilder();
+                for (int i = 0; i < 6; i++) sb.Append(h[i].ToString("x2"));
+                return "AILink-Guard-" + sb;
+            }
+        }
+
+        private static int Apply(string paths, bool dry)
+        {
+            if (string.IsNullOrEmpty(paths)) { Console.WriteLine("{\"ok\":false,\"error\":\"missing --paths\"}"); return 2; }
+            var list = paths.Split(new[] { ';' }, StringSplitOptions.RemoveEmptyEntries);
+            var rules = new List<string>();
+            var cmds = new List<string>();
+            foreach (var raw in list)
+            {
+                var p = raw.Trim().Trim('"');
+                if (p.Length == 0) continue;
+                if (!File.Exists(p)) { Console.WriteLine("{\"ok\":false,\"error\":\"程序路径不存在: " + p.Replace("\\", "\\\\") + "\"}"); return 1; }
+                var name = RuleName(p);
+                var del = "advfirewall firewall delete rule name=\"" + name + "\"";
+                var add = "advfirewall firewall add rule name=\"" + name + "\" dir=out action=block program=\"" + p + "\" enable=yes profile=any";
+                cmds.Add(del); cmds.Add(add);
+                rules.Add(name + "|" + p);
+            }
+            if (rules.Count == 0) { Console.WriteLine("{\"ok\":false,\"error\":\"没有可用的程序路径\"}"); return 1; }
+            if (dry)
+            {
+                var sb = new StringBuilder();
+                sb.Append("{\"ok\":true,\"dryRun\":true,\"rules\":[");
+                for (int i = 0; i < rules.Count; i++) { if (i > 0) sb.Append(","); sb.Append(Quote(rules[i])); }
+                sb.Append("],\"commands\":[");
+                for (int i = 0; i < cmds.Count; i++) { if (i > 0) sb.Append(","); sb.Append(Quote("netsh " + cmds[i])); }
+                sb.Append("]}");
+                Console.WriteLine(sb.ToString());
+                return 0;
+            }
+            foreach (var c in cmds)
+            {
+                var (code, output) = RunNetsh(c);
+                if (c.Contains(" add ") && code != 0) { Console.WriteLine("{\"ok\":false,\"error\":" + Quote("netsh 失败: " + output) + "}"); return 1; }
+            }
+            Directory.CreateDirectory(Path.GetDirectoryName(StateFile));
+            var state = new StringBuilder();
+            state.Append("{\"appliedAt\":").Append(DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()).Append(",\"rules\":[");
+            for (int i = 0; i < rules.Count; i++)
+            {
+                if (i > 0) state.Append(",");
+                var parts = rules[i].Split('|');
+                state.Append("{\"name\":").Append(Quote(parts[0])).Append(",\"path\":").Append(Quote(parts[1])).Append("}");
+            }
+            state.Append("]}");
+            File.WriteAllText(StateFile, state.ToString(), new UTF8Encoding(false));
+            Console.WriteLine("{\"ok\":true,\"applied\":" + rules.Count + "}");
+            return 0;
+        }
+
+        private static int Remove(bool dry)
+        {
+            if (!File.Exists(StateFile)) { Console.WriteLine("{\"ok\":true,\"removed\":0}"); return 0; }
+            var text = File.ReadAllText(StateFile);
+            var names = new List<string>();
+            int idx = 0;
+            while (true)
+            {
+                int a = text.IndexOf("\"name\":\"", idx, StringComparison.Ordinal);
+                if (a < 0) break;
+                a += 8;
+                int b = text.IndexOf('"', a);
+                if (b < 0) break;
+                names.Add(text.Substring(a, b - a));
+                idx = b;
+            }
+            foreach (var n in names)
+            {
+                var c = "advfirewall firewall delete rule name=\"" + n + "\"";
+                if (dry) Console.WriteLine("netsh " + c);
+                else RunNetsh(c);
+            }
+            if (!dry) File.Delete(StateFile);
+            Console.WriteLine("{\"ok\":true,\"removed\":" + names.Count + "}");
+            return 0;
+        }
+
+        private static int Status()
+        {
+            if (!File.Exists(StateFile)) { Console.WriteLine("{\"ok\":true,\"applied\":false}"); return 0; }
+            Console.WriteLine("{\"ok\":true,\"applied\":true,\"state\":" + File.ReadAllText(StateFile) + "}");
+            return 0;
+        }
+
+        private static Tuple<int, string> RunNetsh(string args)
+        {
+            var psi = new ProcessStartInfo { FileName = "netsh", Arguments = args, UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardError = true };
+            using (var p = Process.Start(psi))
+            {
+                var so = p.StandardOutput.ReadToEnd();
+                var se = p.StandardError.ReadToEnd();
+                p.WaitForExit(30000);
+                return Tuple.Create(p.ExitCode, (so + se).Trim());
+            }
+        }
+    }
+}

@@ -1,1 +1,38 @@
-77u/cGFyYW0oW3N0cmluZ10kT3V0TmFtZSA9ICdBSUxpbmsnKQokRXJyb3JBY3Rpb25QcmVmZXJlbmNlID0gJ1N0b3AnCiRyb290ID0gU3BsaXQtUGF0aCAtUGFyZW50IChTcGxpdC1QYXRoIC1QYXJlbnQgJE15SW52b2NhdGlvbi5NeUNvbW1hbmQuUGF0aCkKJHRvb2xzID0gSm9pbi1QYXRoICRyb290ICcwNi3mnoTlu7pcLnRvb2xzJwokY3NjID0gSm9pbi1QYXRoICR0b29scyAncm9zbHluXHRhc2tzXG5ldDQ3Mlxjc2MuZXhlJwokb3V0RGlyID0gSm9pbi1QYXRoICRyb290ICgiMDMt56iL5bqPXCIgKyAkT3V0TmFtZSkKTmV3LUl0ZW0gLUl0ZW1UeXBlIERpcmVjdG9yeSAtRm9yY2UgJG91dERpciwgKEpvaW4tUGF0aCAkb3V0RGlyICdjb3JlJykgfCBPdXQtTnVsbAoKIyAtLS0gR3VhcmQgLS0tCiRndWFyZCA9IEdldC1DaGlsZEl0ZW0gKEpvaW4tUGF0aCAkcm9vdCAnMDEt5rqQ56CBXHNyY1xBSUxpbmsuR3VhcmQnKSAtRmlsdGVyICouY3MgfCBGb3JFYWNoLU9iamVjdCB7ICRfLkZ1bGxOYW1lIH0KJiAkY3NjIC9ub2xvZ28gL3RhcmdldDpleGUgL3BsYXRmb3JtOng2NCAvb3B0aW1pemUrIC9sYW5ndmVyc2lvbjpsYXRlc3QgIi9vdXQ6JG91dERpclxBSUxpbmsuR3VhcmQuZXhlIiAvcjpTeXN0ZW0uZGxsIC9yOlN5c3RlbS5Db3JlLmRsbCAkZ3VhcmQKaWYgKCRMQVNURVhJVENPREUgLW5lIDApIHsgdGhyb3cgIkFJTGluay5HdWFyZCBjb21waWxlIGZhaWxlZCIgfQpXcml0ZS1Ib3N0ICJHdWFyZCBjb21waWxlZCIKCiMgLS0tIE1haW4gLS0tCiRtYWluID0gR2V0LUNoaWxkSXRlbSAoSm9pbi1QYXRoICRyb290ICcwMS3mupDnoIFcc3JjXEFJTGluaycpIC1SZWN1cnNlIC1GaWx0ZXIgKi5jcyB8IEZvckVhY2gtT2JqZWN0IHsgJF8uRnVsbE5hbWUgfQokenhpbmcgPSBKb2luLVBhdGggJHRvb2xzICd6eGluZ1xsaWJcbmV0NDhcenhpbmcuZGxsJwomICRjc2MgL25vbG9nbyAvdGFyZ2V0OndpbmV4ZSAvcGxhdGZvcm06eDY0IC9vcHRpbWl6ZSsgL2xhbmd2ZXJzaW9uOmxhdGVzdCAiL3dpbjMybWFuaWZlc3Q6JHJvb3RcMDEt5rqQ56CBXHNyY1xBSUxpbmtcYXBwLm1hbmlmZXN0IiAiL291dDokb3V0RGlyXEFJTGluay5leGUiIC9yOlN5c3RlbS5kbGwgL3I6U3lzdGVtLkNvcmUuZGxsIC9yOlN5c3RlbS5EcmF3aW5nLmRsbCAvcjpTeXN0ZW0uV2luZG93cy5Gb3Jtcy5kbGwgL3I6U3lzdGVtLldlYi5FeHRlbnNpb25zLmRsbCAvcjpTeXN0ZW0uU2VjdXJpdHkuZGxsICIvcjokenhpbmciICRtYWluCmlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7IHRocm93ICJBSUxpbmsgY29tcGlsZSBmYWlsZWQiIH0KV3JpdGUtSG9zdCAiTWFpbiBjb21waWxlZCIKQ29weS1JdGVtICR6eGluZyAiJG91dERpclx6eGluZy5kbGwiIC1Gb3JjZQoKIyAtLS0gbWlob21vIGNvcmUgLS0tCkNvcHktSXRlbSAiJHRvb2xzXG1paG9tby12MlxtaWhvbW8td2luZG93cy1hbWQ2NC12Mi5leGUiICIkb3V0RGlyXGNvcmVcbWlob21vLmV4ZSIgLUZvcmNlCgojIC0tLSBNaW5HaXQgLS0tCmlmICgtbm90IChUZXN0LVBhdGggIiR0b29sc1xtaW5naXRcY21kXGdpdC5leGUiKSkgewogICAgaWYgKFRlc3QtUGF0aCAiJHRvb2xzXG1pbmdpdC56aXAiKSB7IEV4cGFuZC1BcmNoaXZlICIkdG9vbHNcbWluZ2l0LnppcCIgLURlc3RpbmF0aW9uUGF0aCAiJHRvb2xzXG1pbmdpdCIgLUZvcmNlIH0KfQppZiAoVGVzdC1QYXRoICIkdG9vbHNcbWluZ2l0XGNtZFxnaXQuZXhlIikgewogICAgaWYgKC1ub3QgKFRlc3QtUGF0aCAiJG91dERpclxnaXRcY21kXGdpdC5leGUiKSkgewogICAgICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlICIkb3V0RGlyXGdpdCIgfCBPdXQtTnVsbAogICAgICAgIHJvYm9jb3B5ICIkdG9vbHNcbWluZ2l0IiAiJG91dERpclxnaXQiIC9FIC9ORkwgL05ETCAvTkpIIC9OSlMgL05QIHwgT3V0LU51bGwKICAgIH0KICAgIFdyaXRlLUhvc3QgIk1pbkdpdCByZWFkeSIKfSBlbHNlIHsgV3JpdGUtSG9zdCAiV0FSTjogTWluR2l0IG5vdCBhdmFpbGFibGUgeWV0IiB9CgpXcml0ZS1Ib3N0ICJCdWlsZCBPSyAtPiAkb3V0RGlyIgo=
+﻿param([string]$OutName = 'AILink')
+$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
+$tools = Join-Path $root '06-构建\.tools'
+$csc = Join-Path $tools 'roslyn\tasks\net472\csc.exe'
+$outDir = Join-Path $root ("03-程序\" + $OutName)
+New-Item -ItemType Directory -Force $outDir, (Join-Path $outDir 'core') | Out-Null
+
+# --- Guard ---
+$guard = Get-ChildItem (Join-Path $root '01-源码\src\AILink.Guard') -Filter *.cs | ForEach-Object { $_.FullName }
+& $csc /nologo /target:exe /platform:x64 /optimize+ /langversion:latest "/out:$outDir\AILink.Guard.exe" /r:System.dll /r:System.Core.dll $guard
+if ($LASTEXITCODE -ne 0) { throw "AILink.Guard compile failed" }
+Write-Host "Guard compiled"
+
+# --- Main ---
+$main = Get-ChildItem (Join-Path $root '01-源码\src\AILink') -Recurse -Filter *.cs | ForEach-Object { $_.FullName }
+$zxing = Join-Path $tools 'zxing\lib\net48\zxing.dll'
+& $csc /nologo /target:winexe /platform:x64 /optimize+ /langversion:latest "/win32manifest:$root\01-源码\src\AILink\app.manifest" "/out:$outDir\AILink.exe" /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll /r:System.Security.dll "/r:$zxing" $main
+if ($LASTEXITCODE -ne 0) { throw "AILink compile failed" }
+Write-Host "Main compiled"
+Copy-Item $zxing "$outDir\zxing.dll" -Force
+
+# --- mihomo core ---
+Copy-Item "$tools\mihomo-v2\mihomo-windows-amd64-v2.exe" "$outDir\core\mihomo.exe" -Force
+
+# --- MinGit ---
+if (-not (Test-Path "$tools\mingit\cmd\git.exe")) {
+    if (Test-Path "$tools\mingit.zip") { Expand-Archive "$tools\mingit.zip" -DestinationPath "$tools\mingit" -Force }
+}
+if (Test-Path "$tools\mingit\cmd\git.exe") {
+    if (-not (Test-Path "$outDir\git\cmd\git.exe")) {
+        New-Item -ItemType Directory -Force "$outDir\git" | Out-Null
+        robocopy "$tools\mingit" "$outDir\git" /E /NFL /NDL /NJH /NJS /NP | Out-Null
+    }
+    Write-Host "MinGit ready"
+} else { Write-Host "WARN: MinGit not available yet" }
+
+Write-Host "Build OK -> $outDir"

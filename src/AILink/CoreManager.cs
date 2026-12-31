@@ -1,1 +1,390 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkRpYWdub3N0aWNzOwp1c2luZyBTeXN0ZW0uSU87CnVzaW5nIFN5c3RlbS5MaW5xOwp1c2luZyBTeXN0ZW0uTmV0Owp1c2luZyBTeXN0ZW0uVGV4dDsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgLy8vIDxzdW1tYXJ5Pk1hbmFnZXMgdGhlIGJ1bmRsZWQgbWlob21vIChDbGFzaCBNZXRhKSBjb3JlIGFuZCBpdHMgUkVTVCBBUEkuPC9zdW1tYXJ5PgogICAgcHVibGljIGNsYXNzIENvcmVNYW5hZ2VyCiAgICB7CiAgICAgICAgcHVibGljIHN0YXRpYyBDb3JlTWFuYWdlciBJbnN0YW5jZSB7IGdldDsgfSA9IG5ldyBDb3JlTWFuYWdlcigpOwoKICAgICAgICBwcml2YXRlIFByb2Nlc3MgX3Byb2M7CiAgICAgICAgcHJpdmF0ZSBzdHJpbmcgX2FwaVNlY3JldCA9ICIiOwogICAgICAgIHByaXZhdGUgcmVhZG9ubHkgRGljdGlvbmFyeTxzdHJpbmcsIGludD4gX25vZGVQb3J0cyA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgaW50PigpOwogICAgICAgIHByaXZhdGUgcmVhZG9ubHkgb2JqZWN0IF9nYXRlID0gbmV3IG9iamVjdCgpOwogICAgICAgIHByaXZhdGUgc3RhdGljIHJlYWRvbmx5IG9iamVjdCBfbG9nR2F0ZSA9IG5ldyBvYmplY3QoKTsKICAgICAgICBwdWJsaWMgY29uc3QgaW50IEJhc2VOb2RlUG9ydCA9IDE4MTAwOwogICAgICAgIHB1YmxpYyBib29sIFJ1bm5pbmcgeyBnZXQgeyB0cnkgeyByZXR1cm4gX3Byb2MgIT0gbnVsbCAmJiAhX3Byb2MuSGFzRXhpdGVkOyB9IGNhdGNoIHsgcmV0dXJuIGZhbHNlOyB9IH0gfQogICAgICAgIHB1YmxpYyBzdHJpbmcgTGFzdEVycm9yIHsgZ2V0OyBwcml2YXRlIHNldDsgfSA9ICIiOwoKICAgICAgICBwdWJsaWMgaW50IFBvcnRGb3JOb2RlKHN0cmluZyBub2RlSWQpCiAgICAgICAgewogICAgICAgICAgICBsb2NrIChfZ2F0ZSkgeyBpbnQgcDsgcmV0dXJuIF9ub2RlUG9ydHMuVHJ5R2V0VmFsdWUobm9kZUlkID8/ICIiLCBvdXQgcCkgPyBwIDogMDsgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0cmluZyBNaWhvbW9QYXRoKCkKICAgICAgICB7CiAgICAgICAgICAgIHZhciBleGUgPSBBcHBQYXRocy5NaWhvbW9FeGU7CiAgICAgICAgICAgIGlmIChGaWxlLkV4aXN0cyhleGUpKSByZXR1cm4gZXhlOwogICAgICAgICAgICB2YXIgYWx0ID0gUGF0aC5Db21iaW5lKEFwcFBhdGhzLkNvcmVEaXIsICJtaWhvbW8td2luZG93cy1hbWQ2NC1jb21wYXRpYmxlLmV4ZSIpOwogICAgICAgICAgICBpZiAoRmlsZS5FeGlzdHMoYWx0KSkgcmV0dXJuIGFsdDsKICAgICAgICAgICAgcmV0dXJuIGV4ZTsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBMaXN0PERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+PiBCdWlsZFByb3hpZXMob3V0IExpc3Q8c3RyaW5nPiBub2RlSWRzKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHByb3hpZXMgPSBuZXcgTGlzdDxEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0Pj4oKTsKICAgICAgICAgICAgbm9kZUlkcyA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgdmFyIHN1cHBvcnRlZCA9IG5ldyBIYXNoU2V0PHN0cmluZz4oU3RyaW5nQ29tcGFyZXIuT3JkaW5hbElnbm9yZUNhc2UpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICJzcyIsICJzc3IiLCAidm1lc3MiLCAidmxlc3MiLCAidHJvamFuIiwgInNuZWxsIiwgImh0dHAiLCAic29ja3M1IiwKICAgICAgICAgICAgICAgICJoeXN0ZXJpYSIsICJoeXN0ZXJpYTIiLCAidHVpYyIsICJ3aXJlZ3VhcmQiLCAic3NoIiwgImFueXRscyIKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZm9yZWFjaCAodmFyIG4gaW4gQ29uZmlnU3RvcmUuQ29uZmlnLk5vZGVzKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkobi5SYXdKc29uKSkgY29udGludWU7CiAgICAgICAgICAgICAgICBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBkOwogICAgICAgICAgICAgICAgdHJ5IHsgZCA9IFlhbWxMaXRlLk5vcm1hbGl6ZShKc29uLkRpY3Qobi5SYXdKc29uKSkgYXMgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD47IH0gY2F0Y2ggeyBjb250aW51ZTsgfQogICAgICAgICAgICAgICAgaWYgKGQgPT0gbnVsbCkgY29udGludWU7CiAgICAgICAgICAgICAgICB2YXIgbm9kZVR5cGUgPSBKc29uLlN0cihkLCAidHlwZSIsICIiKS5Ub0xvd2VySW52YXJpYW50KCk7CiAgICAgICAgICAgICAgICBpZiAoIXN1cHBvcnRlZC5Db250YWlucyhub2RlVHlwZSkpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgQ29uZmlnU3RvcmUuTG9nKCJjb3JlIiwgIui3s+i/h+S4jeaUr+aMgeeahOiKgueCueexu+WeizogIiArIG5vZGVUeXBlICsgIiAoIiArIG4uTmFtZSArICIpIiwgIndhcm4iKTsKICAgICAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIEFueVRMUyAvIOmDqOWIhiBUTFMg57O75Y2P6K6u55qE5pyN5Yqh56uv5Lya5qCh6aqMIENsaWVudEhlbGxvIOaMh+e6ue+8jOe8uuWwkeaMh+e6ueaXtuW4uOingeihqOeOsOS4uiBUTFMg5o+h5omL6LaF5pe244CCCiAgICAgICAgICAgICAgICBpZiAobm9kZVR5cGUgPT0gImFueXRscyIgJiYgIWQuQ29udGFpbnNLZXkoImNsaWVudC1maW5nZXJwcmludCIpKSBkWyJjbGllbnQtZmluZ2VycHJpbnQiXSA9ICJjaHJvbWUiOwogICAgICAgICAgICAgICAgZFsibmFtZSJdID0gIm5fIiArIG4uSWQ7CiAgICAgICAgICAgICAgICBwcm94aWVzLkFkZChkKTsKICAgICAgICAgICAgICAgIG5vZGVJZHMuQWRkKG4uSWQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciB2IGluIENvbmZpZ1N0b3JlLkNvbmZpZy5WcG5Qcm9maWxlcykKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaWYgKHYuS2luZCAhPSAid2lyZWd1YXJkIikgY29udGludWU7CiAgICAgICAgICAgICAgICBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBkOwogICAgICAgICAgICAgICAgdHJ5IHsgZCA9IFlhbWxMaXRlLk5vcm1hbGl6ZShTdWJzY3JpcHRpb25QYXJzZXIuUGFyc2VXaXJlR3VhcmQoU2VjcmV0LlVucHJvdGVjdCh2LkNvbmZpZ0VuYyksIHYuTmFtZSkpIGFzIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+OyB9IGNhdGNoIHsgZCA9IG51bGw7IH0KICAgICAgICAgICAgICAgIGlmIChkID09IG51bGwpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgZFsibmFtZSJdID0gIm5fIiArIHYuSWQ7CiAgICAgICAgICAgICAgICBwcm94aWVzLkFkZChkKTsKICAgICAgICAgICAgICAgIG5vZGVJZHMuQWRkKHYuSWQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBwcm94aWVzOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0cmluZyBCdWlsZENvbmZpZ1lhbWwob3V0IERpY3Rpb25hcnk8c3RyaW5nLCBpbnQ+IHBvcnRzKQogICAgICAgIHsKICAgICAgICAgICAgcG9ydHMgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIGludD4oKTsKICAgICAgICAgICAgdmFyIG5vZGVJZHMgPSBuZXcgTGlzdDxzdHJpbmc+KCk7CiAgICAgICAgICAgIHZhciBwcm94aWVzID0gQnVpbGRQcm94aWVzKG91dCBub2RlSWRzKTsKICAgICAgICAgICAgdmFyIGNmZyA9IENvbmZpZ1N0b3JlLkNvbmZpZzsKICAgICAgICAgICAgdmFyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgibWl4ZWQtcG9ydDogMCIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJhbGxvdy1sYW46IGZhbHNlIik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoImJpbmQtYWRkcmVzczogMTI3LjAuMC4xIik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIm1vZGU6IHJ1bGUiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgibG9nLWxldmVsOiBpbmZvIik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoInVuaWZpZWQtZGVsYXk6IHRydWUiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiaXB2NjogdHJ1ZSIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJmaW5kLXByb2Nlc3MtbW9kZTogb2ZmIik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoImdlby1hdXRvLXVwZGF0ZTogZmFsc2UiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiZXh0ZXJuYWwtY29udHJvbGxlcjogMTI3LjAuMC4xOiIgKyBjZmcuU2V0dGluZ3MuQ29yZUFwaVBvcnQpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJzZWNyZXQ6IFwiIiArIF9hcGlTZWNyZXQgKyAiXCIiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiZG5zOiIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgIGVuYWJsZTogdHJ1ZSIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgIGxpc3RlbjogMTI3LjAuMC4xOjAiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICBpcHY2OiBmYWxzZSIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgIGVuaGFuY2VkLW1vZGU6IHJlZGlyLWhvc3QiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICBkZWZhdWx0LW5hbWVzZXJ2ZXI6Iik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIiAgICAtIDIyMy41LjUuNSIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgICAgLSAxMTkuMjkuMjkuMjkiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICBuYW1lc2VydmVyOiIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgICAgLSAyMjMuNS41LjUiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAgIC0gMTE5LjI5LjI5LjI5Iik7CiAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIiAgcHJveHktc2VydmVyLW5hbWVzZXJ2ZXI6Iik7CiAgICAgICAgICAgIHZhciBzdWJQcm94eURucyA9IFN1YnNjcmlwdGlvblByb3h5U2VydmVyRG5zKCk7CiAgICAgICAgICAgIGlmIChzdWJQcm94eURucy5Db3VudCA+IDApCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIC8vIFYxMjog5py65Zy66K6i6ZiF5bi45bim6Ieq5a6a5LmJIERvSCDop6PmnpDoioLngrnln5/lkI3vvJvlhazlhbEgRE5TIOWPr+iDvee7meWHuuWkseaViCBJUO+8jOWvvOiHtCBBbnlUTFMg5Lya6K+d6LaF5pe244CCCiAgICAgICAgICAgICAgICBmb3JlYWNoICh2YXIgdSBpbiBzdWJQcm94eURucykgc2IuQXBwZW5kTGluZSgiICAgIC0gIiArIFlhbWxRdW90ZSh1KSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgICAgLSAyMjMuNS41LjUiKTsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIiAgICAtIDExOS4yOS4yOS4yOSIpOwogICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAgIC0gaHR0cHM6Ly9kbnMuYWxpZG5zLmNvbS9kbnMtcXVlcnkiKTsKICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIiAgICAtIGh0dHBzOi8vZG9oLnB1Yi9kbnMtcXVlcnkiKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJwcm94aWVzOiIpOwogICAgICAgICAgICBpZiAocHJveGllcy5Db3VudCA9PSAwKSBzYi5BcHBlbmRMaW5lKCIgIFtdIik7CiAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIHAgaW4gcHJveGllcykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmQoIiAgIiArIFlhbWxMaXRlLkVtaXRMaXN0SXRlbShwKS5SZXBsYWNlKCJcclxuIiwgIlxuIikuUmVwbGFjZSgiXG4iLCAiXHJcbiAgIikuVHJpbUVuZCgpICsgIlxyXG4iKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJydWxlczoiKTsKICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAtIE1BVENILFJFSkVDVCIpOwogICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCJsaXN0ZW5lcnM6Iik7CiAgICAgICAgICAgIGlmIChub2RlSWRzLkNvdW50ID09IDApIHNiLkFwcGVuZExpbmUoIiAgW10iKTsKICAgICAgICAgICAgZWxzZQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG5vZGVJZHMuQ291bnQ7IGkrKykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpbnQgcG9ydCA9IEJhc2VOb2RlUG9ydCArIGk7CiAgICAgICAgICAgICAgICAgICAgcG9ydHNbbm9kZUlkc1tpXV0gPSBwb3J0OwogICAgICAgICAgICAgICAgICAgIHNiLkFwcGVuZExpbmUoIiAgLSBuYW1lOiBpbl8iICsgaSk7CiAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAgIHR5cGU6IG1peGVkIik7CiAgICAgICAgICAgICAgICAgICAgc2IuQXBwZW5kTGluZSgiICAgIHBvcnQ6ICIgKyBwb3J0KTsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgICAgbGlzdGVuOiAxMjcuMC4wLjEiKTsKICAgICAgICAgICAgICAgICAgICBzYi5BcHBlbmRMaW5lKCIgICAgcHJveHk6IG5fIiArIG5vZGVJZHNbaV0pOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzYi5Ub1N0cmluZygpOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIFlhbWxRdW90ZShzdHJpbmcgdikKICAgICAgICB7CiAgICAgICAgICAgIHJldHVybiAiJyIgKyAodiA/PyAiIikuUmVwbGFjZSgiJyIsICInJyIpICsgIiciOwogICAgICAgIH0KCiAgICAgICAgLy8vIDxzdW1tYXJ5PlYxMjog5rGH5oC76K6i6ZiFIGRucy5wcm94eS1zZXJ2ZXItbmFtZXNlcnZlcu+8iOWOu+mHje+8jOS/neaMgemhuuW6j++8ieOAgjwvc3VtbWFyeT4KICAgICAgICBwcml2YXRlIHN0YXRpYyBMaXN0PHN0cmluZz4gU3Vic2NyaXB0aW9uUHJveHlTZXJ2ZXJEbnMoKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHJlc3VsdCA9IG5ldyBMaXN0PHN0cmluZz4oKTsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGZvcmVhY2ggKHZhciBzIGluIENvbmZpZ1N0b3JlLkNvbmZpZy5TdWJzY3JpcHRpb25zKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIGlmIChzdHJpbmcuSXNOdWxsT3JFbXB0eShzLkRuc0pzb24pKSBjb250aW51ZTsKICAgICAgICAgICAgICAgICAgICBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBkaWN0OwogICAgICAgICAgICAgICAgICAgIHRyeSB7IGRpY3QgPSBZYW1sTGl0ZS5Ob3JtYWxpemUoSnNvbi5EaWN0KHMuRG5zSnNvbikpIGFzIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+OyB9CiAgICAgICAgICAgICAgICAgICAgY2F0Y2ggeyBjb250aW51ZTsgfQogICAgICAgICAgICAgICAgICAgIGlmIChkaWN0ID09IG51bGwpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIG9iamVjdCB2OwogICAgICAgICAgICAgICAgICAgIGlmICghZGljdC5UcnlHZXRWYWx1ZSgicHJveHktc2VydmVyLW5hbWVzZXJ2ZXIiLCBvdXQgdikpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIHZhciBsaXN0ID0gdiBhcyBMaXN0PG9iamVjdD47CiAgICAgICAgICAgICAgICAgICAgaWYgKGxpc3QgPT0gbnVsbCkgY29udGludWU7CiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGl0IGluIGxpc3QpCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICB2YXIgdSA9IGl0IGFzIHN0cmluZzsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFzdHJpbmcuSXNOdWxsT3JFbXB0eSh1KSAmJiAhcmVzdWx0LkNvbnRhaW5zKHUpKSByZXN1bHQuQWRkKHUpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdDsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyB2b2lkIFN5bmMoKQogICAgICAgIHsKICAgICAgICAgICAgbG9jayAoX2dhdGUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHRyeQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHZhciBjZmcgPSBDb25maWdTdG9yZS5Db25maWc7CiAgICAgICAgICAgICAgICAgICAgaWYgKCFjZmcuU2V0dGluZ3MuQXV0b1N0YXJ0Q29yZSkKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIFN0b3BMb2NrZWQoKTsKICAgICAgICAgICAgICAgICAgICAgICAgTGFzdEVycm9yID0gIiI7CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKF9hcGlTZWNyZXQuTGVuZ3RoID09IDApIF9hcGlTZWNyZXQgPSBKc29uLlJhbmRvbUhleCgxNik7CiAgICAgICAgICAgICAgICAgICAgdmFyIGV4ZSA9IE1paG9tb1BhdGgoKTsKICAgICAgICAgICAgICAgICAgICBpZiAoIUZpbGUuRXhpc3RzKGV4ZSkpIHsgTGFzdEVycm9yID0gIuacquaJvuWIsCBtaWhvbW8g5YaF5qC4OiAiICsgZXhlOyBDb25maWdTdG9yZS5Mb2coImNvcmUiLCBMYXN0RXJyb3IsICJlcnJvciIpOyByZXR1cm47IH0KICAgICAgICAgICAgICAgICAgICB2YXIgcG9ydHMgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIGludD4oKTsKICAgICAgICAgICAgICAgICAgICB2YXIgeWFtbCA9IEJ1aWxkQ29uZmlnWWFtbChvdXQgcG9ydHMpOwogICAgICAgICAgICAgICAgICAgIERpcmVjdG9yeS5DcmVhdGVEaXJlY3RvcnkoUGF0aC5HZXREaXJlY3RvcnlOYW1lKEFwcFBhdGhzLkNvcmVDb25maWdGaWxlKSk7CiAgICAgICAgICAgICAgICAgICAgRmlsZS5Xcml0ZUFsbFRleHQoQXBwUGF0aHMuQ29yZUNvbmZpZ0ZpbGUsIHlhbWwsIG5ldyBVVEY4RW5jb2RpbmcoZmFsc2UpKTsKICAgICAgICAgICAgICAgICAgICBfbm9kZVBvcnRzLkNsZWFyKCk7CiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGt2IGluIHBvcnRzKSBfbm9kZVBvcnRzW2t2LktleV0gPSBrdi5WYWx1ZTsKICAgICAgICAgICAgICAgICAgICBpZiAoUnVubmluZykKICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRyeQogICAgICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBob3QgcmVsb2FkIHZpYSBBUEkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBib2R5ID0gIntcInBhdGhcIjoiICsgSnNvbi5UbyhBcHBQYXRocy5Db3JlQ29uZmlnRmlsZSkgKyAifSI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBcGlSYXcoIlBVVCIsICIvY29uZmlncz9mb3JjZT10cnVlIiwgYm9keSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMYXN0RXJyb3IgPSAiIjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLkxvZygiY29yZSIsICLlhoXmoLjphY3nva7lt7Lng63ph43ovb3vvIgiICsgcG9ydHMuQ291bnQgKyAiIOadoee6v+i3r++8iSIsICJpbmZvIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgY2F0Y2ggeyBTdG9wTG9ja2VkKCk7IH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgTGFzdEVycm9yID0gIiI7CiAgICAgICAgICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICB2YXIgbG9nRGlyID0gUGF0aC5Db21iaW5lKEFwcFBhdGhzLkRhdGFEaXIsICJsb2dzIik7CiAgICAgICAgICAgICAgICAgICAgICAgIERpcmVjdG9yeS5DcmVhdGVEaXJlY3RvcnkobG9nRGlyKTsKICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGxvZ0ZpbGUgPSBQYXRoLkNvbWJpbmUobG9nRGlyLCAibWlob21vLmxvZyIpOwogICAgICAgICAgICAgICAgICAgICAgICBpZiAoRmlsZS5FeGlzdHMobG9nRmlsZSkgJiYgbmV3IEZpbGVJbmZvKGxvZ0ZpbGUpLkxlbmd0aCA+IDIgKiAxMDI0ICogMTAyNCkgRmlsZS5Xcml0ZUFsbFRleHQobG9nRmlsZSwgIiIpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjYXRjaCB7IH0KICAgICAgICAgICAgICAgICAgICB2YXIgcHNpID0gbmV3IFByb2Nlc3NTdGFydEluZm8KICAgICAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVOYW1lID0gZXhlLAogICAgICAgICAgICAgICAgICAgICAgICBBcmd1bWVudHMgPSAiLWQgXCIiICsgUGF0aC5HZXREaXJlY3RvcnlOYW1lKEFwcFBhdGhzLkNvcmVDb25maWdGaWxlKSArICJcIiAtZiBcIiIgKyBBcHBQYXRocy5Db3JlQ29uZmlnRmlsZSArICJcIiIsCiAgICAgICAgICAgICAgICAgICAgICAgIFVzZVNoZWxsRXhlY3V0ZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICBDcmVhdGVOb1dpbmRvdyA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgIFJlZGlyZWN0U3RhbmRhcmRFcnJvciA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgIFJlZGlyZWN0U3RhbmRhcmRPdXRwdXQgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICBXb3JraW5nRGlyZWN0b3J5ID0gUGF0aC5HZXREaXJlY3RvcnlOYW1lKEFwcFBhdGhzLkNvcmVDb25maWdGaWxlKQogICAgICAgICAgICAgICAgICAgIH07CiAgICAgICAgICAgICAgICAgICAgX3Byb2MgPSBQcm9jZXNzLlN0YXJ0KHBzaSk7CiAgICAgICAgICAgICAgICAgICAgX3Byb2MuRXJyb3JEYXRhUmVjZWl2ZWQgKz0gKHMsIGUpID0+IHsgaWYgKCFzdHJpbmcuSXNOdWxsT3JFbXB0eShlLkRhdGEpKSB7IExhc3RFcnJvciA9IGUuRGF0YTsgQXBwZW5kQ29yZUxvZyhlLkRhdGEpOyB9IH07CiAgICAgICAgICAgICAgICAgICAgX3Byb2MuT3V0cHV0RGF0YVJlY2VpdmVkICs9IChzLCBlKSA9PiB7IGlmICghc3RyaW5nLklzTnVsbE9yRW1wdHkoZS5EYXRhKSkgQXBwZW5kQ29yZUxvZyhlLkRhdGEpOyB9OwogICAgICAgICAgICAgICAgICAgIF9wcm9jLkJlZ2luRXJyb3JSZWFkTGluZSgpOwogICAgICAgICAgICAgICAgICAgIF9wcm9jLkJlZ2luT3V0cHV0UmVhZExpbmUoKTsKICAgICAgICAgICAgICAgICAgICAvLyB3YWl0IGZvciBBUEkKICAgICAgICAgICAgICAgICAgICBib29sIHJlYWR5ID0gZmFsc2U7CiAgICAgICAgICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCA1MDsgaSsrKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgU3lzdGVtLlRocmVhZGluZy5UaHJlYWQuU2xlZXAoMTUwKTsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsgdmFyIHYgPSBBcGlSYXcoIkdFVCIsICIvdmVyc2lvbiIsIG51bGwpOyBpZiAoIXN0cmluZy5Jc051bGxPckVtcHR5KHYpKSB7IHJlYWR5ID0gdHJ1ZTsgYnJlYWs7IH0gfSBjYXRjaCB7IH0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsgaWYgKF9wcm9jICE9IG51bGwgJiYgX3Byb2MuSGFzRXhpdGVkKSBicmVhazsgfSBjYXRjaCB7IH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlYWR5KQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgTGFzdEVycm9yID0gIiI7CiAgICAgICAgICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLkxvZygiY29yZSIsICLlhoXmoLjlt7LlkK/liqjvvIgiICsgcG9ydHMuQ291bnQgKyAiIOadoee6v+i3r++8iSIsICJpbmZvIik7CiAgICAgICAgICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLlNhdmUoKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZWxzZQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGVyciA9IHN0cmluZy5Jc051bGxPckVtcHR5KExhc3RFcnJvcikgPyAi5YaF5qC45ZCv5Yqo6LaF5pe25oiW5byC5bi46YCA5Ye6IiA6IExhc3RFcnJvcjsKICAgICAgICAgICAgICAgICAgICAgICAgTGFzdEVycm9yID0gZXJyOwogICAgICAgICAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2coImNvcmUiLCAi5YaF5qC45ZCv5Yqo5aSx6LSlOiAiICsgZXJyLCAiZXJyb3IiKTsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsgaWYgKF9wcm9jICE9IG51bGwgJiYgIV9wcm9jLkhhc0V4aXRlZCkgX3Byb2MuS2lsbCgpOyB9IGNhdGNoIHsgfQogICAgICAgICAgICAgICAgICAgICAgICBfcHJvYyA9IG51bGw7CiAgICAgICAgICAgICAgICAgICAgICAgIENvbmZpZ1N0b3JlLlNhdmUoKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYXRjaCAoRXhjZXB0aW9uIGV4KSB7IExhc3RFcnJvciA9IGV4Lk1lc3NhZ2U7IHRyeSB7IENvbmZpZ1N0b3JlLkxvZygiY29yZSIsICLlhoXmoLjlkIzmraXlvILluLg6ICIgKyBleC5NZXNzYWdlLCAiZXJyb3IiKTsgfSBjYXRjaCB7IH0gfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgdm9pZCBTdG9wKCkKICAgICAgICB7CiAgICAgICAgICAgIGxvY2sgKF9nYXRlKSB7IFN0b3BMb2NrZWQoKTsgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSB2b2lkIFN0b3BMb2NrZWQoKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5IHsgaWYgKF9wcm9jICE9IG51bGwgJiYgIV9wcm9jLkhhc0V4aXRlZCkgeyBfcHJvYy5LaWxsKCk7IF9wcm9jLldhaXRGb3JFeGl0KDMwMDApOyB9IH0gY2F0Y2ggeyB9CiAgICAgICAgICAgIF9wcm9jID0gbnVsbDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHZvaWQgQXBwZW5kQ29yZUxvZyhzdHJpbmcgbGluZSkKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgbG9nRGlyID0gUGF0aC5Db21iaW5lKEFwcFBhdGhzLkRhdGFEaXIsICJsb2dzIik7CiAgICAgICAgICAgICAgICBsb2NrIChfbG9nR2F0ZSkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBEaXJlY3RvcnkuQ3JlYXRlRGlyZWN0b3J5KGxvZ0Rpcik7CiAgICAgICAgICAgICAgICAgICAgRmlsZS5BcHBlbmRBbGxUZXh0KFBhdGguQ29tYmluZShsb2dEaXIsICJtaWhvbW8ubG9nIiksIERhdGVUaW1lLk5vdy5Ub1N0cmluZygiSEg6bW06c3MuZmZmIikgKyAiICIgKyBsaW5lICsgRW52aXJvbm1lbnQuTmV3TGluZSwgbmV3IFVURjhFbmNvZGluZyhmYWxzZSkpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBsb25nIENvcmVMb2dMZW5ndGgoKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBmID0gUGF0aC5Db21iaW5lKEFwcFBhdGhzLkRhdGFEaXIsICJsb2dzIiwgIm1paG9tby5sb2ciKTsKICAgICAgICAgICAgICAgIHJldHVybiBGaWxlLkV4aXN0cyhmKSA/IG5ldyBGaWxlSW5mbyhmKS5MZW5ndGggOiAwOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgcmV0dXJuIDA7IH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIFJlYWRDb3JlTG9nU2luY2UobG9uZyBvZmZzZXQpCiAgICAgICAgewogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdmFyIGYgPSBQYXRoLkNvbWJpbmUoQXBwUGF0aHMuRGF0YURpciwgImxvZ3MiLCAibWlob21vLmxvZyIpOwogICAgICAgICAgICAgICAgaWYgKCFGaWxlLkV4aXN0cyhmKSkgcmV0dXJuICIiOwogICAgICAgICAgICAgICAgdXNpbmcgKHZhciBmcyA9IG5ldyBGaWxlU3RyZWFtKGYsIEZpbGVNb2RlLk9wZW4sIEZpbGVBY2Nlc3MuUmVhZCwgRmlsZVNoYXJlLlJlYWRXcml0ZSB8IEZpbGVTaGFyZS5EZWxldGUpKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIGlmIChvZmZzZXQgPiBmcy5MZW5ndGgpIG9mZnNldCA9IDA7CiAgICAgICAgICAgICAgICAgICAgZnMuU2VlayhvZmZzZXQsIFNlZWtPcmlnaW4uQmVnaW4pOwogICAgICAgICAgICAgICAgICAgIHVzaW5nICh2YXIgc3IgPSBuZXcgU3RyZWFtUmVhZGVyKGZzLCBFbmNvZGluZy5VVEY4KSkgcmV0dXJuIHNyLlJlYWRUb0VuZCgpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgcmV0dXJuICIiOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RyaW5nIEFwaVJhdyhzdHJpbmcgbWV0aG9kLCBzdHJpbmcgcGF0aCwgc3RyaW5nIGJvZHkpCiAgICAgICAgewogICAgICAgICAgICB2YXIgdXJsID0gImh0dHA6Ly8xMjcuMC4wLjE6IiArIENvbmZpZ1N0b3JlLkNvbmZpZy5TZXR0aW5ncy5Db3JlQXBpUG9ydCArIHBhdGg7CiAgICAgICAgICAgIHZhciByZXEgPSAoSHR0cFdlYlJlcXVlc3QpV2ViUmVxdWVzdC5DcmVhdGUodXJsKTsKICAgICAgICAgICAgcmVxLk1ldGhvZCA9IG1ldGhvZDsKICAgICAgICAgICAgcmVxLlRpbWVvdXQgPSAxNTAwMDsKICAgICAgICAgICAgcmVxLlByb3h5ID0gbnVsbDsKICAgICAgICAgICAgcmVxLkhlYWRlcnNbIkF1dGhvcml6YXRpb24iXSA9ICJCZWFyZXIgIiArIF9hcGlTZWNyZXQ7CiAgICAgICAgICAgIGlmIChib2R5ICE9IG51bGwpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHJlcS5Db250ZW50VHlwZSA9ICJhcHBsaWNhdGlvbi9qc29uIjsKICAgICAgICAgICAgICAgIHZhciBiID0gRW5jb2RpbmcuVVRGOC5HZXRCeXRlcyhib2R5KTsKICAgICAgICAgICAgICAgIHJlcS5Db250ZW50TGVuZ3RoID0gYi5MZW5ndGg7CiAgICAgICAgICAgICAgICB1c2luZyAodmFyIHMgPSByZXEuR2V0UmVxdWVzdFN0cmVhbSgpKSBzLldyaXRlKGIsIDAsIGIuTGVuZ3RoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgdXNpbmcgKHZhciByZXNwID0gKEh0dHBXZWJSZXNwb25zZSlyZXEuR2V0UmVzcG9uc2UoKSkKICAgICAgICAgICAgICAgIHVzaW5nICh2YXIgc3IgPSBuZXcgU3RyZWFtUmVhZGVyKHJlc3AuR2V0UmVzcG9uc2VTdHJlYW0oKSwgRW5jb2RpbmcuVVRGOCkpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHNyLlJlYWRUb0VuZCgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChXZWJFeGNlcHRpb24gd2UpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHN0cmluZyBtc2cgPSB3ZS5NZXNzYWdlOwogICAgICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHdlLlJlc3BvbnNlICE9IG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgIHVzaW5nICh2YXIgc3IgPSBuZXcgU3RyZWFtUmVhZGVyKHdlLlJlc3BvbnNlLkdldFJlc3BvbnNlU3RyZWFtKCksIEVuY29kaW5nLlVURjgpKSBtc2cgPSBzci5SZWFkVG9FbmQoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEV4Y2VwdGlvbihtc2cpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLy8gPHN1bW1hcnk+TWVhc3VyZSBkZWxheSBvZiBhIG5vZGUgdmlhIG1paG9tbyBBUEkuIFJldHVybnMgbXMgb3IgLTEgb24gZmFpbHVyZS48L3N1bW1hcnk+CiAgICAgICAgcHVibGljIGludCBUZXN0RGVsYXkoc3RyaW5nIG5vZGVJZCwgc3RyaW5nIHRlc3RVcmwsIGludCB0aW1lb3V0TXMpCiAgICAgICAgewogICAgICAgICAgICBzdHJpbmcgZXJyb3I7CiAgICAgICAgICAgIHJldHVybiBUZXN0RGVsYXkobm9kZUlkLCB0ZXN0VXJsLCB0aW1lb3V0TXMsIG91dCBlcnJvcik7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgaW50IFRlc3REZWxheShzdHJpbmcgbm9kZUlkLCBzdHJpbmcgdGVzdFVybCwgaW50IHRpbWVvdXRNcywgb3V0IHN0cmluZyBlcnJvcikKICAgICAgICB7CiAgICAgICAgICAgIGVycm9yID0gIiI7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgbmFtZSA9IFVyaS5Fc2NhcGVEYXRhU3RyaW5nKCJuXyIgKyBub2RlSWQpOwogICAgICAgICAgICAgICAgdmFyIHUgPSBVcmkuRXNjYXBlRGF0YVN0cmluZyh0ZXN0VXJsKTsKICAgICAgICAgICAgICAgIHZhciByYXcgPSBBcGlSYXcoIkdFVCIsICIvcHJveGllcy8iICsgbmFtZSArICIvZGVsYXk/dGltZW91dD0iICsgdGltZW91dE1zICsgIiZ1cmw9IiArIHUsIG51bGwpOwogICAgICAgICAgICAgICAgdmFyIGQgPSBKc29uLkRpY3QocmF3KTsKICAgICAgICAgICAgICAgIGludCBkZWxheSA9IEpzb24uSW50KGQsICJkZWxheSIsIC0xKTsKICAgICAgICAgICAgICAgIGlmIChkZWxheSA8IDApIGVycm9yID0gSnNvbi5TdHIoZCwgIm1lc3NhZ2UiLCByYXcpOwogICAgICAgICAgICAgICAgcmV0dXJuIGRlbGF5OwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBtc2cgPSBleC5NZXNzYWdlOwogICAgICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdmFyIGQgPSBKc29uLkRpY3QobXNnKTsKICAgICAgICAgICAgICAgICAgICBpZiAoZCAhPSBudWxsICYmIGQuQ29udGFpbnNLZXkoIm1lc3NhZ2UiKSkgbXNnID0gSnNvbi5TdHIoZCwgIm1lc3NhZ2UiLCBtc2cpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2F0Y2ggeyB9CiAgICAgICAgICAgICAgICBlcnJvciA9IG1zZzsKICAgICAgICAgICAgICAgIHJldHVybiAtMTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Linq;
+using System.Net;
+using System.Text;
+
+namespace AILink
+{
+    /// <summary>Manages the bundled mihomo (Clash Meta) core and its REST API.</summary>
+    public class CoreManager
+    {
+        public static CoreManager Instance { get; } = new CoreManager();
+
+        private Process _proc;
+        private string _apiSecret = "";
+        private readonly Dictionary<string, int> _nodePorts = new Dictionary<string, int>();
+        private readonly object _gate = new object();
+        private static readonly object _logGate = new object();
+        public const int BaseNodePort = 18100;
+        public bool Running { get { try { return _proc != null && !_proc.HasExited; } catch { return false; } } }
+        public string LastError { get; private set; } = "";
+
+        public int PortForNode(string nodeId)
+        {
+            lock (_gate) { int p; return _nodePorts.TryGetValue(nodeId ?? "", out p) ? p : 0; }
+        }
+
+        public string MihomoPath()
+        {
+            var exe = AppPaths.MihomoExe;
+            if (File.Exists(exe)) return exe;
+            var alt = Path.Combine(AppPaths.CoreDir, "mihomo-windows-amd64-compatible.exe");
+            if (File.Exists(alt)) return alt;
+            return exe;
+        }
+
+        public List<Dictionary<string, object>> BuildProxies(out List<string> nodeIds)
+        {
+            var proxies = new List<Dictionary<string, object>>();
+            nodeIds = new List<string>();
+            var supported = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            {
+                "ss", "ssr", "vmess", "vless", "trojan", "snell", "http", "socks5",
+                "hysteria", "hysteria2", "tuic", "wireguard", "ssh", "anytls"
+            };
+            foreach (var n in ConfigStore.Config.Nodes)
+            {
+                if (string.IsNullOrEmpty(n.RawJson)) continue;
+                Dictionary<string, object> d;
+                try { d = YamlLite.Normalize(Json.Dict(n.RawJson)) as Dictionary<string, object>; } catch { continue; }
+                if (d == null) continue;
+                var nodeType = Json.Str(d, "type", "").ToLowerInvariant();
+                if (!supported.Contains(nodeType))
+                {
+                    ConfigStore.Log("core", "跳过不支持的节点类型: " + nodeType + " (" + n.Name + ")", "warn");
+                    continue;
+                }
+                // AnyTLS / 部分 TLS 系协议的服务端会校验 ClientHello 指纹，缺少指纹时常见表现为 TLS 握手超时。
+                if (nodeType == "anytls" && !d.ContainsKey("client-fingerprint")) d["client-fingerprint"] = "chrome";
+                d["name"] = "n_" + n.Id;
+                proxies.Add(d);
+                nodeIds.Add(n.Id);
+            }
+            foreach (var v in ConfigStore.Config.VpnProfiles)
+            {
+                if (v.Kind != "wireguard") continue;
+                Dictionary<string, object> d;
+                try { d = YamlLite.Normalize(SubscriptionParser.ParseWireGuard(Secret.Unprotect(v.ConfigEnc), v.Name)) as Dictionary<string, object>; } catch { d = null; }
+                if (d == null) continue;
+                d["name"] = "n_" + v.Id;
+                proxies.Add(d);
+                nodeIds.Add(v.Id);
+            }
+            return proxies;
+        }
+
+        public string BuildConfigYaml(out Dictionary<string, int> ports)
+        {
+            ports = new Dictionary<string, int>();
+            var nodeIds = new List<string>();
+            var proxies = BuildProxies(out nodeIds);
+            var cfg = ConfigStore.Config;
+            var sb = new StringBuilder();
+            sb.AppendLine("mixed-port: 0");
+            sb.AppendLine("allow-lan: false");
+            sb.AppendLine("bind-address: 127.0.0.1");
+            sb.AppendLine("mode: rule");
+            sb.AppendLine("log-level: info");
+            sb.AppendLine("unified-delay: true");
+            sb.AppendLine("ipv6: true");
+            sb.AppendLine("find-process-mode: off");
+            sb.AppendLine("geo-auto-update: false");
+            sb.AppendLine("external-controller: 127.0.0.1:" + cfg.Settings.CoreApiPort);
+            sb.AppendLine("secret: \"" + _apiSecret + "\"");
+            sb.AppendLine("dns:");
+            sb.AppendLine("  enable: true");
+            sb.AppendLine("  listen: 127.0.0.1:0");
+            sb.AppendLine("  ipv6: false");
+            sb.AppendLine("  enhanced-mode: redir-host");
+            sb.AppendLine("  default-nameserver:");
+            sb.AppendLine("    - 223.5.5.5");
+            sb.AppendLine("    - 119.29.29.29");
+            sb.AppendLine("  nameserver:");
+            sb.AppendLine("    - 223.5.5.5");
+            sb.AppendLine("    - 119.29.29.29");
+            sb.AppendLine("  proxy-server-nameserver:");
+            var subProxyDns = SubscriptionProxyServerDns();
+            if (subProxyDns.Count > 0)
+            {
+                // V12: 机场订阅常带自定义 DoH 解析节点域名；公共 DNS 可能给出失效 IP，导致 AnyTLS 会话超时。
+                foreach (var u in subProxyDns) sb.AppendLine("    - " + YamlQuote(u));
+            }
+            else
+            {
+                sb.AppendLine("    - 223.5.5.5");
+                sb.AppendLine("    - 119.29.29.29");
+                sb.AppendLine("    - https://dns.alidns.com/dns-query");
+                sb.AppendLine("    - https://doh.pub/dns-query");
+            }
+            sb.AppendLine("proxies:");
+            if (proxies.Count == 0) sb.AppendLine("  []");
+            else
+            {
+                foreach (var p in proxies)
+                {
+                    sb.Append("  " + YamlLite.EmitListItem(p).Replace("\r\n", "\n").Replace("\n", "\r\n  ").TrimEnd() + "\r\n");
+                }
+            }
+            sb.AppendLine("rules:");
+            sb.AppendLine("  - MATCH,REJECT");
+            sb.AppendLine("listeners:");
+            if (nodeIds.Count == 0) sb.AppendLine("  []");
+            else
+            {
+                for (int i = 0; i < nodeIds.Count; i++)
+                {
+                    int port = BaseNodePort + i;
+                    ports[nodeIds[i]] = port;
+                    sb.AppendLine("  - name: in_" + i);
+                    sb.AppendLine("    type: mixed");
+                    sb.AppendLine("    port: " + port);
+                    sb.AppendLine("    listen: 127.0.0.1");
+                    sb.AppendLine("    proxy: n_" + nodeIds[i]);
+                }
+            }
+            return sb.ToString();
+        }
+
+        private static string YamlQuote(string v)
+        {
+            return "'" + (v ?? "").Replace("'", "''") + "'";
+        }
+
+        /// <summary>V12: 汇总订阅 dns.proxy-server-nameserver（去重，保持顺序）。</summary>
+        private static List<string> SubscriptionProxyServerDns()
+        {
+            var result = new List<string>();
+            try
+            {
+                foreach (var s in ConfigStore.Config.Subscriptions)
+                {
+                    if (string.IsNullOrEmpty(s.DnsJson)) continue;
+                    Dictionary<string, object> dict;
+                    try { dict = YamlLite.Normalize(Json.Dict(s.DnsJson)) as Dictionary<string, object>; }
+                    catch { continue; }
+                    if (dict == null) continue;
+                    object v;
+                    if (!dict.TryGetValue("proxy-server-nameserver", out v)) continue;
+                    var list = v as List<object>;
+                    if (list == null) continue;
+                    foreach (var it in list)
+                    {
+                        var u = it as string;
+                        if (!string.IsNullOrEmpty(u) && !result.Contains(u)) result.Add(u);
+                    }
+                }
+            }
+            catch { }
+            return result;
+        }
+
+        public void Sync()
+        {
+            lock (_gate)
+            {
+                try
+                {
+                    var cfg = ConfigStore.Config;
+                    if (!cfg.Settings.AutoStartCore)
+                    {
+                        StopLocked();
+                        LastError = "";
+                        return;
+                    }
+                    if (_apiSecret.Length == 0) _apiSecret = Json.RandomHex(16);
+                    var exe = MihomoPath();
+                    if (!File.Exists(exe)) { LastError = "未找到 mihomo 内核: " + exe; ConfigStore.Log("core", LastError, "error"); return; }
+                    var ports = new Dictionary<string, int>();
+                    var yaml = BuildConfigYaml(out ports);
+                    Directory.CreateDirectory(Path.GetDirectoryName(AppPaths.CoreConfigFile));
+                    File.WriteAllText(AppPaths.CoreConfigFile, yaml, new UTF8Encoding(false));
+                    _nodePorts.Clear();
+                    foreach (var kv in ports) _nodePorts[kv.Key] = kv.Value;
+                    if (Running)
+                    {
+                        try
+                        {
+                            // hot reload via API
+                            var body = "{\"path\":" + Json.To(AppPaths.CoreConfigFile) + "}";
+                            ApiRaw("PUT", "/configs?force=true", body);
+                            LastError = "";
+                            ConfigStore.Log("core", "内核配置已热重载（" + ports.Count + " 条线路）", "info");
+                            return;
+                        }
+                        catch { StopLocked(); }
+                    }
+                    LastError = "";
+                    try
+                    {
+                        var logDir = Path.Combine(AppPaths.DataDir, "logs");
+                        Directory.CreateDirectory(logDir);
+                        var logFile = Path.Combine(logDir, "mihomo.log");
+                        if (File.Exists(logFile) && new FileInfo(logFile).Length > 2 * 1024 * 1024) File.WriteAllText(logFile, "");
+                    }
+                    catch { }
+                    var psi = new ProcessStartInfo
+                    {
+                        FileName = exe,
+                        Arguments = "-d \"" + Path.GetDirectoryName(AppPaths.CoreConfigFile) + "\" -f \"" + AppPaths.CoreConfigFile + "\"",
+                        UseShellExecute = false,
+                        CreateNoWindow = true,
+                        RedirectStandardError = true,
+                        RedirectStandardOutput = true,
+                        WorkingDirectory = Path.GetDirectoryName(AppPaths.CoreConfigFile)
+                    };
+                    _proc = Process.Start(psi);
+                    _proc.ErrorDataReceived += (s, e) => { if (!string.IsNullOrEmpty(e.Data)) { LastError = e.Data; AppendCoreLog(e.Data); } };
+                    _proc.OutputDataReceived += (s, e) => { if (!string.IsNullOrEmpty(e.Data)) AppendCoreLog(e.Data); };
+                    _proc.BeginErrorReadLine();
+                    _proc.BeginOutputReadLine();
+                    // wait for API
+                    bool ready = false;
+                    for (int i = 0; i < 50; i++)
+                    {
+                        System.Threading.Thread.Sleep(150);
+                        try { var v = ApiRaw("GET", "/version", null); if (!string.IsNullOrEmpty(v)) { ready = true; break; } } catch { }
+                        try { if (_proc != null && _proc.HasExited) break; } catch { }
+                    }
+                    if (ready)
+                    {
+                        LastError = "";
+                        ConfigStore.Log("core", "内核已启动（" + ports.Count + " 条线路）", "info");
+                        ConfigStore.Save();
+                    }
+                    else
+                    {
+                        var err = string.IsNullOrEmpty(LastError) ? "内核启动超时或异常退出" : LastError;
+                        LastError = err;
+                        ConfigStore.Log("core", "内核启动失败: " + err, "error");
+                        try { if (_proc != null && !_proc.HasExited) _proc.Kill(); } catch { }
+                        _proc = null;
+                        ConfigStore.Save();
+                    }
+                }
+                catch (Exception ex) { LastError = ex.Message; try { ConfigStore.Log("core", "内核同步异常: " + ex.Message, "error"); } catch { } }
+            }
+        }
+
+        public void Stop()
+        {
+            lock (_gate) { StopLocked(); }
+        }
+
+        private void StopLocked()
+        {
+            try { if (_proc != null && !_proc.HasExited) { _proc.Kill(); _proc.WaitForExit(3000); } } catch { }
+            _proc = null;
+        }
+
+        private static void AppendCoreLog(string line)
+        {
+            try
+            {
+                var logDir = Path.Combine(AppPaths.DataDir, "logs");
+                lock (_logGate)
+                {
+                    Directory.CreateDirectory(logDir);
+                    File.AppendAllText(Path.Combine(logDir, "mihomo.log"), DateTime.Now.ToString("HH:mm:ss.fff") + " " + line + Environment.NewLine, new UTF8Encoding(false));
+                }
+            }
+            catch { }
+        }
+
+        public static long CoreLogLength()
+        {
+            try
+            {
+                var f = Path.Combine(AppPaths.DataDir, "logs", "mihomo.log");
+                return File.Exists(f) ? new FileInfo(f).Length : 0;
+            }
+            catch { return 0; }
+        }
+
+        public static string ReadCoreLogSince(long offset)
+        {
+            try
+            {
+                var f = Path.Combine(AppPaths.DataDir, "logs", "mihomo.log");
+                if (!File.Exists(f)) return "";
+                using (var fs = new FileStream(f, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
+                {
+                    if (offset > fs.Length) offset = 0;
+                    fs.Seek(offset, SeekOrigin.Begin);
+                    using (var sr = new StreamReader(fs, Encoding.UTF8)) return sr.ReadToEnd();
+                }
+            }
+            catch { return ""; }
+        }
+
+        public string ApiRaw(string method, string path, string body)
+        {
+            var url = "http://127.0.0.1:" + ConfigStore.Config.Settings.CoreApiPort + path;
+            var req = (HttpWebRequest)WebRequest.Create(url);
+            req.Method = method;
+            req.Timeout = 15000;
+            req.Proxy = null;
+            req.Headers["Authorization"] = "Bearer " + _apiSecret;
+            if (body != null)
+            {
+                req.ContentType = "application/json";
+                var b = Encoding.UTF8.GetBytes(body);
+                req.ContentLength = b.Length;
+                using (var s = req.GetRequestStream()) s.Write(b, 0, b.Length);
+            }
+            try
+            {
+                using (var resp = (HttpWebResponse)req.GetResponse())
+                using (var sr = new StreamReader(resp.GetResponseStream(), Encoding.UTF8))
+                    return sr.ReadToEnd();
+            }
+            catch (WebException we)
+            {
+                string msg = we.Message;
+                try
+                {
+                    if (we.Response != null)
+                        using (var sr = new StreamReader(we.Response.GetResponseStream(), Encoding.UTF8)) msg = sr.ReadToEnd();
+                }
+                catch { }
+                throw new Exception(msg);
+            }
+        }
+
+        /// <summary>Measure delay of a node via mihomo API. Returns ms or -1 on failure.</summary>
+        public int TestDelay(string nodeId, string testUrl, int timeoutMs)
+        {
+            string error;
+            return TestDelay(nodeId, testUrl, timeoutMs, out error);
+        }
+
+        public int TestDelay(string nodeId, string testUrl, int timeoutMs, out string error)
+        {
+            error = "";
+            try
+            {
+                var name = Uri.EscapeDataString("n_" + nodeId);
+                var u = Uri.EscapeDataString(testUrl);
+                var raw = ApiRaw("GET", "/proxies/" + name + "/delay?timeout=" + timeoutMs + "&url=" + u, null);
+                var d = Json.Dict(raw);
+                int delay = Json.Int(d, "delay", -1);
+                if (delay < 0) error = Json.Str(d, "message", raw);
+                return delay;
+            }
+            catch (Exception ex)
+            {
+                var msg = ex.Message;
+                try
+                {
+                    var d = Json.Dict(msg);
+                    if (d != null && d.ContainsKey("message")) msg = Json.Str(d, "message", msg);
+                }
+                catch { }
+                error = msg;
+                return -1;
+            }
+        }
+    }
+}

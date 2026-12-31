@@ -1,1 +1,108 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLlNlY3VyaXR5LkNyeXB0b2dyYXBoeTsKdXNpbmcgU3lzdGVtLlRleHQ7CnVzaW5nIFN5c3RlbS5XZWIuU2NyaXB0LlNlcmlhbGl6YXRpb247CgpuYW1lc3BhY2UgQUlMaW5rCnsKICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgSnNvbgogICAgewogICAgICAgIHByaXZhdGUgc3RhdGljIEphdmFTY3JpcHRTZXJpYWxpemVyIE5ldygpCiAgICAgICAgewogICAgICAgICAgICB2YXIgcyA9IG5ldyBKYXZhU2NyaXB0U2VyaWFsaXplcigpOwogICAgICAgICAgICBzLk1heEpzb25MZW5ndGggPSBpbnQuTWF4VmFsdWU7CiAgICAgICAgICAgIHMuUmVjdXJzaW9uTGltaXQgPSAyMDA7CiAgICAgICAgICAgIHJldHVybiBzOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgVG8ob2JqZWN0IG8pIHsgcmV0dXJuIE5ldygpLlNlcmlhbGl6ZShvKTsgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgVCBGcm9tPFQ+KHN0cmluZyBzKSB7IHJldHVybiBOZXcoKS5EZXNlcmlhbGl6ZTxUPihzKTsgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gRGljdChzdHJpbmcgcykgeyByZXR1cm4gTmV3KCkuRGVzZXJpYWxpemU8RGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4+KHMpOyB9CiAgICAgICAgcHVibGljIHN0YXRpYyBvYmplY3QgT2JqKHN0cmluZyBzKSB7IHJldHVybiBOZXcoKS5EZXNlcmlhbGl6ZU9iamVjdChzKTsgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIGxvbmcgTm93TXMoKSB7IHJldHVybiBEYXRlVGltZU9mZnNldC5VdGNOb3cuVG9Vbml4VGltZU1pbGxpc2Vjb25kcygpOyB9CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgTm93SXNvKCkgeyByZXR1cm4gRGF0ZVRpbWUuTm93LlRvU3RyaW5nKCJ5eXl5LU1NLWRkIEhIOm1tOnNzIik7IH0KICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBTaGExKHN0cmluZyBzKQogICAgICAgIHsKICAgICAgICAgICAgdXNpbmcgKHZhciBzaGEgPSBTSEExLkNyZWF0ZSgpKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgYiA9IHNoYS5Db21wdXRlSGFzaChFbmNvZGluZy5VVEY4LkdldEJ5dGVzKHMgPz8gIiIpKTsKICAgICAgICAgICAgICAgIHZhciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgICAgICAgICBmb3JlYWNoICh2YXIgeCBpbiBiKSBzYi5BcHBlbmQoeC5Ub1N0cmluZygieDIiKSk7CiAgICAgICAgICAgICAgICByZXR1cm4gc2IuVG9TdHJpbmcoKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBSYW5kb21IZXgoaW50IGJ5dGVzKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGIgPSBuZXcgYnl0ZVtieXRlc107CiAgICAgICAgICAgIHVzaW5nICh2YXIgcm5nID0gbmV3IFJOR0NyeXB0b1NlcnZpY2VQcm92aWRlcigpKSBybmcuR2V0Qnl0ZXMoYik7CiAgICAgICAgICAgIHZhciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgICAgIGZvcmVhY2ggKHZhciB4IGluIGIpIHNiLkFwcGVuZCh4LlRvU3RyaW5nKCJ4MiIpKTsKICAgICAgICAgICAgcmV0dXJuIHNiLlRvU3RyaW5nKCk7CiAgICAgICAgfQogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIFN0cihEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBkLCBzdHJpbmcga2V5LCBzdHJpbmcgZGVmID0gIiIpCiAgICAgICAgewogICAgICAgICAgICBpZiAoZCA9PSBudWxsKSByZXR1cm4gZGVmOwogICAgICAgICAgICBvYmplY3QgdjsKICAgICAgICAgICAgaWYgKGQuVHJ5R2V0VmFsdWUoa2V5LCBvdXQgdikgJiYgdiAhPSBudWxsKSByZXR1cm4gdi5Ub1N0cmluZygpOwogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgICAgICBwdWJsaWMgc3RhdGljIGludCBJbnQoRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gZCwgc3RyaW5nIGtleSwgaW50IGRlZiA9IDApCiAgICAgICAgewogICAgICAgICAgICBpZiAoZCA9PSBudWxsKSByZXR1cm4gZGVmOwogICAgICAgICAgICBvYmplY3QgdjsKICAgICAgICAgICAgaWYgKGQuVHJ5R2V0VmFsdWUoa2V5LCBvdXQgdikgJiYgdiAhPSBudWxsKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpbnQgaTsKICAgICAgICAgICAgICAgIGlmIChpbnQuVHJ5UGFyc2Uodi5Ub1N0cmluZygpLCBvdXQgaSkpIHJldHVybiBpOwogICAgICAgICAgICAgICAgdHJ5IHsgcmV0dXJuIENvbnZlcnQuVG9JbnQzMih2KTsgfSBjYXRjaCB7IH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgICAgICBwdWJsaWMgc3RhdGljIGJvb2wgQm9vbChEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBkLCBzdHJpbmcga2V5LCBib29sIGRlZiA9IGZhbHNlKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKGQgPT0gbnVsbCkgcmV0dXJuIGRlZjsKICAgICAgICAgICAgb2JqZWN0IHY7CiAgICAgICAgICAgIGlmIChkLlRyeUdldFZhbHVlKGtleSwgb3V0IHYpICYmIHYgIT0gbnVsbCkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgaWYgKHYgaXMgYm9vbCkgcmV0dXJuIChib29sKXY7CiAgICAgICAgICAgICAgICB2YXIgcyA9IHYuVG9TdHJpbmcoKS5Ub0xvd2VySW52YXJpYW50KCk7CiAgICAgICAgICAgICAgICByZXR1cm4gcyA9PSAidHJ1ZSIgfHwgcyA9PSAiMSIgfHwgcyA9PSAieWVzIjsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZGVmOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIFNlY3JldAogICAgewogICAgICAgIHByaXZhdGUgc3RhdGljIHJlYWRvbmx5IGJ5dGVbXSBFbnRyb3B5ID0gRW5jb2RpbmcuVVRGOC5HZXRCeXRlcygiQUlMaW5rLnYxIik7CgogICAgICAgIHB1YmxpYyBzdGF0aWMgc3RyaW5nIFByb3RlY3Qoc3RyaW5nIHBsYWluKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KHBsYWluKSkgcmV0dXJuICIiOwogICAgICAgICAgICBpZiAocGxhaW4uU3RhcnRzV2l0aCgiZW5jOiIpKSByZXR1cm4gcGxhaW47CiAgICAgICAgICAgIHZhciBiID0gUHJvdGVjdGVkRGF0YS5Qcm90ZWN0KEVuY29kaW5nLlVURjguR2V0Qnl0ZXMocGxhaW4pLCBFbnRyb3B5LCBEYXRhUHJvdGVjdGlvblNjb3BlLkN1cnJlbnRVc2VyKTsKICAgICAgICAgICAgcmV0dXJuICJlbmM6IiArIENvbnZlcnQuVG9CYXNlNjRTdHJpbmcoYik7CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBVbnByb3RlY3Qoc3RyaW5nIHMpCiAgICAgICAgewogICAgICAgICAgICBpZiAoc3RyaW5nLklzTnVsbE9yRW1wdHkocykpIHJldHVybiAiIjsKICAgICAgICAgICAgaWYgKCFzLlN0YXJ0c1dpdGgoImVuYzoiKSkgcmV0dXJuIHM7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgYiA9IFByb3RlY3RlZERhdGEuVW5wcm90ZWN0KENvbnZlcnQuRnJvbUJhc2U2NFN0cmluZyhzLlN1YnN0cmluZyg0KSksIEVudHJvcHksIERhdGFQcm90ZWN0aW9uU2NvcGUuQ3VycmVudFVzZXIpOwogICAgICAgICAgICAgICAgcmV0dXJuIEVuY29kaW5nLlVURjguR2V0U3RyaW5nKGIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgcmV0dXJuICIiOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBNYXNrKHN0cmluZyBzKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHN0cmluZy5Jc051bGxPckVtcHR5KHMpKSByZXR1cm4gIiI7CiAgICAgICAgICAgIGlmIChzLkxlbmd0aCA8PSA0KSByZXR1cm4gIioqKioiOwogICAgICAgICAgICByZXR1cm4gcy5TdWJzdHJpbmcoMCwgMikgKyAiKioqKiIgKyBzLlN1YnN0cmluZyhzLkxlbmd0aCAtIDIpOwogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.Security.Cryptography;
+using System.Text;
+using System.Web.Script.Serialization;
+
+namespace AILink
+{
+    public static class Json
+    {
+        private static JavaScriptSerializer New()
+        {
+            var s = new JavaScriptSerializer();
+            s.MaxJsonLength = int.MaxValue;
+            s.RecursionLimit = 200;
+            return s;
+        }
+
+        public static string To(object o) { return New().Serialize(o); }
+        public static T From<T>(string s) { return New().Deserialize<T>(s); }
+        public static Dictionary<string, object> Dict(string s) { return New().Deserialize<Dictionary<string, object>>(s); }
+        public static object Obj(string s) { return New().DeserializeObject(s); }
+
+        public static long NowMs() { return DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(); }
+        public static string NowIso() { return DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"); }
+        public static string Sha1(string s)
+        {
+            using (var sha = SHA1.Create())
+            {
+                var b = sha.ComputeHash(Encoding.UTF8.GetBytes(s ?? ""));
+                var sb = new StringBuilder();
+                foreach (var x in b) sb.Append(x.ToString("x2"));
+                return sb.ToString();
+            }
+        }
+        public static string RandomHex(int bytes)
+        {
+            var b = new byte[bytes];
+            using (var rng = new RNGCryptoServiceProvider()) rng.GetBytes(b);
+            var sb = new StringBuilder();
+            foreach (var x in b) sb.Append(x.ToString("x2"));
+            return sb.ToString();
+        }
+        public static string Str(Dictionary<string, object> d, string key, string def = "")
+        {
+            if (d == null) return def;
+            object v;
+            if (d.TryGetValue(key, out v) && v != null) return v.ToString();
+            return def;
+        }
+        public static int Int(Dictionary<string, object> d, string key, int def = 0)
+        {
+            if (d == null) return def;
+            object v;
+            if (d.TryGetValue(key, out v) && v != null)
+            {
+                int i;
+                if (int.TryParse(v.ToString(), out i)) return i;
+                try { return Convert.ToInt32(v); } catch { }
+            }
+            return def;
+        }
+        public static bool Bool(Dictionary<string, object> d, string key, bool def = false)
+        {
+            if (d == null) return def;
+            object v;
+            if (d.TryGetValue(key, out v) && v != null)
+            {
+                if (v is bool) return (bool)v;
+                var s = v.ToString().ToLowerInvariant();
+                return s == "true" || s == "1" || s == "yes";
+            }
+            return def;
+        }
+    }
+
+    public static class Secret
+    {
+        private static readonly byte[] Entropy = Encoding.UTF8.GetBytes("AILink.v1");
+
+        public static string Protect(string plain)
+        {
+            if (string.IsNullOrEmpty(plain)) return "";
+            if (plain.StartsWith("enc:")) return plain;
+            var b = ProtectedData.Protect(Encoding.UTF8.GetBytes(plain), Entropy, DataProtectionScope.CurrentUser);
+            return "enc:" + Convert.ToBase64String(b);
+        }
+
+        public static string Unprotect(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return "";
+            if (!s.StartsWith("enc:")) return s;
+            try
+            {
+                var b = ProtectedData.Unprotect(Convert.FromBase64String(s.Substring(4)), Entropy, DataProtectionScope.CurrentUser);
+                return Encoding.UTF8.GetString(b);
+            }
+            catch { return ""; }
+        }
+
+        public static string Mask(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return "";
+            if (s.Length <= 4) return "****";
+            return s.Substring(0, 2) + "****" + s.Substring(s.Length - 2);
+        }
+    }
+}

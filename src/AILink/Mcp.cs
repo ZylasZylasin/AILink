@@ -1,1 +1,176 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLklPOwp1c2luZyBTeXN0ZW0uVGV4dDsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgLy8vIDxzdW1tYXJ5Pk1DUCBzdGRpbyBzZXJ2ZXIgKEpTT04tUlBDIDIuMCwgbmV3bGluZS1kZWxpbWl0ZWQpLjwvc3VtbWFyeT4KICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgTWNwCiAgICB7CiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgc3RyaW5nIF90b2tlbjsKCiAgICAgICAgcHVibGljIHN0YXRpYyBpbnQgUnVuKCkKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2FkKCk7CiAgICAgICAgICAgICAgICBfdG9rZW4gPSBDbGkuVG9rZW5Gcm9tRW52KCk7CiAgICAgICAgICAgICAgICBzdHJpbmcgZXJyOwogICAgICAgICAgICAgICAgaWYgKCFDb250cm9sQ2xpZW50LkVuc3VyZVJ1bm5pbmcob3V0IGVycikpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgV3JpdGVSYXcobmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAianNvbnJwYyIsICIyLjAiIH0sIHsgImlkIiwgMCB9LCB7ICJlcnJvciIsIG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7IHsgImNvZGUiLCAtMzIwMDAgfSwgeyAibWVzc2FnZSIsIGVyciB9IH0gfSB9KTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gMTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhciBzdGRpbiA9IG5ldyBTdHJlYW1SZWFkZXIoQ29uc29sZS5PcGVuU3RhbmRhcmRJbnB1dCgpLCBuZXcgVVRGOEVuY29kaW5nKGZhbHNlKSk7CiAgICAgICAgICAgICAgICB2YXIgc3Rkb3V0ID0gbmV3IFN0cmVhbVdyaXRlcihDb25zb2xlLk9wZW5TdGFuZGFyZE91dHB1dCgpLCBuZXcgVVRGOEVuY29kaW5nKGZhbHNlKSk7CiAgICAgICAgICAgICAgICBzdGRvdXQuQXV0b0ZsdXNoID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHN0cmluZyBsaW5lOwogICAgICAgICAgICAgICAgd2hpbGUgKChsaW5lID0gc3RkaW4uUmVhZExpbmUoKSkgIT0gbnVsbCkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBpZiAobGluZS5UcmltKCkuTGVuZ3RoID09IDApIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IG1zZzsKICAgICAgICAgICAgICAgICAgICB0cnkgeyBtc2cgPSBKc29uLkRpY3QobGluZSk7IH0gY2F0Y2ggeyBjb250aW51ZTsgfQogICAgICAgICAgICAgICAgICAgIHZhciByZXNwID0gSGFuZGxlKG1zZyk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlc3AgIT0gbnVsbCkgc3Rkb3V0LldyaXRlTGluZShKc29uLlRvKHJlc3ApKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHRyeSB7IFdyaXRlUmF3KG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7IHsgImpzb25ycGMiLCAiMi4wIiB9LCB7ICJpZCIsIDAgfSwgeyAiZXJyb3IiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJjb2RlIiwgLTMyNjAzIH0sIHsgIm1lc3NhZ2UiLCBleC5NZXNzYWdlIH0gfSB9IH0pOyB9IGNhdGNoIHsgfQogICAgICAgICAgICAgICAgcmV0dXJuIDE7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIHZvaWQgV3JpdGVSYXcob2JqZWN0IG8pCiAgICAgICAgewogICAgICAgICAgICB2YXIgc3Rkb3V0ID0gbmV3IFN0cmVhbVdyaXRlcihDb25zb2xlLk9wZW5TdGFuZGFyZE91dHB1dCgpLCBuZXcgVVRGOEVuY29kaW5nKGZhbHNlKSk7CiAgICAgICAgICAgIHN0ZG91dC5BdXRvRmx1c2ggPSB0cnVlOwogICAgICAgICAgICBzdGRvdXQuV3JpdGVMaW5lKEpzb24uVG8obykpOwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gSGFuZGxlKERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IG1zZykKICAgICAgICB7CiAgICAgICAgICAgIHN0cmluZyBtZXRob2QgPSBKc29uLlN0cihtc2csICJtZXRob2QiLCAiIik7CiAgICAgICAgICAgIG9iamVjdCBpZE9iajsKICAgICAgICAgICAgYm9vbCBoYXNJZCA9IG1zZy5UcnlHZXRWYWx1ZSgiaWQiLCBvdXQgaWRPYmopOwogICAgICAgICAgICBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiByZXNwID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAianNvbnJwYyIsICIyLjAiIH0gfTsKICAgICAgICAgICAgaWYgKGhhc0lkKSByZXNwWyJpZCJdID0gaWRPYmo7CgogICAgICAgICAgICB0cnkKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgc3dpdGNoIChtZXRob2QpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgY2FzZSAiaW5pdGlhbGl6ZSI6CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3BbInJlc3VsdCJdID0gbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsgInByb3RvY29sVmVyc2lvbiIsICIyMDI0LTExLTA1IiB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgeyAiY2FwYWJpbGl0aWVzIiwgbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsgeyAidG9vbHMiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKSB9IH0gfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsgInNlcnZlckluZm8iLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJuYW1lIiwgIkFJTGluayIgfSwgeyAidmVyc2lvbiIsICIxLjAuMCIgfSB9IH0KICAgICAgICAgICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHJlc3A7CiAgICAgICAgICAgICAgICAgICAgY2FzZSAibm90aWZpY2F0aW9ucy9pbml0aWFsaXplZCI6CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgICAgIGNhc2UgInBpbmciOgogICAgICAgICAgICAgICAgICAgICAgICByZXNwWyJyZXN1bHQiXSA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PigpOwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzcDsKICAgICAgICAgICAgICAgICAgICBjYXNlICJ0b29scy9saXN0IjoKICAgICAgICAgICAgICAgICAgICAgICAgcmVzcFsicmVzdWx0Il0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJ0b29scyIsIFRvb2xzKCkgfSB9OwogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzcDsKICAgICAgICAgICAgICAgICAgICBjYXNlICJ0b29scy9jYWxsIjoKICAgICAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHAgPSBtc2cuQ29udGFpbnNLZXkoInBhcmFtcyIpID8gbXNnWyJwYXJhbXMiXSBhcyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiA6IG51bGw7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJpbmcgbmFtZSA9IHAgIT0gbnVsbCA/IEpzb24uU3RyKHAsICJuYW1lIiwgIiIpIDogIiI7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgYXJncyA9IHAgIT0gbnVsbCAmJiBwLkNvbnRhaW5zS2V5KCJhcmd1bWVudHMiKSA/IHBbImFyZ3VtZW50cyJdIGFzIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IDogbnVsbDsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhcmdzID09IG51bGwpIGFyZ3MgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciByZXN1bHQgPSBDYWxsVG9vbChuYW1lLCBhcmdzKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvb2wgaXNFcnJvciA9IHJlc3VsdC5Db250YWluc0tleSgib2siKSAmJiAhSnNvbi5Cb29sKHJlc3VsdCwgIm9rIik7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXNwWyJyZXN1bHQiXSA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeyAiY29udGVudCIsIG5ldyBMaXN0PG9iamVjdD4geyBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJ0eXBlIiwgInRleHQiIH0sIHsgInRleHQiLCBKc29uLlRvKHJlc3VsdCkgfSB9IH0gfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB7ICJpc0Vycm9yIiwgaXNFcnJvciB9IH07CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzcDsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3BbImVycm9yIl0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJjb2RlIiwgLTMyNjAxIH0sIHsgIm1lc3NhZ2UiLCAiTWV0aG9kIG5vdCBmb3VuZDogIiArIG1ldGhvZCB9IH07CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiByZXNwOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXgpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHJlc3BbImVycm9yIl0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJjb2RlIiwgLTMyNjAzIH0sIHsgIm1lc3NhZ2UiLCBleC5NZXNzYWdlIH0gfTsKICAgICAgICAgICAgICAgIHJldHVybiByZXNwOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBMaXN0PG9iamVjdD4gVG9vbHMoKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGxpc3QgPSBuZXcgTGlzdDxvYmplY3Q+KCk7CiAgICAgICAgICAgIGxpc3QuQWRkKFRvb2woImFpbGlua19zdGF0dXMiLCAi5p+l55yLIEFJTGluayDkuJPnur/nirbmgIHvvIjlronlhajmqKHlvI/jgIHlhoXmoLjjgIHnq6/lj6PjgIHmtLvliqjku7vliqHvvInjgIIiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKSkpOwogICAgICAgICAgICBsaXN0LkFkZChUb29sKCJhaWxpbmtfbGlzdF9ub2RlcyIsICLliJflh7rkvaDooqvmjojmnYPlj6/op4HnmoTnur/ot6/vvIjoioLngrkv5Luj55CG77yJ77yM5YyF5ZCr5bu26L+f5ZKM5Y+v55So54q25oCB44CCIiwgbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+KCkpKTsKICAgICAgICAgICAgbGlzdC5BZGQoVG9vbCgiYWlsaW5rX3JlZnJlc2hfbGF0ZW5jeSIsICLliLfmlrDoioLngrnlu7bov5/vvIjpnIDopoHmjojmnYPvvJvlronlhajlsIHplIHmnJ/pl7TkuI3lj6/nlKjvvInjgIIiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gewogICAgICAgICAgICAgICAgeyAibm9kZUlkcyIsIFByb3AoImFycmF5IiwgIuWPr+mAie+8jOimgea1i+mAn+eahOiKgueCuSBpZCDliJfooajvvJvnnIHnlaXliJnmtYvlhajpg6jlj6/op4HoioLngrkiLCAic3RyaW5nIikgfSB9KSk7CiAgICAgICAgICAgIGxpc3QuQWRkKFRvb2woImFpbGlua19zZWxlY3Rfcm91dGUiLCAi5Zyo5o6I5p2D6IyD5Zu05YaF5Li65p+Q5Liq5Yqf6IO96YCJ5oup57q/6Lev77yI5Y+X5a6J5YWo5qih5byP5LiO6ZSB5a6a6KeE5YiZ57qm5p2f77yJ44CCIiwgbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsKICAgICAgICAgICAgICAgIHsgImZ1bmN0aW9uIiwgUHJvcCgic3RyaW5nIiwgIuWKn+iDve+8mmZldGNoL2Rvd25sb2FkL2dpdC9icm93c2VyL2FwaSIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAibm9kZUlkIiwgUHJvcCgic3RyaW5nIiwgIuebruagh+e6v+i3ryBpZCIsICJzdHJpbmciKSB9IH0sIG5ld1tdIHsgImZ1bmN0aW9uIiwgIm5vZGVJZCIgfSkpOwogICAgICAgICAgICBsaXN0LkFkZChUb29sKCJhaWxpbmtfcm91dGVfaW5mbyIsICLmn6XnnIvmn5Dlip/og70v56uZ54K55b2T5YmN55Sf5pWI55qE57q/6Lev562W55Wl5LiO5Y+v55So5YCZ6YCJ44CCIiwgbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsKICAgICAgICAgICAgICAgIHsgImZ1bmN0aW9uIiwgUHJvcCgic3RyaW5nIiwgIuWKn+iDvSIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAiaG9zdCIsIFByb3AoInN0cmluZyIsICLlj6/pgInvvIznm67moIfkuLvmnLrlkI0iLCAic3RyaW5nIikgfSwKICAgICAgICAgICAgICAgIHsgInByb2plY3RJZCIsIFByb3AoInN0cmluZyIsICLlj6/pgInvvIzpobnnm64gaWQiLCAic3RyaW5nIikgfSB9KSk7CiAgICAgICAgICAgIGxpc3QuQWRkKFRvb2woImFpbGlua19mZXRjaF91cmwiLCAi6YCa6L+H5LiT57q/6K+75Y+W572R5Z2A5YaF5a6577yISFRUUCBHRVTvvInvvIzov5Tlm57nirbmgIHnoIHjgIHnsbvlnovkuI7mraPmlofjgIIiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gewogICAgICAgICAgICAgICAgeyAidXJsIiwgUHJvcCgic3RyaW5nIiwgIuWujOaVtOe9keWdgCIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAiZnVuY3Rpb24iLCBQcm9wKCJzdHJpbmciLCAi5Y+v6YCJ77yM5Yqf6IO957G75Z6L77yM6buY6K6kIGZldGNoIiwgInN0cmluZyIpIH0sCiAgICAgICAgICAgICAgICB7ICJwcm9qZWN0SWQiLCBQcm9wKCJzdHJpbmciLCAi5Y+v6YCJ77yM6aG555uuIGlkIiwgInN0cmluZyIpIH0sCiAgICAgICAgICAgICAgICB7ICJtYXhCeXRlcyIsIFByb3AoImludGVnZXIiLCAi5Y+v6YCJ77yM5q2j5paH5pyA5aSn5a2X6IqC5pWwIiwgImludGVnZXIiKSB9IH0sIG5ld1tdIHsgInVybCIgfSkpOwogICAgICAgICAgICBsaXN0LkFkZChUb29sKCJhaWxpbmtfZG93bmxvYWRfZmlsZSIsICLpgJrov4fkuJPnur/kuIvovb3mlofku7bliLDmnKzmnLrjgIIiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gewogICAgICAgICAgICAgICAgeyAidXJsIiwgUHJvcCgic3RyaW5nIiwgIuWujOaVtOe9keWdgCIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAiZGVzdCIsIFByb3AoInN0cmluZyIsICLlj6/pgInvvIzkv53lrZjot6/lvoQiLCAic3RyaW5nIikgfSwKICAgICAgICAgICAgICAgIHsgInByb2plY3RJZCIsIFByb3AoInN0cmluZyIsICLlj6/pgInvvIzpobnnm64gaWQiLCAic3RyaW5nIikgfSB9LCBuZXdbXSB7ICJ1cmwiIH0pKTsKICAgICAgICAgICAgbGlzdC5BZGQoVG9vbCgiYWlsaW5rX2dpdCIsICLpgJrov4fkuJPnur/miafooYwgZ2l0IOWRveS7pO+8iOWFi+mahi/mi4nlj5Yv5o6o6YCB562J77yJ44CCIiwgbmV3IERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IHsKICAgICAgICAgICAgICAgIHsgImFyZ3MiLCBQcm9wKCJhcnJheSIsICJnaXQg5Y+C5pWw5YiX6KGo77yM5aaCIFtcImNsb25lXCIsXCJodHRwczovLy4uLlwiXSIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAiY3dkIiwgUHJvcCgic3RyaW5nIiwgIuWPr+mAie+8jOW3peS9nOebruW9lSIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAicHJvamVjdElkIiwgUHJvcCgic3RyaW5nIiwgIuWPr+mAie+8jOmhueebriBpZCIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAidXJsIiwgUHJvcCgic3RyaW5nIiwgIuWPr+mAie+8jOeUqOS6juetlueVpeWMuemFjeeahOS7k+W6k+WcsOWdgCIsICJzdHJpbmciKSB9IH0sIG5ld1tdIHsgImFyZ3MiIH0pKTsKICAgICAgICAgICAgbGlzdC5BZGQoVG9vbCgiYWlsaW5rX2Jyb3dzZXJfb3BlbiIsICLlkK/liqjotbDkuJPnur/nmoTni6znq4vmtY/op4jlmajkvJror53lubbmiZPlvIDnvZHlnYDjgIIiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gewogICAgICAgICAgICAgICAgeyAidXJsIiwgUHJvcCgic3RyaW5nIiwgIuimgeaJk+W8gOeahOe9keWdgCIsICJzdHJpbmciKSB9LAogICAgICAgICAgICAgICAgeyAicHJvamVjdElkIiwgUHJvcCgic3RyaW5nIiwgIuWPr+mAie+8jOmhueebriBpZCIsICJzdHJpbmciKSB9IH0sIG5ld1tdIHsgInVybCIgfSkpOwogICAgICAgICAgICBsaXN0LkFkZChUb29sKCJhaWxpbmtfdGFza19saXN0IiwgIuWIl+WHuuacgOi/keS7u+WKoeOAgiIsIG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7CiAgICAgICAgICAgICAgICB7ICJsaW1pdCIsIFByb3AoImludGVnZXIiLCAi5Y+v6YCJ77yM6L+U5Zue5p2h5pWwIiwgImludGVnZXIiKSB9IH0pKTsKICAgICAgICAgICAgbGlzdC5BZGQoVG9vbCgiYWlsaW5rX3Rhc2tfY2FuY2VsIiwgIuWPlua2iOS4gOS4quato+WcqOi/kOihjOeahOS7u+WKoeOAgiIsIG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7CiAgICAgICAgICAgICAgICB7ICJpZCIsIFByb3AoInN0cmluZyIsICLku7vliqEgaWQiLCAic3RyaW5nIikgfSB9LCBuZXdbXSB7ICJpZCIgfSkpOwogICAgICAgICAgICByZXR1cm4gbGlzdDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IFByb3Aoc3RyaW5nIHR5cGUsIHN0cmluZyBkZXNjLCBzdHJpbmcgaXRlbVR5cGUgPSBudWxsKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIGQgPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJ0eXBlIiwgdHlwZSB9LCB7ICJkZXNjcmlwdGlvbiIsIGRlc2MgfSB9OwogICAgICAgICAgICBpZiAodHlwZSA9PSAiYXJyYXkiICYmIGl0ZW1UeXBlICE9IG51bGwpIGRbIml0ZW1zIl0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJ0eXBlIiwgaXRlbVR5cGUgfSB9OwogICAgICAgICAgICByZXR1cm4gZDsKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3RhdGljIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IFRvb2woc3RyaW5nIG5hbWUsIHN0cmluZyBkZXNjLCBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiBwcm9wcywgc3RyaW5nW10gcmVxdWlyZWQgPSBudWxsKQogICAgICAgIHsKICAgICAgICAgICAgdmFyIHNjaGVtYSA9IG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PiB7IHsgInR5cGUiLCAib2JqZWN0IiB9LCB7ICJwcm9wZXJ0aWVzIiwgcHJvcHMgfSB9OwogICAgICAgICAgICBpZiAocmVxdWlyZWQgIT0gbnVsbCkgc2NoZW1hWyJyZXF1aXJlZCJdID0gcmVxdWlyZWQ7CiAgICAgICAgICAgIHJldHVybiBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJuYW1lIiwgbmFtZSB9LCB7ICJkZXNjcmlwdGlvbiIsIGRlc2MgfSwgeyAiaW5wdXRTY2hlbWEiLCBzY2hlbWEgfSB9OwogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4gQ2FsbFRvb2woc3RyaW5nIG5hbWUsIERpY3Rpb25hcnk8c3RyaW5nLCBvYmplY3Q+IGFyZ3MpCiAgICAgICAgewogICAgICAgICAgICBzd2l0Y2ggKG5hbWUpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNhc2UgImFpbGlua19zdGF0dXMiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL3N0YXR1cyIsIG5ldyBEaWN0aW9uYXJ5PHN0cmluZywgb2JqZWN0PigpLCBfdG9rZW4pOwogICAgICAgICAgICAgICAgY2FzZSAiYWlsaW5rX2xpc3Rfbm9kZXMiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL25vZGVzL2xpc3QiLCBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4oKSwgX3Rva2VuKTsKICAgICAgICAgICAgICAgIGNhc2UgImFpbGlua19yZWZyZXNoX2xhdGVuY3kiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL25vZGVzL2xhdGVuY3kiLCBhcmdzLCBfdG9rZW4pOwogICAgICAgICAgICAgICAgY2FzZSAiYWlsaW5rX3NlbGVjdF9yb3V0ZSI6IHJldHVybiBDb250cm9sQ2xpZW50LlBvc3QoIi9hcGkvcm91dGUvc2VsZWN0IiwgYXJncywgX3Rva2VuKTsKICAgICAgICAgICAgICAgIGNhc2UgImFpbGlua19yb3V0ZV9pbmZvIjogcmV0dXJuIENvbnRyb2xDbGllbnQuUG9zdCgiL2FwaS9yb3V0ZS9pbmZvIiwgYXJncywgX3Rva2VuKTsKICAgICAgICAgICAgICAgIGNhc2UgImFpbGlua19mZXRjaF91cmwiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL3Rhc2svZmV0Y2giLCBhcmdzLCBfdG9rZW4pOwogICAgICAgICAgICAgICAgY2FzZSAiYWlsaW5rX2Rvd25sb2FkX2ZpbGUiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL3Rhc2svZG93bmxvYWQiLCBhcmdzLCBfdG9rZW4pOwogICAgICAgICAgICAgICAgY2FzZSAiYWlsaW5rX2dpdCI6IHJldHVybiBDb250cm9sQ2xpZW50LlBvc3QoIi9hcGkvdGFzay9naXQiLCBhcmdzLCBfdG9rZW4pOwogICAgICAgICAgICAgICAgY2FzZSAiYWlsaW5rX2Jyb3dzZXJfb3BlbiI6IHJldHVybiBDb250cm9sQ2xpZW50LlBvc3QoIi9hcGkvdGFzay9icm93c2VyIiwgYXJncywgX3Rva2VuKTsKICAgICAgICAgICAgICAgIGNhc2UgImFpbGlua190YXNrX2xpc3QiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL3Rhc2svbGlzdCIsIGFyZ3MsIF90b2tlbik7CiAgICAgICAgICAgICAgICBjYXNlICJhaWxpbmtfdGFza19jYW5jZWwiOiByZXR1cm4gQ29udHJvbENsaWVudC5Qb3N0KCIvYXBpL3Rhc2svY2FuY2VsIiwgYXJncywgX3Rva2VuKTsKICAgICAgICAgICAgICAgIGRlZmF1bHQ6IHJldHVybiBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIG9iamVjdD4geyB7ICJvayIsIGZhbHNlIH0sIHsgImNvZGUiLCAiVU5LTk9XTl9UT09MIiB9LCB7ICJtZXNzYWdlIiwgIuacquefpeW3peWFtzogIiArIG5hbWUgfSB9OwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Text;
+
+namespace AILink
+{
+    /// <summary>MCP stdio server (JSON-RPC 2.0, newline-delimited).</summary>
+    public static class Mcp
+    {
+        private static string _token;
+
+        public static int Run()
+        {
+            try
+            {
+                ConfigStore.Load();
+                _token = Cli.TokenFromEnv();
+                string err;
+                if (!ControlClient.EnsureRunning(out err))
+                {
+                    WriteRaw(new Dictionary<string, object> { { "jsonrpc", "2.0" }, { "id", 0 }, { "error", new Dictionary<string, object> { { "code", -32000 }, { "message", err } } } });
+                    return 1;
+                }
+                var stdin = new StreamReader(Console.OpenStandardInput(), new UTF8Encoding(false));
+                var stdout = new StreamWriter(Console.OpenStandardOutput(), new UTF8Encoding(false));
+                stdout.AutoFlush = true;
+                string line;
+                while ((line = stdin.ReadLine()) != null)
+                {
+                    if (line.Trim().Length == 0) continue;
+                    Dictionary<string, object> msg;
+                    try { msg = Json.Dict(line); } catch { continue; }
+                    var resp = Handle(msg);
+                    if (resp != null) stdout.WriteLine(Json.To(resp));
+                }
+                return 0;
+            }
+            catch (Exception ex)
+            {
+                try { WriteRaw(new Dictionary<string, object> { { "jsonrpc", "2.0" }, { "id", 0 }, { "error", new Dictionary<string, object> { { "code", -32603 }, { "message", ex.Message } } } }); } catch { }
+                return 1;
+            }
+        }
+
+        private static void WriteRaw(object o)
+        {
+            var stdout = new StreamWriter(Console.OpenStandardOutput(), new UTF8Encoding(false));
+            stdout.AutoFlush = true;
+            stdout.WriteLine(Json.To(o));
+        }
+
+        private static Dictionary<string, object> Handle(Dictionary<string, object> msg)
+        {
+            string method = Json.Str(msg, "method", "");
+            object idObj;
+            bool hasId = msg.TryGetValue("id", out idObj);
+            Dictionary<string, object> resp = new Dictionary<string, object> { { "jsonrpc", "2.0" } };
+            if (hasId) resp["id"] = idObj;
+
+            try
+            {
+                switch (method)
+                {
+                    case "initialize":
+                        resp["result"] = new Dictionary<string, object> {
+                            { "protocolVersion", "2024-11-05" },
+                            { "capabilities", new Dictionary<string, object> { { "tools", new Dictionary<string, object>() } } },
+                            { "serverInfo", new Dictionary<string, object> { { "name", "AILink" }, { "version", "1.0.0" } } }
+                        };
+                        return resp;
+                    case "notifications/initialized":
+                        return null;
+                    case "ping":
+                        resp["result"] = new Dictionary<string, object>();
+                        return resp;
+                    case "tools/list":
+                        resp["result"] = new Dictionary<string, object> { { "tools", Tools() } };
+                        return resp;
+                    case "tools/call":
+                        {
+                            var p = msg.ContainsKey("params") ? msg["params"] as Dictionary<string, object> : null;
+                            string name = p != null ? Json.Str(p, "name", "") : "";
+                            var args = p != null && p.ContainsKey("arguments") ? p["arguments"] as Dictionary<string, object> : null;
+                            if (args == null) args = new Dictionary<string, object>();
+                            var result = CallTool(name, args);
+                            bool isError = result.ContainsKey("ok") && !Json.Bool(result, "ok");
+                            resp["result"] = new Dictionary<string, object> {
+                                { "content", new List<object> { new Dictionary<string, object> { { "type", "text" }, { "text", Json.To(result) } } } },
+                                { "isError", isError } };
+                            return resp;
+                        }
+                    default:
+                        resp["error"] = new Dictionary<string, object> { { "code", -32601 }, { "message", "Method not found: " + method } };
+                        return resp;
+                }
+            }
+            catch (Exception ex)
+            {
+                resp["error"] = new Dictionary<string, object> { { "code", -32603 }, { "message", ex.Message } };
+                return resp;
+            }
+        }
+
+        private static List<object> Tools()
+        {
+            var list = new List<object>();
+            list.Add(Tool("ailink_status", "查看 AILink 专线状态（安全模式、内核、端口、活动任务）。", new Dictionary<string, object>()));
+            list.Add(Tool("ailink_list_nodes", "列出你被授权可见的线路（节点/代理），包含延迟和可用状态。", new Dictionary<string, object>()));
+            list.Add(Tool("ailink_refresh_latency", "刷新节点延迟（需要授权；安全封锁期间不可用）。", new Dictionary<string, object> {
+                { "nodeIds", Prop("array", "可选，要测速的节点 id 列表；省略则测全部可见节点", "string") } }));
+            list.Add(Tool("ailink_select_route", "在授权范围内为某个功能选择线路（受安全模式与锁定规则约束）。", new Dictionary<string, object> {
+                { "function", Prop("string", "功能：fetch/download/git/browser/api", "string") },
+                { "nodeId", Prop("string", "目标线路 id", "string") } }, new[] { "function", "nodeId" }));
+            list.Add(Tool("ailink_route_info", "查看某功能/站点当前生效的线路策略与可用候选。", new Dictionary<string, object> {
+                { "function", Prop("string", "功能", "string") },
+                { "host", Prop("string", "可选，目标主机名", "string") },
+                { "projectId", Prop("string", "可选，项目 id", "string") } }));
+            list.Add(Tool("ailink_fetch_url", "通过专线读取网址内容（HTTP GET），返回状态码、类型与正文。", new Dictionary<string, object> {
+                { "url", Prop("string", "完整网址", "string") },
+                { "function", Prop("string", "可选，功能类型，默认 fetch", "string") },
+                { "projectId", Prop("string", "可选，项目 id", "string") },
+                { "maxBytes", Prop("integer", "可选，正文最大字节数", "integer") } }, new[] { "url" }));
+            list.Add(Tool("ailink_download_file", "通过专线下载文件到本机。", new Dictionary<string, object> {
+                { "url", Prop("string", "完整网址", "string") },
+                { "dest", Prop("string", "可选，保存路径", "string") },
+                { "projectId", Prop("string", "可选，项目 id", "string") } }, new[] { "url" }));
+            list.Add(Tool("ailink_git", "通过专线执行 git 命令（克隆/拉取/推送等）。", new Dictionary<string, object> {
+                { "args", Prop("array", "git 参数列表，如 [\"clone\",\"https://...\"]", "string") },
+                { "cwd", Prop("string", "可选，工作目录", "string") },
+                { "projectId", Prop("string", "可选，项目 id", "string") },
+                { "url", Prop("string", "可选，用于策略匹配的仓库地址", "string") } }, new[] { "args" }));
+            list.Add(Tool("ailink_browser_open", "启动走专线的独立浏览器会话并打开网址。", new Dictionary<string, object> {
+                { "url", Prop("string", "要打开的网址", "string") },
+                { "projectId", Prop("string", "可选，项目 id", "string") } }, new[] { "url" }));
+            list.Add(Tool("ailink_task_list", "列出最近任务。", new Dictionary<string, object> {
+                { "limit", Prop("integer", "可选，返回条数", "integer") } }));
+            list.Add(Tool("ailink_task_cancel", "取消一个正在运行的任务。", new Dictionary<string, object> {
+                { "id", Prop("string", "任务 id", "string") } }, new[] { "id" }));
+            return list;
+        }
+
+        private static Dictionary<string, object> Prop(string type, string desc, string itemType = null)
+        {
+            var d = new Dictionary<string, object> { { "type", type }, { "description", desc } };
+            if (type == "array" && itemType != null) d["items"] = new Dictionary<string, object> { { "type", itemType } };
+            return d;
+        }
+
+        private static Dictionary<string, object> Tool(string name, string desc, Dictionary<string, object> props, string[] required = null)
+        {
+            var schema = new Dictionary<string, object> { { "type", "object" }, { "properties", props } };
+            if (required != null) schema["required"] = required;
+            return new Dictionary<string, object> { { "name", name }, { "description", desc }, { "inputSchema", schema } };
+        }
+
+        private static Dictionary<string, object> CallTool(string name, Dictionary<string, object> args)
+        {
+            switch (name)
+            {
+                case "ailink_status": return ControlClient.Post("/api/status", new Dictionary<string, object>(), _token);
+                case "ailink_list_nodes": return ControlClient.Post("/api/nodes/list", new Dictionary<string, object>(), _token);
+                case "ailink_refresh_latency": return ControlClient.Post("/api/nodes/latency", args, _token);
+                case "ailink_select_route": return ControlClient.Post("/api/route/select", args, _token);
+                case "ailink_route_info": return ControlClient.Post("/api/route/info", args, _token);
+                case "ailink_fetch_url": return ControlClient.Post("/api/task/fetch", args, _token);
+                case "ailink_download_file": return ControlClient.Post("/api/task/download", args, _token);
+                case "ailink_git": return ControlClient.Post("/api/task/git", args, _token);
+                case "ailink_browser_open": return ControlClient.Post("/api/task/browser", args, _token);
+                case "ailink_task_list": return ControlClient.Post("/api/task/list", args, _token);
+                case "ailink_task_cancel": return ControlClient.Post("/api/task/cancel", args, _token);
+                default: return new Dictionary<string, object> { { "ok", false }, { "code", "UNKNOWN_TOOL" }, { "message", "未知工具: " + name } };
+            }
+        }
+    }
+}

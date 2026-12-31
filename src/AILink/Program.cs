@@ -1,1 +1,83 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uSU87CnVzaW5nIFN5c3RlbS5MaW5xOwp1c2luZyBTeXN0ZW0uUnVudGltZS5JbnRlcm9wU2VydmljZXM7CnVzaW5nIFN5c3RlbS5UZXh0Owp1c2luZyBTeXN0ZW0uVGhyZWFkaW5nOwp1c2luZyBTeXN0ZW0uV2luZG93cy5Gb3JtczsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgcHVibGljIHN0YXRpYyBjbGFzcyBDb25zb2xlSW8KICAgIHsKICAgICAgICBbRGxsSW1wb3J0KCJrZXJuZWwzMi5kbGwiKV0KICAgICAgICBwcml2YXRlIHN0YXRpYyBleHRlcm4gYm9vbCBBdHRhY2hDb25zb2xlKGludCBkd1Byb2Nlc3NJZCk7CgogICAgICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBJbml0KCkKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBBdHRhY2hDb25zb2xlKC0xKTsKICAgICAgICAgICAgICAgIHZhciBzdGRvdXQgPSBDb25zb2xlLk9wZW5TdGFuZGFyZE91dHB1dCgpOwogICAgICAgICAgICAgICAgaWYgKHN0ZG91dCAhPSBudWxsICYmIHN0ZG91dCAhPSBTdHJlYW0uTnVsbCkKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICB2YXIgdyA9IG5ldyBTdHJlYW1Xcml0ZXIoc3Rkb3V0LCBuZXcgVVRGOEVuY29kaW5nKGZhbHNlKSk7CiAgICAgICAgICAgICAgICAgICAgdy5BdXRvRmx1c2ggPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIENvbnNvbGUuU2V0T3V0KHcpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFyIHN0ZGVyciA9IENvbnNvbGUuT3BlblN0YW5kYXJkRXJyb3IoKTsKICAgICAgICAgICAgICAgIGlmIChzdGRlcnIgIT0gbnVsbCAmJiBzdGRlcnIgIT0gU3RyZWFtLk51bGwpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdmFyIHcyID0gbmV3IFN0cmVhbVdyaXRlcihzdGRlcnIsIG5ldyBVVEY4RW5jb2RpbmcoZmFsc2UpKTsKICAgICAgICAgICAgICAgICAgICB3Mi5BdXRvRmx1c2ggPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIENvbnNvbGUuU2V0RXJyb3IodzIpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhdGNoIHsgfQogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIGNsYXNzIFByb2dyYW0KICAgIHsKICAgICAgICBbU1RBVGhyZWFkXQogICAgICAgIHB1YmxpYyBzdGF0aWMgaW50IE1haW4oc3RyaW5nW10gYXJncykKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBTeXN0ZW0uTmV0LlNlcnZpY2VQb2ludE1hbmFnZXIuU2VjdXJpdHlQcm90b2NvbCA9IFN5c3RlbS5OZXQuU2VjdXJpdHlQcm90b2NvbFR5cGUuVGxzMTIgfCBTeXN0ZW0uTmV0LlNlY3VyaXR5UHJvdG9jb2xUeXBlLlRsczExIHwgU3lzdGVtLk5ldC5TZWN1cml0eVByb3RvY29sVHlwZS5UbHM7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2F0Y2ggeyB9CiAgICAgICAgICAgIGlmIChhcmdzLkxlbmd0aCA+IDApCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIHZhciBhMCA9IGFyZ3NbMF0uVG9Mb3dlckludmFyaWFudCgpOwogICAgICAgICAgICAgICAgaWYgKGEwID09ICJjbGkiKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIENvbnNvbGVJby5Jbml0KCk7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIENsaS5SdW4oYXJncy5Ta2lwKDEpLlRvQXJyYXkoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoYTAgPT0gIm1jcCIpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE1jcC5SdW4oKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChhMCA9PSAiLS12ZXJzaW9uIiB8fCBhMCA9PSAiLXYiKQogICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIENvbnNvbGVJby5Jbml0KCk7CiAgICAgICAgICAgICAgICAgICAgQ29uc29sZS5Xcml0ZUxpbmUoIkFJTGluayBWMTQiKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgYm9vbCBjcmVhdGVkTmV3OwogICAgICAgICAgICB1c2luZyAodmFyIG11dGV4ID0gbmV3IE11dGV4KHRydWUsICJBSUxpbmsuU2luZ2xlSW5zdGFuY2UudjEiLCBvdXQgY3JlYXRlZE5ldykpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmICghY3JlYXRlZE5ldykgcmV0dXJuIDA7CiAgICAgICAgICAgICAgICBBcHBsaWNhdGlvbi5FbmFibGVWaXN1YWxTdHlsZXMoKTsKICAgICAgICAgICAgICAgIEFwcGxpY2F0aW9uLlNldENvbXBhdGlibGVUZXh0UmVuZGVyaW5nRGVmYXVsdChmYWxzZSk7CiAgICAgICAgICAgICAgICBDb25maWdTdG9yZS5Mb2FkKCk7CiAgICAgICAgICAgICAgICBib29sIG1pbmltaXplZCA9IGFyZ3MuQW55KGEgPT4gYS5Ub0xvd2VySW52YXJpYW50KCkgPT0gIi0tbWluaW1pemVkIik7CiAgICAgICAgICAgICAgICBBcHBsaWNhdGlvbi5SdW4obmV3IE1haW5Gb3JtKG1pbmltaXplZCkpOwogICAgICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+using System;
+using System.IO;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Text;
+using System.Threading;
+using System.Windows.Forms;
+
+namespace AILink
+{
+    public static class ConsoleIo
+    {
+        [DllImport("kernel32.dll")]
+        private static extern bool AttachConsole(int dwProcessId);
+
+        public static void Init()
+        {
+            try
+            {
+                AttachConsole(-1);
+                var stdout = Console.OpenStandardOutput();
+                if (stdout != null && stdout != Stream.Null)
+                {
+                    var w = new StreamWriter(stdout, new UTF8Encoding(false));
+                    w.AutoFlush = true;
+                    Console.SetOut(w);
+                }
+                var stderr = Console.OpenStandardError();
+                if (stderr != null && stderr != Stream.Null)
+                {
+                    var w2 = new StreamWriter(stderr, new UTF8Encoding(false));
+                    w2.AutoFlush = true;
+                    Console.SetError(w2);
+                }
+            }
+            catch { }
+        }
+    }
+
+    public static class Program
+    {
+        [STAThread]
+        public static int Main(string[] args)
+        {
+            try
+            {
+                System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12 | System.Net.SecurityProtocolType.Tls11 | System.Net.SecurityProtocolType.Tls;
+            }
+            catch { }
+            if (args.Length > 0)
+            {
+                var a0 = args[0].ToLowerInvariant();
+                if (a0 == "cli")
+                {
+                    ConsoleIo.Init();
+                    return Cli.Run(args.Skip(1).ToArray());
+                }
+                if (a0 == "mcp")
+                {
+                    return Mcp.Run();
+                }
+                if (a0 == "--version" || a0 == "-v")
+                {
+                    ConsoleIo.Init();
+                    Console.WriteLine("AILink V14");
+                    return 0;
+                }
+            }
+
+            bool createdNew;
+            using (var mutex = new Mutex(true, "AILink.SingleInstance.v1", out createdNew))
+            {
+                if (!createdNew) return 0;
+                Application.EnableVisualStyles();
+                Application.SetCompatibleTextRenderingDefault(false);
+                ConfigStore.Load();
+                bool minimized = args.Any(a => a.ToLowerInvariant() == "--minimized");
+                Application.Run(new MainForm(minimized));
+                return 0;
+            }
+        }
+    }
+}

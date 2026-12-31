@@ -1,1 +1,86 @@
-PiDkvZzogIXvvJpaeWxhcyDvvZwgR2l0SHVi77yaaHR0cHM6Ly9naXRodWIuY29tL1p5bGFzWnlsYXNpbiDvvZwg5Liq5Lq656uZ77yaaHR0cHM6Ly93d3cuenpvcHBpLnRvcAoKIyBBSUxpbmsg5bel5L2c5Yy65a+86Iiq77yIQUkg572R57uc5LiT5bGe6ZO+6Lev77yJCgrlvZPliY3niYjmnKzvvJoqKlYxNCoqIO+9nCDmnIDmlrDkuqTku5jljIXvvJpgMDQt5Lqk5LuY5YyFXFYxNC0qLnppcGAg772cIOWPr+i/kOihjOeoi+W6j++8mmAwMy3nqIvluo9cQUlMaW5rXEFJTGluay5leGVgCgrkuIDkuKogV2luZG93cyAxMC8xMSB4NjQg5qGM6Z2i6L2v5Lu277ya5Y+v5aGr5YaZ5Luj55CG44CB5a+85YWl6K6i6ZiFL+S6jOe7tOeggS/oioLngrnpk77mjqUvV2lyZUd1YXJkIOmFjee9ru+8jOaIluiuqeesrOS4ieaWuSBWUE4g5oyJ6L+b56iL5Yqg6YCf77ybQUkg6YCa6L+H5ZG95Luk6KGM77yIQ0xJ77yJ5oiWIE1DUCDmjInpnIDosIPnlKjvvIzlj6rorqnngrnlkI3kuqTnu5nlroPnmoTku7vliqHotbDkuJPnur/jgIIKCiMjIOebruW9lee7k+aehAoKYGBgCkFJ572R57uc6K+35rGC5LiT5bGe6ZO+6Lev5byA5Y+RXArilJzilIAgQUdFTlRTLm1kICAgICAgICAgICAgICAgICDpobnnm67op4TliJnvvIjlm7rlrprlnKjmoLnvvIkK4pSc4pSAIFJFQURNRS5tZCAgICAgICAgICAgICAgICAg5pys5a+86IiqCuKUnOKUgCDorrDlv4ZcICAgICAgICAgICAgICAgICAgICAg6aG555uu6K6w5b+G77yI5Zu65a6a5Zyo5qC577yJCuKUnOKUgCBfYmFja1wgICAgICAgICAgICAgICAgICAgIOS/ruaUueWJjeWkh+S7ve+8iOmakOiXj++8iQrilJzilIAgMDEt5rqQ56CBXHNyY1wgICAgICAgICAgICAgIOWujOaVtCBDIyDmupDnoIHvvIhBSUxpbmvjgIFBSUxpbmsuR3VhcmTvvIkK4pSc4pSAIDAyLeaWh+aho1xkb2NzXCAgICAgICAgICAgICDkvb/nlKjor7TmmI7jgIFBSSDmjqXlhaXjgIHlronlhajovrnnlYzkuI7lhbzlrrnmgKcK4pSc4pSAIDAzLeeoi+W6j1wK4pSCICAg4pSc4pSAIEFJTGlua1wgICAgICAgICAgICAgICDlvZPliY3lj6/ov5DooYznqIvluo/vvIhWN++8ie+8mkFJTGluay5leGXjgIFBSUxpbmsuR3VhcmQuZXhl44CBenhpbmcuZGxs44CBY29yZVxtaWhvbW8uZXhl44CBZ2l0XArilIIgICDilJTilIAg5Y6G5Y+y54mI5pysXCAgICAgICAgICAgICBBSUxpbmtWMiB+IEFJTGlua1Y3IOaehOW7uuebruW9lQrilJzilIAgMDQt5Lqk5LuY5YyFXCAgICAgICAgICAgICAgICBWMSB+IFY3IOWPkeW4gyB6aXAK4pSc4pSAIDA1Lea1i+ivlVwgICAgICAgICAgICAgICAgICBUZXN0TWFpbi5jc+OAgW1vY2tfc2VydmVycy5weeOAgXJ1bi10ZXN0cy5wczHvvJvorrDlvZVc44CB5Li05pe2XArilJzilIAgMDYt5p6E5bu6XCAgICAgICAgICAgICAgICAgIGJ1aWxkLnBzMeOAgXBhY2thZ2UucHMx44CBLnRvb2xzXO+8iOaehOW7uuS+nei1lu+8jOS4jeS6pOS7mO+8iQrilJTilIAgMDct56ys5LiJ5pa55bel5YW3XCAgICAgICAgICAgIENsYXNoIFZlcmdlIFJldiB2Mi42LjAgV2luZG93cyB4NjQg5a6J6KOF5YyF77yI5a6Y5pa5IEdpdEh1YiDotYTkuqfvvIxTSEEtMjU2IOW3suagoemqjO+8iQpgYGAKCiMjIOW/q+mAn+W8gOWniwoKMS4g5Y+M5Ye7IGAwMy3nqIvluo9cQUlMaW5rXEFJTGluay5leGVgIOaJk+W8gOS4u+eql+WPo++8iOa3seiJsuS4reaWh+eVjOmdou+8jDE0IOS4quWKn+iDvemhte+8ieOAggoyLiDjgIznur/ot6/phY3nva7jgI3mt7vliqDku6PnkIbvvIjlj6/kuIDplK7mt7vliqAgQ2xhc2ggVmVyZ2Ug5pys5py656uv5Y+jIDEyNy4wLjAuMTo3ODk377yJ77yM5oiW44CM6K6i6ZiF566h55CG44CN57KY6LS06K6i6ZiF6ZO+5o6lL+ivhuWIq+S6jOe7tOegge+8jOaIluOAjOe6v+i3r+mFjee9ruOAjeWvvOWFpSBXaXJlR3VhcmQg6YWN572u44CCCjMuIOOAjEFJIOaOpeWFpeOAjeafpeeci+WuouaIt+err+S7pOeJjOS4jiBDTEkvTUNQIOekuuS+i++8m+OAjOadg+mZkOeuoeeQhuOAjeWGs+WumiBBSSDog73nnIvlk6rkupvoioLngrnjgIHog73lkKbpgInnur8v5rWL6YCf44CCCjQuIOOAjOWuieWFqOS4reW/g+OAjeaOp+WItuWuieWFqOaooeW8j+aAu+W8gOWFs+OAgeavj+WKn+iDveeLrOeri+W8gOWFs+OAgeWwgemUgeiMg+WbtOOAgee0p+aApeWwgemUgeS4juS6uuW3peino+mUgeOAgeWbuuWumuWHuuWPo+mihOacnyBJUOOAgeezu+e7n+e6p+mYsua8j+S/neaKpOOAggo1LiDjgIznur/ot6/nrZbnlaXjgI3mjInlip/og70v572R56uZL0FJ5a6i5oi356uvL+mhueebrumFjee9rumAiee6v+aooeW8j+S4juiusOW/huaWueW8j++8m+OAjOaWueahiOeuoeeQhuOAjeS/neWtmC/lupTnlKgv5a+85YWlL+WvvOWHuuaVtOWll+mFjee9ruOAggoK6K+m57uG6K+05piO6KeBIGAwMi3mlofmoaNcZG9jc1zkvb/nlKjor7TmmI4ubWRg44CBYDAyLeaWh+aho1xkb2NzXEFJ5o6l5YWlLm1kYOOAgWAwMi3mlofmoaNcZG9jc1zlronlhajovrnnlYzkuI7lhbzlrrnmgKcubWRg44CCCgojIyDmnoTlu7ogLyDmiZPljIUgLyDmtYvor5UKCmBgYHBvd2Vyc2hlbGwKIyDmnoTlu7rliLAgMDMt56iL5bqPXEFJTGlua++8iOm7mOiupOi+k+WHuu+8iQpwb3dlcnNoZWxsIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIDA2LeaehOW7ulxidWlsZC5wczEgLU91dE5hbWUgQUlMaW5rCgojIOaJk+WMheWIsCAwNC3kuqTku5jljIVcVngteXl5eU1NZGRISG1tc3MuemlwIOW5tuino+WOi+agoemqjApwb3dlcnNoZWxsIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIDA2LeaehOW7ulxwYWNrYWdlLnBzMSAtVmVyc2lvbiBWOCAtUnVudGltZURpciBBSUxpbmsKCiMg6YeN5paw57yW6K+R5bm26L+Q6KGM5YWo6YOo5rWL6K+V77yI5Y2V5YWDIDM5IC8gR3VhcmQgMiAvIOerr+WIsOerryAyM++8iQpwb3dlcnNoZWxsIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIDA1Lea1i+ivlVxydW4tdGVzdHMucHMxCmBgYAoK5p6E5bu65L6d6LWW77yIUm9zbHlu44CBWlhpbmcuTmV044CBbWlob21v44CBTWluR2l077yJ5L2N5LqOIGAwNi3mnoTlu7pcLnRvb2xzXGDvvIzkuI3pmo/kuqTku5jljIXliIblj5HjgIIKCiMjIOeJiOacrOabtOaWsOiusOW9lQoKLSAqKlYxNCoq77ya6KGl6b2Q5b6F5Yqe6IO95Yqb4oCU4oCUYGNsaSBodHRwYO+8iOS7u+aEj+aWueazlS/lpLQvYm9keS9jb29raWUgamFy77yJ44CBYGNsaSB1cGxvYWRg77yI5paH5Lu25LiK5Lyg77yM5pSv5oyBIFBVVC9QT1NU77yJ44CBYGNsaSBkb3dubG9hZCAtLWNvbm5lY3Rpb25zIE4gLS1yZXN1bWVg77yIUmFuZ2Ug5YiG54mH5aSa6L+e5o6lICsg5YiG54mH57ut5Lyg77yJ44CBYGNsaSBnYXRld2F5LWxlYXNlL2dhdGV3YXktcmVsZWFzZWDvvIhBSSDoh6rluKblt6XlhbfnlKjnmoTlj5fmjqfmnKzlnLDku6PnkIbnp5/nuqbvvInjgIHmtY/op4jlmaggYC0taGVhZGxlc3MvLS1oZWFkZWQvLS1wcm9maWxlLy0tdXNlci1kYXRhLWRpcmAg5LiOIGBicm93c2VyLWNsb3NlYOOAgeWKqOaAgeiwg+ivleerr+WPo+OAgeiuoumYheiHquWKqOabtOaWsO+8iEF1dG9VcGRhdGVNaW51dGVzPjAg5pe25q+PIDYwcyDmo4Dmn6XvvInjgIFhbnl0bHMg5YiG5Lqr6ZO+5o6l6Kej5p6Q44CCCi0gKipWMTMqKu+8muS/ruWkjSBgY2xpIGJyb3dzZXJgIOWQr+WKqOWQjuS4tOaXtuS7o+eQhuerr+WPo+iiq+eri+WNs+WFs+mXreeahCBidWfigJTigJTmtY/op4jlmajku7vliqHkv53mjIHmtLvliqjliLDmtY/op4jlmajov5vnqIvpgIDlh7rvvIzkuLTml7bku6PnkIbnq6/lj6Ppmo/nlJ/lkb3lkajmnJ/lhbPpl63vvJvooaXlhYXoh6rluKbmtY/op4jlmajvvIhDRFAv54us56uLIHByb2ZpbGUv5a6J5YWo5qih5byP77yJ5paH5qGj44CCCi0gKipWMTIqKu+8muS/ruWkjeOAjOiKgueCuea1i+mAn+WFqOmDqCBUaW1lb3V044CN5qC55Zug4oCU4oCU5a+85YWlIENsYXNoIOiuoumYheaXtuS/neWtmCBgZG5zYCDmrrXvvIznlJ/miJAgbWlob21vIOmFjee9ruaXtuaUueeUqOiuoumYhemHjOeahCBgcHJveHktc2VydmVyLW5hbWVzZXJ2ZXJg77yI5py65Zy66Ieq5a6a5LmJIERvSO+8ieino+aekOiKgueCueWfn+WQje+8m+atpOWJjeS4ouW8gyBkbnMg5q615bm25L2/55So5YWs5YWxIEROU++8jOWFrOWFsSBETlMg6L+U5Zue55qE6IqC54K5IElQIOaXoOazleW7uueriyBBbnlUTFMg5Lya6K+d77yIYGZhaWxlZCB0byBjcmVhdGUgc2Vzc2lvbjogY29udGV4dCBkZWFkbGluZSBleGNlZWRlZGDvvInjgILlt7LmnInorqLpmIXpnIDlnKjjgIzorqLpmIXnrqHnkIbjgI3ngrnkuIDmrKHjgIzmm7TmlrDjgI3ku6XlhpnlhaUgRG5zSnNvbuOAggotICoqVjExKirvvJrpmo/pmYQgbWlob21vIOWGheaguOaNouaIkOS4jiBDbGFzaCBWZXJnZSBSZXYgdjIuNi4wIOebuOWQjOeahCBgbWlob21vLXdpbmRvd3MtYW1kNjQtdjJgIHYxLjE5LjM1IOaehOW7uu+8iOWOn+S4uiBgY29tcGF0aWJsZWAg5Y+Y5L2T77yJ77yb5qih5p2/5a+56b2Q5aKe5YqgIGBpcHY2OiB0cnVlYOOAggotICoqVjEwKirvvJroioLngrnjgIzor4rmlq3pgInkuK3jgI3mlrDlop7ohLHmlY/lrZfmrrXmuIXljZXvvIjmmL7npLroioLngrnlrp7pmYXphY3nva7lrZfmrrXlpoIgc25pL2FscG4vY2xpZW50LWZpbmdlcnByaW50L3NraXAtY2VydC12ZXJpZnkg562J77yM5a+G56CB57G75LiA5b6LIGAqKipg77yJ77yM55So5LqO5LiOIENsYXNoIFZlcmdlIOWKoOi9veeahOiKgueCueWPguaVsOWBmuWvueeFp+aOkuafpeOAggotICoqVjkqKu+8muS/ruWkjSBgY2xpIGZldGNoYC/kuIvovb3nmoQgSFRUUFMg6K+35rGC5oql44CM6LCD55SoIFNTUEkg5aSx6LSl44CN4oCU4oCUU3NsU3RyZWFtIOaYvuW8j+WQr+eUqCBUTFMgMS4yLzEuM++8iOWOn+aXoOWPgumHjei9veWcqCAuTkVUIEZyYW1ld29yayA0Ljgg6buY6K6k5Y+q5YiwIFRMUyAxLjDvvInvvJvov5vnqIvlkK/liqjnu5/kuIDorr7nva4gU2VydmljZVBvaW50TWFuYWdlci5TZWN1cml0eVByb3RvY29s77yb5paH5qGj6KGl5YWFIDE3OTAwLzE3OTAxIOe9keWFs+S9v+eUqOavj+S7u+WKoeS4tOaXtuWHreaNruOAgeS4jeaOpeWPl+WuouaIt+err+S7pOeJjOeahOivtOaYjuOAggotICoqVjgqKu+8muWvueeFpyBDbGFzaCBWZXJnZSBSZXYgdjIuNi4wIOa6kOeggeWvuem9kOa1i+mAn+m7mOiupOWAvOKAlOKAlOm7mOiupOW7tui/n+a1i+ivlemTvuaOpeaUueS4uiBgaHR0cDovL2NwLmNsb3VkZmxhcmUuY29tL2dlbmVyYXRlXzIwNGDjgIHotoXml7YgMTAwMDAgbXPvvIxtaWhvbW8g5aKe5YqgIGB1bmlmaWVkLWRlbGF5OiB0cnVlYO+8m+aXp+mFjee9ruS4reS7jeS4uuaXp+m7mOiupOWAvO+8iGdzdGF0aWMgLyA1MDAw77yJ55qE6Ieq5Yqo6L+B56e744CCCi0gKipWNyoq77yaYW55dGxzIOe8uuWwkSBgY2xpZW50LWZpbmdlcnByaW50YCDml7boh6rliqjooaUgYGNocm9tZWDvvIh1VExT77yJ77yb5rWL6YCf5aSx6LSl5oqT5Y+WIG1paG9tbyDml6Xlv5fplJnor6/or6bmg4XmmL7npLrliLDjgIznirbmgIEv6ZSZ6K+v44CN5YiX77yb6IqC54K56K+K5pat5YiGIFRMUzEuMi8xLjPjgIHku4UxLjPjgIHku4UxLjIg5bCd6K+V5bm257uZ57uT6K6644CCCi0gKipWNioq77ya6IqC54K5566h55CG5paw5aKe44CM6K+K5pat6YCJ5Lit44CN77yIRE5TL1RDUC9UTFPvvInvvJttaWhvbW8gaW5mbyDml6Xlv5flhpnlhaUgYOaVsOaNruebruW9lVxsb2dzXG1paG9tby5sb2dg77yM44CM5pel5b+X44CN6aG15Y+v5omT5byA77ybRE5TIOiKgueCueino+aekOS/neeVmeWFrOWFsSBETlMg5LiOIERvSOOAggotICoqVjUqKu+8mua1i+mAn+W5tuihjO+8iOacgOWkmiAxMiDlubblj5HvvInlubbmmL7npLrov5vluqbvvJvoioLngrnliJfooajmlrDlop7jgIznirbmgIEv6ZSZ6K+v44CN5YiX77yb5YaF5qC45ZCv55SoIEROU+OAggotICoqVjQqKu+8muWQr+WKqOWni+e7iOaLiei1tyBtaWhvbW/vvJvkv67lpI3oioLngrnmlbDnu4TlrZfmrrXvvIjlpoIgYGFscG5g77yJ5a+86Ie05YaF5qC46YWN572u5peg5pWI77yb5paw5aKe5YaF5qC45pel5b+X5LiO44CM6YeN5ZCv5YaF5qC444CN5oyJ6ZKu44CCCi0gKipWMyoq77ya6auY5a+55q+U6Ieq57uY5Yu+6YCJ5qGG77yI5bey5Yu+6YCJ5Lqu6JOd5bqV55m95a+55Yu+77yJ77yM5p2D6ZmQ6aG16IqC54K55Yu+6YCJ5YiX6KGo5ZCM5q2l5LyY5YyW44CCCi0gKipWMioq77ya5L+u5aSN5a6a5pe26YeN5bu66aG16Z2i6YCg5oiQ55qE6Zeq54OB77yb5L+u5q2j6buY6K6k56qX5Y+j5biD5bGA77yb6K6i6ZiF5LiL6L295ZCv55SoIFRMUyAxLjIg5LiO5aSa57q/6Lev5Zue6YCA44CCCi0gKipWMSoq77ya6aaW54mI77yI5Li755WM6Z2i44CB6K6i6ZiFL+S7o+eQhi9XaXJlR3VhcmTjgIFDTEkvTUNQ44CB562W55Wl5byV5pOO44CB5a6J5YWo5qih5byP44CB57O757uf57qn6Ziy5ryP77yJ44CCCgojIyDmtYvor5Xmg4XlhrUKCi0g5Y2V5YWDIDM5IOmhueOAgUd1YXJkIGRyeS1ydW4gMiDpobnjgIHnq6/liLDnq68gMjMg6aG55YWo6YOo6YCa6L+H77yI5pys5ZywIG1vY2sg5pyN5Yqh5Zmo77yJ44CCCi0g5pyq5a6e5rWL77ya55yf5a6e6K6i6ZiF6IqC54K55Y+v55So5oCn77yI5b2T5YmN55So5oi36K6i6ZiFIGFsbCBhbnl0bHMg6IqC54K5IFRMUyDmj6HmiYvotoXml7bvvInjgIHnnJ/lrp4gR2l0SHViIOaOqOmAgeOAgVdpbmRvd3MgMTHjgIHnrqHnkIblkZjlhpnlhaXpmLLngavlopnop4TliJnjgIHlpJbpg6ggVlBOIOiBlOWKqOOAgU9wZW5WUE7vvIjmnKrpm4bmiJDvvInjgIIKCgotLS0KCiMjIOWFs+S6juS9nOiAhQoKKipaeWxhc++8iFp5bGFzWnlsYXNpbu+8iSoqIOKAlCDlhajmoIjlvIDlj5Egwrcg5pWw56CB5oqY6IW+IMK3IEFJIOW3peWFt+Wunui3tQoKLSBHaXRIdWLvvJpodHRwczovL2dpdGh1Yi5jb20vWnlsYXNaeWxhc2luCi0g5Liq5Lq6572R56uZ77yaaHR0cHM6Ly93d3cuenpvcHBpLnRvcAotIOiBlOezu++8mnp5bGFzLnp6b3BwaUBvdXRsb29rLmNvbQoK5pys6aG555uu5Z+65LqOIFtNSVQgTGljZW5zZV0oTElDRU5TRSkg5byA5rqQ44CCCg==
+> 作者：Zylas ｜ GitHub：https://github.com/ZylasZylasin ｜ 个人站：https://www.zzoppi.top
+
+# AILink 工作区导航（AI 网络专属链路）
+
+当前版本：**V14** ｜ 最新交付包：`04-交付包\V14-*.zip` ｜ 可运行程序：`03-程序\AILink\AILink.exe`
+
+一个 Windows 10/11 x64 桌面软件：可填写代理、导入订阅/二维码/节点链接/WireGuard 配置，或让第三方 VPN 按进程加速；AI 通过命令行（CLI）或 MCP 按需调用，只让点名交给它的任务走专线。
+
+## 目录结构
+
+```
+AI网络请求专属链路开发\
+├─ AGENTS.md                 项目规则（固定在根）
+├─ README.md                 本导航
+├─ 记忆\                     项目记忆（固定在根）
+├─ _back\                    修改前备份（隐藏）
+├─ 01-源码\src\              完整 C# 源码（AILink、AILink.Guard）
+├─ 02-文档\docs\             使用说明、AI 接入、安全边界与兼容性
+├─ 03-程序\
+│   ├─ AILink\               当前可运行程序（V7）：AILink.exe、AILink.Guard.exe、zxing.dll、core\mihomo.exe、git\
+│   └─ 历史版本\             AILinkV2 ~ AILinkV7 构建目录
+├─ 04-交付包\                V1 ~ V7 发布 zip
+├─ 05-测试\                  TestMain.cs、mock_servers.py、run-tests.ps1；记录\、临时\
+├─ 06-构建\                  build.ps1、package.ps1、.tools\（构建依赖，不交付）
+└─ 07-第三方工具\            Clash Verge Rev v2.6.0 Windows x64 安装包（官方 GitHub 资产，SHA-256 已校验）
+```
+
+## 快速开始
+
+1. 双击 `03-程序\AILink\AILink.exe` 打开主窗口（深色中文界面，14 个功能页）。
+2. 「线路配置」添加代理（可一键添加 Clash Verge 本机端口 127.0.0.1:7897），或「订阅管理」粘贴订阅链接/识别二维码，或「线路配置」导入 WireGuard 配置。
+3. 「AI 接入」查看客户端令牌与 CLI/MCP 示例；「权限管理」决定 AI 能看哪些节点、能否选线/测速。
+4. 「安全中心」控制安全模式总开关、每功能独立开关、封锁范围、紧急封锁与人工解锁、固定出口预期 IP、系统级防漏保护。
+5. 「线路策略」按功能/网站/AI客户端/项目配置选线模式与记忆方式；「方案管理」保存/应用/导入/导出整套配置。
+
+详细说明见 `02-文档\docs\使用说明.md`、`02-文档\docs\AI接入.md`、`02-文档\docs\安全边界与兼容性.md`。
+
+## 构建 / 打包 / 测试
+
+```powershell
+# 构建到 03-程序\AILink（默认输出）
+powershell -ExecutionPolicy Bypass -File 06-构建\build.ps1 -OutName AILink
+
+# 打包到 04-交付包\Vx-yyyyMMddHHmmss.zip 并解压校验
+powershell -ExecutionPolicy Bypass -File 06-构建\package.ps1 -Version V8 -RuntimeDir AILink
+
+# 重新编译并运行全部测试（单元 39 / Guard 2 / 端到端 23）
+powershell -ExecutionPolicy Bypass -File 05-测试\run-tests.ps1
+```
+
+构建依赖（Roslyn、ZXing.Net、mihomo、MinGit）位于 `06-构建\.tools\`，不随交付包分发。
+
+## 版本更新记录
+
+- **V14**：补齐待办能力——`cli http`（任意方法/头/body/cookie jar）、`cli upload`（文件上传，支持 PUT/POST）、`cli download --connections N --resume`（Range 分片多连接 + 分片续传）、`cli gateway-lease/gateway-release`（AI 自带工具用的受控本地代理租约）、浏览器 `--headless/--headed/--profile/--user-data-dir` 与 `browser-close`、动态调试端口、订阅自动更新（AutoUpdateMinutes>0 时每 60s 检查）、anytls 分享链接解析。
+- **V13**：修复 `cli browser` 启动后临时代理端口被立即关闭的 bug——浏览器任务保持活动到浏览器进程退出，临时代理端口随生命周期关闭；补充自带浏览器（CDP/独立 profile/安全模式）文档。
+- **V12**：修复「节点测速全部 Timeout」根因——导入 Clash 订阅时保存 `dns` 段，生成 mihomo 配置时改用订阅里的 `proxy-server-nameserver`（机场自定义 DoH）解析节点域名；此前丢弃 dns 段并使用公共 DNS，公共 DNS 返回的节点 IP 无法建立 AnyTLS 会话（`failed to create session: context deadline exceeded`）。已有订阅需在「订阅管理」点一次「更新」以写入 DnsJson。
+- **V11**：随附 mihomo 内核换成与 Clash Verge Rev v2.6.0 相同的 `mihomo-windows-amd64-v2` v1.19.35 构建（原为 `compatible` 变体）；模板对齐增加 `ipv6: true`。
+- **V10**：节点「诊断选中」新增脱敏字段清单（显示节点实际配置字段如 sni/alpn/client-fingerprint/skip-cert-verify 等，密码类一律 `***`），用于与 Clash Verge 加载的节点参数做对照排查。
+- **V9**：修复 `cli fetch`/下载的 HTTPS 请求报「调用 SSPI 失败」——SslStream 显式启用 TLS 1.2/1.3（原无参重载在 .NET Framework 4.8 默认只到 TLS 1.0）；进程启动统一设置 ServicePointManager.SecurityProtocol；文档补充 17900/17901 网关使用每任务临时凭据、不接受客户端令牌的说明。
+- **V8**：对照 Clash Verge Rev v2.6.0 源码对齐测速默认值——默认延迟测试链接改为 `http://cp.cloudflare.com/generate_204`、超时 10000 ms，mihomo 增加 `unified-delay: true`；旧配置中仍为旧默认值（gstatic / 5000）的自动迁移。
+- **V7**：anytls 缺少 `client-fingerprint` 时自动补 `chrome`（uTLS）；测速失败抓取 mihomo 日志错误详情显示到「状态/错误」列；节点诊断分 TLS1.2/1.3、仅1.3、仅1.2 尝试并给结论。
+- **V6**：节点管理新增「诊断选中」（DNS/TCP/TLS）；mihomo info 日志写入 `数据目录\logs\mihomo.log`，「日志」页可打开；DNS 节点解析保留公共 DNS 与 DoH。
+- **V5**：测速并行（最多 12 并发）并显示进度；节点列表新增「状态/错误」列；内核启用 DNS。
+- **V4**：启动始终拉起 mihomo；修复节点数组字段（如 `alpn`）导致内核配置无效；新增内核日志与「重启内核」按钮。
+- **V3**：高对比自绘勾选框（已勾选亮蓝底白对勾），权限页节点勾选列表同步优化。
+- **V2**：修复定时重建页面造成的闪烁；修正默认窗口布局；订阅下载启用 TLS 1.2 与多线路回退。
+- **V1**：首版（主界面、订阅/代理/WireGuard、CLI/MCP、策略引擎、安全模式、系统级防漏）。
+
+## 测试情况
+
+- 单元 39 项、Guard dry-run 2 项、端到端 23 项全部通过（本地 mock 服务器）。
+- 未实测：真实订阅节点可用性（当前用户订阅 all anytls 节点 TLS 握手超时）、真实 GitHub 推送、Windows 11、管理员写入防火墙规则、外部 VPN 联动、OpenVPN（未集成）。
+
+
+---
+
+## 关于作者
+
+**Zylas（ZylasZylasin）** — 全栈开发 · 数码折腾 · AI 工具实践
+
+- GitHub：https://github.com/ZylasZylasin
+- 个人网站：https://www.zzoppi.top
+- 联系：zylas.zzoppi@outlook.com
+
+本项目基于 [MIT License](LICENSE) 开源。

@@ -1,1 +1,62 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKdXNpbmcgU3lzdGVtLkRyYXdpbmc7CnVzaW5nIFN5c3RlbS5EcmF3aW5nLkltYWdpbmc7CnVzaW5nIFN5c3RlbS5SdW50aW1lLkludGVyb3BTZXJ2aWNlczsKdXNpbmcgU3lzdGVtLldpbmRvd3MuRm9ybXM7CnVzaW5nIFpYaW5nOwoKbmFtZXNwYWNlIEFJTGluawp7CiAgICAvLy8gPHN1bW1hcnk+TG9jYWwgUVIgY29kZSBkZWNvZGluZyAobm8gbmV0d29yayB1cGxvYWQpLjwvc3VtbWFyeT4KICAgIHB1YmxpYyBzdGF0aWMgY2xhc3MgUXJEZWNvZGVyCiAgICB7CiAgICAgICAgcHVibGljIHN0YXRpYyBzdHJpbmcgRGVjb2RlRmlsZShzdHJpbmcgcGF0aCkKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB1c2luZyAodmFyIGJtcCA9IG5ldyBCaXRtYXAocGF0aCkpIHJldHVybiBEZWNvZGVCaXRtYXAoYm1wKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IHJldHVybiBudWxsOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBEZWNvZGVDbGlwYm9hcmQoKQogICAgICAgIHsKICAgICAgICAgICAgdHJ5CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGlmICghQ2xpcGJvYXJkLkNvbnRhaW5zSW1hZ2UoKSkgcmV0dXJuIG51bGw7CiAgICAgICAgICAgICAgICB2YXIgaW1nID0gQ2xpcGJvYXJkLkdldEltYWdlKCk7CiAgICAgICAgICAgICAgICBpZiAoaW1nID09IG51bGwpIHJldHVybiBudWxsOwogICAgICAgICAgICAgICAgdXNpbmcgKHZhciBibXAgPSBuZXcgQml0bWFwKGltZykpIHJldHVybiBEZWNvZGVCaXRtYXAoYm1wKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IHJldHVybiBudWxsOyB9CiAgICAgICAgfQoKICAgICAgICBwdWJsaWMgc3RhdGljIHN0cmluZyBEZWNvZGVCaXRtYXAoQml0bWFwIGJtcCkKICAgICAgICB7CiAgICAgICAgICAgIHRyeQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICB2YXIgcmVhZGVyID0gbmV3IEJhcmNvZGVSZWFkZXJHZW5lcmljKCk7CiAgICAgICAgICAgICAgICByZWFkZXIuT3B0aW9ucy5Qb3NzaWJsZUZvcm1hdHMgPSBuZXcgTGlzdDxCYXJjb2RlRm9ybWF0PiB7IEJhcmNvZGVGb3JtYXQuUVJfQ09ERSB9OwogICAgICAgICAgICAgICAgcmVhZGVyLk9wdGlvbnMuVHJ5SGFyZGVyID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHZhciBzcmMgPSBUb0x1bWluYW5jZShibXApOwogICAgICAgICAgICAgICAgdmFyIHJlcyA9IHJlYWRlci5EZWNvZGUoc3JjKTsKICAgICAgICAgICAgICAgIHJldHVybiByZXMgPT0gbnVsbCA/IG51bGwgOiByZXMuVGV4dDsKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXRjaCB7IHJldHVybiBudWxsOyB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN0YXRpYyBSR0JMdW1pbmFuY2VTb3VyY2UgVG9MdW1pbmFuY2UoQml0bWFwIGJtcCkKICAgICAgICB7CiAgICAgICAgICAgIGludCB3ID0gYm1wLldpZHRoLCBoID0gYm1wLkhlaWdodDsKICAgICAgICAgICAgdmFyIGRhdGEgPSBibXAuTG9ja0JpdHMobmV3IFJlY3RhbmdsZSgwLCAwLCB3LCBoKSwgSW1hZ2VMb2NrTW9kZS5SZWFkT25seSwgUGl4ZWxGb3JtYXQuRm9ybWF0MjRicHBSZ2IpOwogICAgICAgICAgICBpbnQgc3RyaWRlID0gZGF0YS5TdHJpZGU7CiAgICAgICAgICAgIHZhciByYXcgPSBuZXcgYnl0ZVtzdHJpZGUgKiBoXTsKICAgICAgICAgICAgTWFyc2hhbC5Db3B5KGRhdGEuU2NhbjAsIHJhdywgMCwgcmF3Lkxlbmd0aCk7CiAgICAgICAgICAgIGJtcC5VbmxvY2tCaXRzKGRhdGEpOwogICAgICAgICAgICB2YXIgcHggPSBuZXcgYnl0ZVt3ICogaCAqIDNdOwogICAgICAgICAgICBmb3IgKGludCB5ID0gMDsgeSA8IGg7IHkrKykgQnVmZmVyLkJsb2NrQ29weShyYXcsIHkgKiBzdHJpZGUsIHB4LCB5ICogdyAqIDMsIHcgKiAzKTsKICAgICAgICAgICAgcmV0dXJuIG5ldyBSR0JMdW1pbmFuY2VTb3VyY2UocHgsIHcsIGgsIFJHQkx1bWluYW5jZVNvdXJjZS5CaXRtYXBGb3JtYXQuQkdSMjQpOwogICAgICAgIH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Drawing.Imaging;
+using System.Runtime.InteropServices;
+using System.Windows.Forms;
+using ZXing;
+
+namespace AILink
+{
+    /// <summary>Local QR code decoding (no network upload).</summary>
+    public static class QrDecoder
+    {
+        public static string DecodeFile(string path)
+        {
+            try
+            {
+                using (var bmp = new Bitmap(path)) return DecodeBitmap(bmp);
+            }
+            catch { return null; }
+        }
+
+        public static string DecodeClipboard()
+        {
+            try
+            {
+                if (!Clipboard.ContainsImage()) return null;
+                var img = Clipboard.GetImage();
+                if (img == null) return null;
+                using (var bmp = new Bitmap(img)) return DecodeBitmap(bmp);
+            }
+            catch { return null; }
+        }
+
+        public static string DecodeBitmap(Bitmap bmp)
+        {
+            try
+            {
+                var reader = new BarcodeReaderGeneric();
+                reader.Options.PossibleFormats = new List<BarcodeFormat> { BarcodeFormat.QR_CODE };
+                reader.Options.TryHarder = true;
+                var src = ToLuminance(bmp);
+                var res = reader.Decode(src);
+                return res == null ? null : res.Text;
+            }
+            catch { return null; }
+        }
+
+        private static RGBLuminanceSource ToLuminance(Bitmap bmp)
+        {
+            int w = bmp.Width, h = bmp.Height;
+            var data = bmp.LockBits(new Rectangle(0, 0, w, h), ImageLockMode.ReadOnly, PixelFormat.Format24bppRgb);
+            int stride = data.Stride;
+            var raw = new byte[stride * h];
+            Marshal.Copy(data.Scan0, raw, 0, raw.Length);
+            bmp.UnlockBits(data);
+            var px = new byte[w * h * 3];
+            for (int y = 0; y < h; y++) Buffer.BlockCopy(raw, y * stride, px, y * w * 3, w * 3);
+            return new RGBLuminanceSource(px, w, h, RGBLuminanceSource.BitmapFormat.BGR24);
+        }
+    }
+}

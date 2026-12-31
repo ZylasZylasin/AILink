@@ -1,1 +1,258 @@
-dXNpbmcgU3lzdGVtOwp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsKCm5hbWVzcGFjZSBBSUxpbmsKewogICAgcHVibGljIGNsYXNzIEFwcENvbmZpZwogICAgewogICAgICAgIHB1YmxpYyBpbnQgVmVyc2lvbiB7IGdldDsgc2V0OyB9ID0gMjsKICAgICAgICBwdWJsaWMgU2V0dGluZ3MgU2V0dGluZ3MgeyBnZXQ7IHNldDsgfSA9IG5ldyBTZXR0aW5ncygpOwogICAgICAgIHB1YmxpYyBMaXN0PFN1YnNjcmlwdGlvbj4gU3Vic2NyaXB0aW9ucyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8U3Vic2NyaXB0aW9uPigpOwogICAgICAgIHB1YmxpYyBMaXN0PE5vZGU+IE5vZGVzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxOb2RlPigpOwogICAgICAgIHB1YmxpYyBMaXN0PFByb3h5UHJvZmlsZT4gUHJveGllcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8UHJveHlQcm9maWxlPigpOwogICAgICAgIHB1YmxpYyBMaXN0PFZwblByb2ZpbGU+IFZwblByb2ZpbGVzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxWcG5Qcm9maWxlPigpOwogICAgICAgIHB1YmxpYyBMaXN0PENsaWVudFByb2ZpbGU+IENsaWVudHMgeyBnZXQ7IHNldDsgfSA9IG5ldyBMaXN0PENsaWVudFByb2ZpbGU+KCk7CiAgICAgICAgcHVibGljIExpc3Q8Um91dGVSdWxlPiBSdWxlcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8Um91dGVSdWxlPigpOwogICAgICAgIHB1YmxpYyBMaXN0PFNpdGVSdWxlPiBTaXRlcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8U2l0ZVJ1bGU+KCk7CiAgICAgICAgcHVibGljIExpc3Q8UHJvamVjdEluZm8+IFByb2plY3RzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxQcm9qZWN0SW5mbz4oKTsKICAgICAgICBwdWJsaWMgU2FmZUNvbmZpZyBTYWZlIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgU2FmZUNvbmZpZygpOwogICAgICAgIHB1YmxpYyBMaXN0PFNjaGVtZT4gU2NoZW1lcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8U2NoZW1lPigpOwogICAgICAgIHB1YmxpYyBMaXN0PFRhc2tSZWNvcmQ+IFRhc2tzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxUYXNrUmVjb3JkPigpOwogICAgICAgIHB1YmxpYyBMaXN0PExvZ0VudHJ5PiBMb2dzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxMb2dFbnRyeT4oKTsKICAgICAgICBwdWJsaWMgRGljdGlvbmFyeTxzdHJpbmcsIEZ1bmN0aW9uU2V0dGluZz4gRnVuY3Rpb25zIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIEZ1bmN0aW9uU2V0dGluZz4oKTsKICAgICAgICBwdWJsaWMgc3RyaW5nIERlZmF1bHRSb3V0ZU1vZGUgeyBnZXQ7IHNldDsgfSA9ICJhaS1hdXRvIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIERlZmF1bHRSb3V0ZU5vZGVJZCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBEZWZhdWx0Um91dGVNZW1vcnkgeyBnZXQ7IHNldDsgfSA9ICJ0YXNrIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEFjdGl2ZVNjaGVtZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICB9CgogICAgcHVibGljIGNsYXNzIFNldHRpbmdzCiAgICB7CiAgICAgICAgcHVibGljIGludCBIdHRwUG9ydCB7IGdldDsgc2V0OyB9ID0gMTc5MDA7CiAgICAgICAgcHVibGljIGludCBTb2Nrc1BvcnQgeyBnZXQ7IHNldDsgfSA9IDE3OTAxOwogICAgICAgIHB1YmxpYyBpbnQgQ29udHJvbFBvcnQgeyBnZXQ7IHNldDsgfSA9IDE3OTAyOwogICAgICAgIHB1YmxpYyBpbnQgQ29yZUFwaVBvcnQgeyBnZXQ7IHNldDsgfSA9IDE3OTAzOwogICAgICAgIHB1YmxpYyBzdHJpbmcgRWdyZXNzQ2hlY2tVcmwgeyBnZXQ7IHNldDsgfSA9ICJodHRwczovL2FwaS5pcGlmeS5vcmc/Zm9ybWF0PWpzb24iOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTGF0ZW5jeVRlc3RVcmwgeyBnZXQ7IHNldDsgfSA9ICJodHRwOi8vY3AuY2xvdWRmbGFyZS5jb20vZ2VuZXJhdGVfMjA0IjsKICAgICAgICBwdWJsaWMgaW50IExhdGVuY3lUaW1lb3V0TXMgeyBnZXQ7IHNldDsgfSA9IDEwMDAwOwogICAgICAgIHB1YmxpYyBzdHJpbmcgRG93bmxvYWREaXIgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIFN0YXJ0TWluaW1pemVkIHsgZ2V0OyBzZXQ7IH0gPSBmYWxzZTsKICAgICAgICBwdWJsaWMgYm9vbCBFeHRlcm5hbFZwbk1vZGUgeyBnZXQ7IHNldDsgfSA9IGZhbHNlOwogICAgICAgIHB1YmxpYyBzdHJpbmcgR2l0UGF0aCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBCcm93c2VyUGF0aCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBQcm90ZWN0ZWRCcm93c2VyUGF0aCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGludCBCcm93c2VyRGVidWdQb3J0IHsgZ2V0OyBzZXQ7IH0gPSA5MjIyOwogICAgICAgIHB1YmxpYyBzdHJpbmcgQWRtaW5Ub2tlbkVuYyB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGJvb2wgQ29uZmlybUJlZm9yZURpc2FibGVTYWZlIHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBib29sIFBhdXNlQmFja2dyb3VuZFdoaWxlTG9ja2VkIHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBib29sIENsb3NlVG9UcmF5IHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBib29sIEF1dG9TdGFydENvcmUgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICB9CgogICAgcHVibGljIGNsYXNzIFN1YnNjcmlwdGlvbgogICAgewogICAgICAgIHB1YmxpYyBzdHJpbmcgSWQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTmFtZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBVcmxFbmMgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgRm9ybWF0IHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgbG9uZyBVcGRhdGVkQXQgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBzdHJpbmcgTGFzdEVycm9yIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgaW50IE5vZGVDb3VudCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIGludCBBdXRvVXBkYXRlTWludXRlcyB7IGdldDsgc2V0OyB9ID0gMDsKICAgICAgICAvLyBWMTI6IOiuoumYhSBZQU1MIOeahCBkbnMg5q6177yI5ZCr5py65Zy66Ieq5a6a5LmJIHByb3h5LXNlcnZlci1uYW1lc2VydmVyIERvSO+8ie+8jOeUqOS6juWGheaguOino+aekOiKgueCueWfn+WQjQogICAgICAgIHB1YmxpYyBzdHJpbmcgRG5zSnNvbiB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICB9CgogICAgcHVibGljIGNsYXNzIE5vZGUKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFN1YnNjcmlwdGlvbklkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5hbWUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgQWxpYXMgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgVHlwZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBTZXJ2ZXIgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBpbnQgUG9ydCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIHN0cmluZyBSZWdpb24geyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgR3JvdXAgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIEV4cG9zZWQgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGludCBMYXRlbmN5TXMgeyBnZXQ7IHNldDsgfSA9IC0xOwogICAgICAgIHB1YmxpYyBib29sIEF2YWlsYWJsZSB7IGdldDsgc2V0OyB9ID0gdHJ1ZTsKICAgICAgICBwdWJsaWMgc3RyaW5nIExhc3RFcnJvciB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBGaW5nZXJwcmludCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBTdGF0dXMgeyBnZXQ7IHNldDsgfSA9ICJvayI7CiAgICAgICAgcHVibGljIHN0cmluZyBSYXdKc29uIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFBlbmRpbmdSYXdKc29uIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFBlbmRpbmdGaW5nZXJwcmludCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGxvbmcgQWRkZWRBdCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIGxvbmcgTGFzdENoZWNrZWRBdCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIHN0cmluZyBTb3VyY2UgeyBnZXQ7IHNldDsgfSA9ICJzdWJzY3JpcHRpb24iOwogICAgICAgIHB1YmxpYyBzdHJpbmcgRGlzcGxheU5hbWUgeyBnZXQgeyByZXR1cm4gc3RyaW5nLklzTnVsbE9yRW1wdHkoQWxpYXMpID8gTmFtZSA6IEFsaWFzOyB9IH0KICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgUHJveHlQcm9maWxlCiAgICB7CiAgICAgICAgcHVibGljIHN0cmluZyBJZCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBOYW1lIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEtpbmQgeyBnZXQ7IHNldDsgfSA9ICJodHRwIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEhvc3QgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBpbnQgUG9ydCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIHN0cmluZyBVc2VybmFtZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBQYXNzd29yZEVuYyB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGJvb2wgRXhwb3NlZCB7IGdldDsgc2V0OyB9ID0gdHJ1ZTsKICAgICAgICBwdWJsaWMgc3RyaW5nIFJlZ2lvbiB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBHcm91cCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICB9CgogICAgcHVibGljIGNsYXNzIFZwblByb2ZpbGUKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5hbWUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgS2luZCB7IGdldDsgc2V0OyB9ID0gIndpcmVndWFyZCI7CiAgICAgICAgcHVibGljIHN0cmluZyBDb25maWdFbmMgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIEV4cG9zZWQgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIHN0cmluZyBSZWdpb24geyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgR3JvdXAgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTm90ZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICB9CgogICAgcHVibGljIGNsYXNzIENsaWVudFByb2ZpbGUKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5hbWUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgVG9rZW5FbmMgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIEFsbG93U2VsZWN0IHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBib29sIEFsbG93TGF0ZW5jeVJlZnJlc2ggeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGJvb2wgU2VlQWxsTm9kZXMgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIExpc3Q8c3RyaW5nPiBWaXNpYmxlTm9kZUlkcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgIHB1YmxpYyBib29sIEFsbG93RmV0Y2ggeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGJvb2wgQWxsb3dEb3dubG9hZCB7IGdldDsgc2V0OyB9ID0gdHJ1ZTsKICAgICAgICBwdWJsaWMgYm9vbCBBbGxvd0dpdCB7IGdldDsgc2V0OyB9ID0gdHJ1ZTsKICAgICAgICBwdWJsaWMgYm9vbCBBbGxvd0Jyb3dzZXIgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGJvb2wgQWxsb3dDaGFuZ2VEZWZhdWx0IHsgZ2V0OyBzZXQ7IH0gPSBmYWxzZTsKICAgICAgICBwdWJsaWMgbG9uZyBDcmVhdGVkQXQgeyBnZXQ7IHNldDsgfQogICAgfQoKICAgIHB1YmxpYyBjbGFzcyBSb3V0ZVJ1bGUKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5hbWUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIEVuYWJsZWQgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGludCBQcmlvcml0eSB7IGdldDsgc2V0OyB9ID0gMTAwOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTWF0Y2hGdW5jdGlvbiB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBNYXRjaFNpdGUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTWF0Y2hDbGllbnQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTWF0Y2hQcm9qZWN0IHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE1vZGUgeyBnZXQ7IHNldDsgfSA9ICJpbmhlcml0IjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFRhcmdldElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgTGlzdDxzdHJpbmc+IEZhbGxiYWNrSWRzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxzdHJpbmc+KCk7CiAgICAgICAgcHVibGljIHN0cmluZyBSZWdpb24geyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgR3JvdXAgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTWVtb3J5U2NvcGUgeyBnZXQ7IHNldDsgfSA9ICJpbmhlcml0IjsKICAgICAgICBwdWJsaWMgaW50IE1lbW9yeU1pbnV0ZXMgeyBnZXQ7IHNldDsgfSA9IDA7CiAgICAgICAgcHVibGljIGxvbmcgQ3JlYXRlZEF0IHsgZ2V0OyBzZXQ7IH0KICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgU2l0ZVJ1bGUKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIERvbWFpbiB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGJvb2wgTWF0Y2hTdWJkb21haW5zIHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBib29sIEVuYWJsZWQgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIHN0cmluZyBMb2NrZWROb2RlSWQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIFJlcXVpcmVGaXhlZEVncmVzcyB7IGdldDsgc2V0OyB9ID0gZmFsc2U7CiAgICAgICAgcHVibGljIHN0cmluZyBOb3RlIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgUHJvamVjdEluZm8KICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5hbWUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgUGF0aCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBMb2NrZWROb2RlSWQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTm90ZSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICB9CgogICAgcHVibGljIGNsYXNzIFNhZmVDb25maWcKICAgIHsKICAgICAgICBwdWJsaWMgYm9vbCBHbG9iYWxFbmFibGVkIHsgZ2V0OyBzZXQ7IH0gPSB0cnVlOwogICAgICAgIHB1YmxpYyBEaWN0aW9uYXJ5PHN0cmluZywgc3RyaW5nPiBGdW5jdGlvbk92ZXJyaWRlIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIHN0cmluZz4oKTsKICAgICAgICBwdWJsaWMgc3RyaW5nIEJsb2NrU2NvcGUgeyBnZXQ7IHNldDsgfSA9ICJsaW5lIjsKICAgICAgICBwdWJsaWMgYm9vbCBMb2NrZWQgeyBnZXQ7IHNldDsgfSA9IGZhbHNlOwogICAgICAgIHB1YmxpYyBib29sIEJsb2NrQWxsIHsgZ2V0OyBzZXQ7IH0gPSBmYWxzZTsKICAgICAgICBwdWJsaWMgTGlzdDxzdHJpbmc+IEJsb2NrZWROb2RlcyB7IGdldDsgc2V0OyB9ID0gbmV3IExpc3Q8c3RyaW5nPigpOwogICAgICAgIHB1YmxpYyBMaXN0PHN0cmluZz4gQmxvY2tlZFRhc2tzIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgTGlzdDxzdHJpbmc+KCk7CiAgICAgICAgcHVibGljIHN0cmluZyBMb2NrUmVhc29uIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgbG9uZyBMb2NrZWRBdCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIGJvb2wgRW1lcmdlbmN5QmxvY2tlZCB7IGdldDsgc2V0OyB9ID0gZmFsc2U7CiAgICAgICAgcHVibGljIERpY3Rpb25hcnk8c3RyaW5nLCBzdHJpbmc+IEV4cGVjdGVkRXhpdElwQnlOb2RlIHsgZ2V0OyBzZXQ7IH0gPSBuZXcgRGljdGlvbmFyeTxzdHJpbmcsIHN0cmluZz4oKTsKICAgICAgICBwdWJsaWMgYm9vbCBHdWFyZEVuYWJsZWQgeyBnZXQ7IHNldDsgfSA9IGZhbHNlOwogICAgICAgIHB1YmxpYyBib29sIEd1YXJkQXBwbGllZCB7IGdldDsgc2V0OyB9ID0gZmFsc2U7CiAgICAgICAgcHVibGljIHN0cmluZyBHdWFyZE1lc3NhZ2UgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBib29sIEFsbG93RGlyZWN0V2hlblNhZmVPZmYgeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGJvb2wgUmVtZW1iZXJTd2l0Y2ggeyBnZXQ7IHNldDsgfSA9IHRydWU7CiAgICAgICAgcHVibGljIGJvb2wgRml4ZWRFZ3Jlc3NSZXF1aXJlZCB7IGdldDsgc2V0OyB9ID0gZmFsc2U7CiAgICB9CgogICAgcHVibGljIGNsYXNzIEZ1bmN0aW9uU2V0dGluZwogICAgewogICAgICAgIHB1YmxpYyBzdHJpbmcgU2FmZU1vZGUgeyBnZXQ7IHNldDsgfSA9ICJpbmhlcml0IjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE1lbW9yeVNjb3BlIHsgZ2V0OyBzZXQ7IH0gPSAidGFzayI7CiAgICAgICAgcHVibGljIGludCBNZW1vcnlNaW51dGVzIHsgZ2V0OyBzZXQ7IH0gPSAwOwogICAgICAgIHB1YmxpYyBzdHJpbmcgTGFzdE5vZGVJZCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGxvbmcgTGFzdFVwZGF0ZWRBdCB7IGdldDsgc2V0OyB9CiAgICB9CgogICAgcHVibGljIGNsYXNzIFRhc2tSZWNvcmQKICAgIHsKICAgICAgICBwdWJsaWMgc3RyaW5nIElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEtpbmQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgRnVuY3Rpb24geyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgQ2xpZW50SWQgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgUHJvamVjdElkIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIFVybCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBUYXJnZXRIb3N0IHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIE5vZGVJZCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBSb3V0ZU1vZGUgeyBnZXQ7IHNldDsgfSA9ICIiOwogICAgICAgIHB1YmxpYyBzdHJpbmcgU3RhdGUgeyBnZXQ7IHNldDsgfSA9ICJwZW5kaW5nIjsKICAgICAgICBwdWJsaWMgc3RyaW5nIEVycm9yIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgbG9uZyBCeXRlcyB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIGxvbmcgVG90YWxCeXRlcyB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIHN0cmluZyBGaWxlUGF0aCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIGxvbmcgQ3JlYXRlZEF0IHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgbG9uZyBTdGFydGVkQXQgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBsb25nIEZpbmlzaGVkQXQgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBib29sIFByb3RlY3RlZCB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIGJvb2wgRml4ZWRFZ3Jlc3MgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBzdHJpbmcgRXhwZWN0ZWRJcCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBBY3R1YWxJcCB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBNZXRhIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgTG9nRW50cnkKICAgIHsKICAgICAgICBwdWJsaWMgbG9uZyBUaW1lIHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgc3RyaW5nIExldmVsIHsgZ2V0OyBzZXQ7IH0gPSAiaW5mbyI7CiAgICAgICAgcHVibGljIHN0cmluZyBDYXRlZ29yeSB7IGdldDsgc2V0OyB9ID0gIiI7CiAgICAgICAgcHVibGljIHN0cmluZyBNZXNzYWdlIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgIH0KCiAgICBwdWJsaWMgY2xhc3MgU2NoZW1lCiAgICB7CiAgICAgICAgcHVibGljIHN0cmluZyBOYW1lIHsgZ2V0OyBzZXQ7IH0gPSAiIjsKICAgICAgICBwdWJsaWMgbG9uZyBDcmVhdGVkQXQgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBzdHJpbmcgRGF0YUpzb24geyBnZXQ7IHNldDsgfSA9ICIiOwogICAgfQoKICAgIHB1YmxpYyBjbGFzcyBTY2hlbWVEYXRhCiAgICB7CiAgICAgICAgcHVibGljIExpc3Q8Q2xpZW50UHJvZmlsZT4gQ2xpZW50cyB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIExpc3Q8Um91dGVSdWxlPiBSdWxlcyB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIExpc3Q8U2l0ZVJ1bGU+IFNpdGVzIHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgU2FmZUNvbmZpZyBTYWZlIHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgRGljdGlvbmFyeTxzdHJpbmcsIEZ1bmN0aW9uU2V0dGluZz4gRnVuY3Rpb25zIHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgc3RyaW5nIERlZmF1bHRSb3V0ZU1vZGUgeyBnZXQ7IHNldDsgfQogICAgICAgIHB1YmxpYyBzdHJpbmcgRGVmYXVsdFJvdXRlTm9kZUlkIHsgZ2V0OyBzZXQ7IH0KICAgICAgICBwdWJsaWMgc3RyaW5nIERlZmF1bHRSb3V0ZU1lbW9yeSB7IGdldDsgc2V0OyB9CiAgICAgICAgcHVibGljIExpc3Q8UHJvamVjdEluZm8+IFByb2plY3RzIHsgZ2V0OyBzZXQ7IH0KICAgIH0KfQo=
+using System;
+using System.Collections.Generic;
+
+namespace AILink
+{
+    public class AppConfig
+    {
+        public int Version { get; set; } = 2;
+        public Settings Settings { get; set; } = new Settings();
+        public List<Subscription> Subscriptions { get; set; } = new List<Subscription>();
+        public List<Node> Nodes { get; set; } = new List<Node>();
+        public List<ProxyProfile> Proxies { get; set; } = new List<ProxyProfile>();
+        public List<VpnProfile> VpnProfiles { get; set; } = new List<VpnProfile>();
+        public List<ClientProfile> Clients { get; set; } = new List<ClientProfile>();
+        public List<RouteRule> Rules { get; set; } = new List<RouteRule>();
+        public List<SiteRule> Sites { get; set; } = new List<SiteRule>();
+        public List<ProjectInfo> Projects { get; set; } = new List<ProjectInfo>();
+        public SafeConfig Safe { get; set; } = new SafeConfig();
+        public List<Scheme> Schemes { get; set; } = new List<Scheme>();
+        public List<TaskRecord> Tasks { get; set; } = new List<TaskRecord>();
+        public List<LogEntry> Logs { get; set; } = new List<LogEntry>();
+        public Dictionary<string, FunctionSetting> Functions { get; set; } = new Dictionary<string, FunctionSetting>();
+        public string DefaultRouteMode { get; set; } = "ai-auto";
+        public string DefaultRouteNodeId { get; set; } = "";
+        public string DefaultRouteMemory { get; set; } = "task";
+        public string ActiveScheme { get; set; } = "";
+    }
+
+    public class Settings
+    {
+        public int HttpPort { get; set; } = 17900;
+        public int SocksPort { get; set; } = 17901;
+        public int ControlPort { get; set; } = 17902;
+        public int CoreApiPort { get; set; } = 17903;
+        public string EgressCheckUrl { get; set; } = "https://api.ipify.org?format=json";
+        public string LatencyTestUrl { get; set; } = "http://cp.cloudflare.com/generate_204";
+        public int LatencyTimeoutMs { get; set; } = 10000;
+        public string DownloadDir { get; set; } = "";
+        public bool StartMinimized { get; set; } = false;
+        public bool ExternalVpnMode { get; set; } = false;
+        public string GitPath { get; set; } = "";
+        public string BrowserPath { get; set; } = "";
+        public string ProtectedBrowserPath { get; set; } = "";
+        public int BrowserDebugPort { get; set; } = 9222;
+        public string AdminTokenEnc { get; set; } = "";
+        public bool ConfirmBeforeDisableSafe { get; set; } = true;
+        public bool PauseBackgroundWhileLocked { get; set; } = true;
+        public bool CloseToTray { get; set; } = true;
+        public bool AutoStartCore { get; set; } = true;
+    }
+
+    public class Subscription
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string UrlEnc { get; set; } = "";
+        public string Format { get; set; } = "";
+        public long UpdatedAt { get; set; }
+        public string LastError { get; set; } = "";
+        public int NodeCount { get; set; }
+        public int AutoUpdateMinutes { get; set; } = 0;
+        // V12: 订阅 YAML 的 dns 段（含机场自定义 proxy-server-nameserver DoH），用于内核解析节点域名
+        public string DnsJson { get; set; } = "";
+    }
+
+    public class Node
+    {
+        public string Id { get; set; } = "";
+        public string SubscriptionId { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Alias { get; set; } = "";
+        public string Type { get; set; } = "";
+        public string Server { get; set; } = "";
+        public int Port { get; set; }
+        public string Region { get; set; } = "";
+        public string Group { get; set; } = "";
+        public bool Exposed { get; set; } = true;
+        public int LatencyMs { get; set; } = -1;
+        public bool Available { get; set; } = true;
+        public string LastError { get; set; } = "";
+        public string Fingerprint { get; set; } = "";
+        public string Status { get; set; } = "ok";
+        public string RawJson { get; set; } = "";
+        public string PendingRawJson { get; set; } = "";
+        public string PendingFingerprint { get; set; } = "";
+        public long AddedAt { get; set; }
+        public long LastCheckedAt { get; set; }
+        public string Source { get; set; } = "subscription";
+        public string DisplayName { get { return string.IsNullOrEmpty(Alias) ? Name : Alias; } }
+    }
+
+    public class ProxyProfile
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Kind { get; set; } = "http";
+        public string Host { get; set; } = "";
+        public int Port { get; set; }
+        public string Username { get; set; } = "";
+        public string PasswordEnc { get; set; } = "";
+        public bool Exposed { get; set; } = true;
+        public string Region { get; set; } = "";
+        public string Group { get; set; } = "";
+    }
+
+    public class VpnProfile
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Kind { get; set; } = "wireguard";
+        public string ConfigEnc { get; set; } = "";
+        public bool Exposed { get; set; } = true;
+        public string Region { get; set; } = "";
+        public string Group { get; set; } = "";
+        public string Note { get; set; } = "";
+    }
+
+    public class ClientProfile
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string TokenEnc { get; set; } = "";
+        public bool AllowSelect { get; set; } = true;
+        public bool AllowLatencyRefresh { get; set; } = true;
+        public bool SeeAllNodes { get; set; } = true;
+        public List<string> VisibleNodeIds { get; set; } = new List<string>();
+        public bool AllowFetch { get; set; } = true;
+        public bool AllowDownload { get; set; } = true;
+        public bool AllowGit { get; set; } = true;
+        public bool AllowBrowser { get; set; } = true;
+        public bool AllowChangeDefault { get; set; } = false;
+        public long CreatedAt { get; set; }
+    }
+
+    public class RouteRule
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public bool Enabled { get; set; } = true;
+        public int Priority { get; set; } = 100;
+        public string MatchFunction { get; set; } = "";
+        public string MatchSite { get; set; } = "";
+        public string MatchClient { get; set; } = "";
+        public string MatchProject { get; set; } = "";
+        public string Mode { get; set; } = "inherit";
+        public string TargetId { get; set; } = "";
+        public List<string> FallbackIds { get; set; } = new List<string>();
+        public string Region { get; set; } = "";
+        public string Group { get; set; } = "";
+        public string MemoryScope { get; set; } = "inherit";
+        public int MemoryMinutes { get; set; } = 0;
+        public long CreatedAt { get; set; }
+    }
+
+    public class SiteRule
+    {
+        public string Id { get; set; } = "";
+        public string Domain { get; set; } = "";
+        public bool MatchSubdomains { get; set; } = true;
+        public bool Enabled { get; set; } = true;
+        public string LockedNodeId { get; set; } = "";
+        public bool RequireFixedEgress { get; set; } = false;
+        public string Note { get; set; } = "";
+    }
+
+    public class ProjectInfo
+    {
+        public string Id { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Path { get; set; } = "";
+        public string LockedNodeId { get; set; } = "";
+        public string Note { get; set; } = "";
+    }
+
+    public class SafeConfig
+    {
+        public bool GlobalEnabled { get; set; } = true;
+        public Dictionary<string, string> FunctionOverride { get; set; } = new Dictionary<string, string>();
+        public string BlockScope { get; set; } = "line";
+        public bool Locked { get; set; } = false;
+        public bool BlockAll { get; set; } = false;
+        public List<string> BlockedNodes { get; set; } = new List<string>();
+        public List<string> BlockedTasks { get; set; } = new List<string>();
+        public string LockReason { get; set; } = "";
+        public long LockedAt { get; set; }
+        public bool EmergencyBlocked { get; set; } = false;
+        public Dictionary<string, string> ExpectedExitIpByNode { get; set; } = new Dictionary<string, string>();
+        public bool GuardEnabled { get; set; } = false;
+        public bool GuardApplied { get; set; } = false;
+        public string GuardMessage { get; set; } = "";
+        public bool AllowDirectWhenSafeOff { get; set; } = true;
+        public bool RememberSwitch { get; set; } = true;
+        public bool FixedEgressRequired { get; set; } = false;
+    }
+
+    public class FunctionSetting
+    {
+        public string SafeMode { get; set; } = "inherit";
+        public string MemoryScope { get; set; } = "task";
+        public int MemoryMinutes { get; set; } = 0;
+        public string LastNodeId { get; set; } = "";
+        public long LastUpdatedAt { get; set; }
+    }
+
+    public class TaskRecord
+    {
+        public string Id { get; set; } = "";
+        public string Kind { get; set; } = "";
+        public string Function { get; set; } = "";
+        public string ClientId { get; set; } = "";
+        public string ProjectId { get; set; } = "";
+        public string Url { get; set; } = "";
+        public string TargetHost { get; set; } = "";
+        public string NodeId { get; set; } = "";
+        public string RouteMode { get; set; } = "";
+        public string State { get; set; } = "pending";
+        public string Error { get; set; } = "";
+        public long Bytes { get; set; }
+        public long TotalBytes { get; set; }
+        public string FilePath { get; set; } = "";
+        public long CreatedAt { get; set; }
+        public long StartedAt { get; set; }
+        public long FinishedAt { get; set; }
+        public bool Protected { get; set; }
+        public bool FixedEgress { get; set; }
+        public string ExpectedIp { get; set; } = "";
+        public string ActualIp { get; set; } = "";
+        public string Meta { get; set; } = "";
+    }
+
+    public class LogEntry
+    {
+        public long Time { get; set; }
+        public string Level { get; set; } = "info";
+        public string Category { get; set; } = "";
+        public string Message { get; set; } = "";
+    }
+
+    public class Scheme
+    {
+        public string Name { get; set; } = "";
+        public long CreatedAt { get; set; }
+        public string DataJson { get; set; } = "";
+    }
+
+    public class SchemeData
+    {
+        public List<ClientProfile> Clients { get; set; }
+        public List<RouteRule> Rules { get; set; }
+        public List<SiteRule> Sites { get; set; }
+        public SafeConfig Safe { get; set; }
+        public Dictionary<string, FunctionSetting> Functions { get; set; }
+        public string DefaultRouteMode { get; set; }
+        public string DefaultRouteNodeId { get; set; }
+        public string DefaultRouteMemory { get; set; }
+        public List<ProjectInfo> Projects { get; set; }
+    }
+}
