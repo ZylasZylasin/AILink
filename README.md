@@ -2,6 +2,8 @@
 
 # AILink 工作区导航（AI 网络专属链路）
 
+**简体中文** ｜ [English](README.en.md)
+
 当前版本：**V14** ｜ 最新交付包：`04-交付包\V14-*.zip` ｜ 可运行程序：`03-程序\AILink\AILink.exe`
 
 一个 Windows 10/11 x64 桌面软件：可填写代理、导入订阅/二维码/节点链接/WireGuard 配置，或让第三方 VPN 按进程加速；AI 通过命令行（CLI）或 MCP 按需调用，只让点名交给它的任务走专线。
